@@ -1,68 +1,68 @@
 {
  "template": "cam-nang",
  "keyword": "thuế hộ kinh doanh 2026",
- "lead": "Thuế hộ kinh doanh 2026: thuế khoán còn áp dụng không, hộ kinh doanh có phải nộp thuế không, cách tính và cách kê khai. Cập nhật ngày 03/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+ "lead": "Thuế hộ kinh doanh 2026: thuế khoán đã bãi bỏ, được miễn lệ phí môn bài, ngưỡng doanh thu không chịu thuế 1 tỷ đồng và cách kê khai theo doanh thu thực tế. Cập nhật 03/12/2026 từ Đại Lý Thuế Hưng Phúc.",
  "kicker": "Cẩm nang 2026",
  "title": "Thuế hộ kinh doanh 2026: hiểu nhanh, làm đúng",
- "summary": "Thuế khoán, cách tính, hạn kê khai và các bước kê khai trực tuyến, giải thích đơn giản cho người mới bắt đầu.",
+ "summary": "Thuế khoán đã bãi bỏ, không còn lệ phí môn bài, ngưỡng doanh thu 1 tỷ đồng và các thay đổi từ 2027, giải thích đơn giản cho hộ kinh doanh.",
  "chips": [
-  "Thuế khoán",
-  "Cách tính thuế",
-  "Hạn kê khai",
-  "Hóa đơn điện tử"
+  "Hết thuế khoán",
+  "Miễn môn bài",
+  "Ngưỡng 1 tỷ",
+  "Từ năm 2027"
  ],
  "hero_stats": [
   {
    "big": "01/01/2026",
-   "small": "Thuế khoán bị bãi bỏ với phần lớn hộ kinh doanh"
+   "small": "Bãi bỏ thuế khoán, ngừng thu lệ phí môn bài"
   },
   {
-   "big": "Ngày 20",
-   "small": "Hạn kê khai theo tháng"
+   "big": "1 tỷ",
+   "small": "Ngưỡng doanh thu năm không chịu thuế GTGT, TNCN"
   },
   {
-   "big": "30/01",
-   "small": "Mốc nộp lệ phí môn bài hằng năm"
+   "big": "10 tỷ",
+   "small": "Ngưỡng tính thuế theo doanh thu từ kỳ 2027"
   }
  ],
  "hero_steps": [
   "Ghi sổ doanh thu",
-  "Tính thuế theo ngành",
-  "Kê khai đúng hạn",
-  "Nộp tiền thuế"
+  "Đối chiếu ngưỡng 1 tỷ",
+  "Kê khai đúng kỳ",
+  "Nộp thuế nếu có"
  ],
  "illustration": "store",
  "image_alt": "Thuế hộ kinh doanh 2026: cửa hàng, hóa đơn và lịch kê khai thuế",
  "quick_title": "5 điều hộ kinh doanh cần biết trước tiên",
- "note": "Quy định có thể thay đổi. Thông tin cập nhật ngày 03/12/2026. Liên hệ Hưng Phúc để kiểm tra trường hợp cụ thể của bạn.",
+ "note": "Quy định có thể thay đổi. Thông tin tham khảo theo Nghị quyết 198/2025/QH15, Nghị định 68/2026/NĐ-CP, Nghị định 141/2026/NĐ-CP và Thông tư 18/2026/TT-BTC, cập nhật 03/12/2026. Liên hệ Hưng Phúc để kiểm tra trường hợp cụ thể của bạn.",
  "quick": [
   {
-   "q": "Thuế khoán còn áp dụng năm 2026 không?",
-   "a": "Theo quy định từ 01/01/2026, phương pháp thuế khoán được bãi bỏ với phần lớn hộ kinh doanh. Hộ kinh doanh chuyển sang kê khai theo doanh thu thực tế."
+   "q": "Thuế khoán còn áp dụng không?",
+   "a": "Không. Từ 01/01/2026 thuế khoán đã bị bãi bỏ. Hộ kinh doanh tự kê khai và nộp thuế theo doanh thu thực tế."
   },
   {
-   "q": "Hộ kinh doanh có phải nộp thuế không?",
-   "a": "Hộ kinh doanh có doanh thu phải kê khai theo kỳ. Có phải nộp thuế GTGT và TNCN hay không phụ thuộc ngưỡng doanh thu theo quy định hiện hành. Dù được miễn thuế vẫn phải kê khai."
+   "q": "Hộ kinh doanh còn phải nộp lệ phí môn bài không?",
+   "a": "Không. Từ 01/01/2026 hộ kinh doanh được miễn lệ phí môn bài (Nghị quyết 198/2025/QH15), không còn mốc nộp 30/01 như trước."
   },
   {
-   "q": "Tính thuế như thế nào?",
-   "a": "Thuế GTGT và TNCN = doanh thu tính thuế nhân với tỷ lệ theo ngành nghề. Kinh doanh nhiều ngành thì tính riêng từng ngành."
+   "q": "Doanh thu bao nhiêu thì không phải nộp thuế?",
+   "a": "Hộ kinh doanh có doanh thu năm từ 1 tỷ đồng trở xuống không phải nộp thuế GTGT và thuế TNCN (Nghị định 141/2026/NĐ-CP, hiệu lực từ 01/01/2026). Vượt ngưỡng thì phải kê khai và nộp thuế."
   },
   {
-   "q": "Hạn kê khai khi nào?",
-   "a": "Theo tháng: chậm nhất ngày 20 của tháng sau. Theo quý: chậm nhất ngày cuối cùng của tháng đầu quý sau. Lệ phí môn bài: thường trước ngày 30/01 hằng năm."
+   "q": "Từ năm 2027 có gì thay đổi?",
+   "a": "Từ kỳ tính thuế 2027, ngưỡng doanh thu để hộ kinh doanh được tính thuế đơn giản theo tỷ lệ trên doanh thu nâng từ 3 tỷ lên 10 tỷ đồng/năm. Cần đối chiếu hướng dẫn mới nhất khi áp dụng."
   },
   {
    "q": "Có cần kế toán không?",
-   "a": "Kê khai theo doanh thu thực tế cần sổ sách ghi chép rõ ràng. Hộ kinh doanh nhiều ngành, nhiều hóa đơn nên cân nhắc dịch vụ kế toán."
+   "a": "Cần ghi chép sổ sách doanh thu rõ ràng để chứng minh mình dưới hay trên ngưỡng. Hộ kinh doanh nhiều ngành, nhiều kênh bán hàng nên cân nhắc dịch vụ kế toán."
   }
  ],
  "sections": [
   {
-   "id": "ba-loai-thue",
+   "id": "ba-khoan",
    "eyebrow": "Các loại thuế",
-   "title": "3 khoản thuế, phí hộ kinh doanh thường gặp",
-   "intro": "Mỗi khoản có cách tính riêng. Hầu hết đều dựa trên doanh thu và ngành nghề của bạn.",
+   "title": "Thuế, phí hộ kinh doanh: cái nào còn, cái nào hết?",
+   "intro": "Luật mới thay đổi đáng kể. Một khoản đã bỏ, hai khoản còn nhưng có ngưỡng miễn.",
    "blocks": [
     {
      "type": "cards",
@@ -70,18 +70,18 @@
      "items": [
       {
        "icon": "tag",
-       "title": "Lệ phí môn bài",
-       "text": "Khoản phí thường niên để duy trì hoạt động kinh doanh. Thường nộp trước ngày 30/01 hằng năm, hộ mới ra hoạt động có thời hạn riêng."
+       "title": "Lệ phí môn bài: đã miễn",
+       "text": "Từ 01/01/2026 hộ kinh doanh không phải nộp lệ phí môn bài (Nghị quyết 198/2025/QH15). Không còn hạn nộp 30/01 hằng năm."
       },
       {
        "icon": "percent",
-       "title": "Thuế giá trị gia tăng (GTGT)",
-       "text": "Thuế gián thu, cộng vào giá bán. Hộ kinh doanh thu hộ và nộp cho nhà nước, thường tính theo tỷ lệ % trên doanh thu."
+       "title": "Thuế GTGT: có ngưỡng miễn",
+       "text": "Doanh thu năm từ 1 tỷ đồng trở xuống không phải nộp. Vượt ngưỡng thì tính theo tỷ lệ phần trăm trên doanh thu theo ngành nghề."
       },
       {
        "icon": "user",
-       "title": "Thuế thu nhập cá nhân (TNCN)",
-       "text": "Thuế trên thu nhập từ hoạt động kinh doanh, cũng thường tính theo tỷ lệ % trên doanh thu theo ngành."
+       "title": "Thuế TNCN: có ngưỡng miễn",
+       "text": "Cùng ngưỡng 1 tỷ đồng. Vượt ngưỡng, cách tính phụ thuộc mức doanh thu và hướng dẫn mới của Bộ Tài chính (Thông tư 18/2026/TT-BTC)."
       }
      ]
     },
@@ -89,22 +89,22 @@
      "type": "callout",
      "kind": "info",
      "title": "Lưu ý:",
-     "text": "Kinh doanh nhiều ngành nghề thì phải khai và tính thuế riêng cho từng ngành theo tỷ lệ tương ứng."
+     "text": "Kinh doanh nhiều ngành nghề thì phải theo dõi doanh thu riêng từng ngành, và ngưỡng 1 tỷ tính trên tổng doanh thu năm của hộ."
     }
    ]
   },
   {
    "id": "thue-khoan",
    "eyebrow": "Thay đổi lớn",
-   "title": "Từ thuế khoán sang kê khai: có gì khác?",
-   "intro": "Từ ngày 01/01/2026, phương pháp thuế khoán được bãi bỏ với phần lớn hộ kinh doanh.",
+   "title": "Hết thuế khoán: hộ kinh doanh làm gì khác đi?",
+   "intro": "Từ 01/01/2026 thuế khoán chấm dứt. Số thuế không còn do cơ quan thuế ấn định.",
    "blocks": [
     {
      "type": "table",
      "head": [
       "Nội dung",
-      "Trước đây (thuế khoán)",
-      "Từ 2026 (kê khai thực tế)"
+      "Trước 2026 (thuế khoán)",
+      "Từ 2026 (theo doanh thu thực tế)"
      ],
      "rows": [
       [
@@ -113,22 +113,54 @@
        "Hộ kinh doanh tự kê khai doanh thu thực tế"
       ],
       [
-       "Số thuế phải nộp",
-       "Cố định trong kỳ, dù doanh thu thực tế cao hay thấp hơn",
-       "Tính theo doanh thu thực tế của từng kỳ"
+       "Lệ phí môn bài",
+       "Nộp hằng năm, hạn 30/01",
+       "Đã miễn, không phải nộp"
+      ],
+      [
+       "Doanh thu dưới ngưỡng",
+       "Vẫn có thể bị ấn định thuế",
+       "Từ 1 tỷ đồng/năm trở xuống: không nộp GTGT, TNCN"
       ],
       [
        "Việc cần làm",
        "Nộp theo mức đã ấn định",
-       "Ghi chép doanh thu, chi phí rồi kê khai theo kỳ"
+       "Ghi sổ doanh thu, kê khai theo kỳ, nộp thuế nếu vượt ngưỡng"
       ]
      ]
     },
     {
      "type": "callout",
      "kind": "warn",
-     "title": "Lưu ý cực kỳ quan trọng:",
-     "text": "Dù doanh thu nằm dưới ngưỡng được miễn thuế, hộ kinh doanh vẫn phải kê khai định kỳ. Miễn nộp thuế không có nghĩa là miễn kê khai."
+     "title": "Lưu ý quan trọng:",
+     "text": "Dưới ngưỡng không có nghĩa là không cần sổ sách. Bạn vẫn phải ghi chép doanh thu và thực hiện nghĩa vụ kê khai, thông tin theo hướng dẫn của cơ quan thuế để chứng minh mình dưới ngưỡng."
+    }
+   ]
+  },
+  {
+   "id": "tu-2027",
+   "eyebrow": "Lộ trình",
+   "title": "Từ năm 2027: ngưỡng tính thuế theo doanh thu lên 10 tỷ",
+   "intro": "Nhà nước nâng ngưỡng để nhiều hộ kinh doanh hơn được tính thuế đơn giản.",
+   "blocks": [
+    {
+     "type": "stats",
+     "items": [
+      {
+       "big": "1 tỷ",
+       "small": "Ngưỡng không chịu thuế, áp dụng từ 01/01/2026"
+      },
+      {
+       "big": "3 tỷ → 10 tỷ",
+       "small": "Ngưỡng tính thuế đơn giản theo doanh thu, từ kỳ 2027"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Hiểu đúng:",
+     "text": "Từ 2027, hộ kinh doanh có doanh thu dưới 10 tỷ đồng/năm được xem xét tính thuế theo tỷ lệ trên doanh thu, không cần tính theo lợi nhuận. Hộ vượt ngưỡng áp dụng phương pháp khác theo hướng dẫn. Hưng Phúc cập nhật khi có văn bản hướng dẫn chi tiết."
     }
    ]
   },
@@ -136,7 +168,7 @@
    "id": "ke-khai",
    "eyebrow": "Hướng dẫn",
    "title": "Kê khai thuế online trong 5 bước",
-   "intro": "Hầu hết hộ kinh doanh hiện nay kê khai và nộp thuế qua mạng để tiết kiệm thời gian.",
+   "intro": "Hộ kinh doanh kê khai và nộp thuế qua mạng. Vượt ngưỡng doanh thu thì kê khai theo quý.",
    "blocks": [
     {
      "type": "steps",
@@ -174,7 +206,7 @@
       "Mã số thuế của hộ kinh doanh",
       "Tài khoản thuế điện tử",
       "Sổ ghi chép doanh thu theo tháng hoặc quý",
-      "Tờ khai theo mẫu hiện hành"
+      "Tờ khai theo mẫu hiện hành của Thông tư 18/2026/TT-BTC"
      ]
     }
    ]
@@ -209,30 +241,39 @@
  ],
  "cta": {
   "title": "Cần kế toán cho hộ kinh doanh?",
-  "text": "Hưng Phúc hỗ trợ kê khai thuế, báo cáo thuế và lưu sổ sách cho hộ kinh doanh. Nhắn Zalo hoặc gọi để được tư vấn và báo giá phù hợp."
+  "text": "Hưng Phúc hỗ trợ hộ kinh doanh đối chiếu ngưỡng 1 tỷ, ghi sổ, kê khai thuế theo quy định mới. Nhắn Zalo hoặc gọi để được tư vấn và báo giá phù hợp."
  },
  "faq": [
   {
    "q": "Thuế khoán còn áp dụng cho hộ kinh doanh từ năm 2026 không?",
-   "a": "Từ ngày 01/01/2026, phương pháp thuế khoán được bãi bỏ với phần lớn hộ kinh doanh. Hộ kinh doanh chuyển sang kê khai theo doanh thu thực tế phát sinh trong kỳ."
+   "a": "Không. Từ ngày 01/01/2026 phương pháp thuế khoán đã bị bãi bỏ. Hộ kinh doanh tự kê khai doanh thu thực tế và nộp thuế theo quy định."
   },
   {
-   "q": "Doanh thu dưới ngưỡng miễn thuế có phải kê khai không?",
-   "a": "Có. Miễn nộp thuế không có nghĩa là miễn kê khai. Hộ kinh doanh vẫn phải kê khai thuế định kỳ để cơ quan thuế nắm được tình hình hoạt động."
+   "q": "Hộ kinh doanh có còn nộp lệ phí môn bài không?",
+   "a": "Không. Từ ngày 01/01/2026 hộ kinh doanh được miễn lệ phí môn bài theo Nghị quyết 198/2025/QH15. Hộ không cần nộp vào ngày 30/01 như các năm trước."
+  },
+  {
+   "q": "Doanh thu dưới 1 tỷ đồng có phải kê khai không?",
+   "a": "Dưới ngưỡng bạn không phải nộp thuế GTGT và TNCN, nhưng vẫn phải ghi chép doanh thu và thực hiện việc kê khai, thông tin theo hướng dẫn của cơ quan thuế."
+  },
+  {
+   "q": "Từ năm 2027 hộ kinh doanh tính thuế thế nào?",
+   "a": "Từ kỳ 2027, ngưỡng để tính thuế đơn giản theo doanh thu nâng từ 3 tỷ lên 10 tỷ đồng/năm. Chi tiết áp dụng còn phụ thuộc văn bản hướng dẫn mới nhất."
   },
   {
    "q": "Hộ kinh doanh có cần kế toán không?",
-   "a": "Khi kê khai theo doanh thu thực tế, hộ kinh doanh cần sổ sách ghi chép doanh thu và chi phí rõ ràng. Hộ kinh doanh nhiều ngành nghề hoặc không có thời gian nên cân nhắc thuê dịch vụ kế toán."
+   "a": "Cần sổ sách ghi chép doanh thu rõ ràng. Hộ kinh doanh nhiều ngành nghề hoặc không có thời gian nên cân nhắc thuê dịch vụ kế toán."
   }
  ],
- "conclusion": "Thuế hộ kinh doanh không khó nếu bạn nắm được 3 điều: ghi sổ doanh thu đều đặn, kê khai đúng hạn và kiểm tra quy định mới nhất. Khi cần hỗ trợ, bạn có thể liên hệ Hưng Phúc để được tư vấn.",
+ "conclusion": "Quy định mới giúp hộ kinh doanh nhẹ gánh hơn: hết thuế khoán, miễn môn bài, doanh thu đến 1 tỷ đồng không phải nộp thuế. Nhưng bạn vẫn cần ghi sổ đều đặn và kê khai đúng. Khi cần hỗ trợ, hãy liên hệ Hưng Phúc.",
  "seo": {
   "focus_keyword": "thuế hộ kinh doanh 2026",
   "secondary_keywords": [
-   "thuế khoán"
+   "thuế khoán",
+   "lệ phí môn bài"
   ],
-  "title": "Thuế Hộ Kinh Doanh 2026: Thuế Khoán, Cách Tính, Kê Khai",
-  "description": "Thuế hộ kinh doanh 2026: thuế khoán còn không, có phải nộp thuế không, cách tính và kê khai. Cập nhật 03/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+  "title": "Thuế Hộ Kinh Doanh 2026: Hết Thuế Khoán, Miễn Môn Bài, Ngưỡng 1 Tỷ",
+  "description": "Thuế hộ kinh doanh 2026: bãi bỏ thuế khoán, miễn lệ phí môn bài, ngưỡng 1 tỷ và thay đổi từ 2027. Cập nhật 03/12/2026 từ Đại Lý Thuế Hưng Phúc.",
   "slug": "thue-ho-kinh-doanh-2026"
  },
  "links": [
