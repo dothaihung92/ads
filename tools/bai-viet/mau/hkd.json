@@ -1,0 +1,257 @@
+{
+ "template": "cam-nang",
+ "keyword": "thuế hộ kinh doanh 2026",
+ "lead": "Thuế hộ kinh doanh 2026: thuế khoán còn áp dụng không, hộ kinh doanh có phải nộp thuế không, cách tính và cách kê khai. Cập nhật ngày 03/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+ "kicker": "Cẩm nang 2026",
+ "title": "Thuế hộ kinh doanh 2026: hiểu nhanh, làm đúng",
+ "summary": "Thuế khoán, cách tính, hạn kê khai và các bước kê khai trực tuyến, giải thích đơn giản cho người mới bắt đầu.",
+ "chips": [
+  "Thuế khoán",
+  "Cách tính thuế",
+  "Hạn kê khai",
+  "Hóa đơn điện tử"
+ ],
+ "hero_stats": [
+  {
+   "big": "01/01/2026",
+   "small": "Thuế khoán bị bãi bỏ với phần lớn hộ kinh doanh"
+  },
+  {
+   "big": "Ngày 20",
+   "small": "Hạn kê khai theo tháng"
+  },
+  {
+   "big": "30/01",
+   "small": "Mốc nộp lệ phí môn bài hằng năm"
+  }
+ ],
+ "hero_steps": [
+  "Ghi sổ doanh thu",
+  "Tính thuế theo ngành",
+  "Kê khai đúng hạn",
+  "Nộp tiền thuế"
+ ],
+ "illustration": "store",
+ "image_alt": "Thuế hộ kinh doanh 2026: cửa hàng, hóa đơn và lịch kê khai thuế",
+ "quick_title": "5 điều hộ kinh doanh cần biết trước tiên",
+ "note": "Quy định có thể thay đổi. Thông tin cập nhật ngày 03/12/2026. Liên hệ Hưng Phúc để kiểm tra trường hợp cụ thể của bạn.",
+ "quick": [
+  {
+   "q": "Thuế khoán còn áp dụng năm 2026 không?",
+   "a": "Theo quy định từ 01/01/2026, phương pháp thuế khoán được bãi bỏ với phần lớn hộ kinh doanh. Hộ kinh doanh chuyển sang kê khai theo doanh thu thực tế."
+  },
+  {
+   "q": "Hộ kinh doanh có phải nộp thuế không?",
+   "a": "Hộ kinh doanh có doanh thu phải kê khai theo kỳ. Có phải nộp thuế GTGT và TNCN hay không phụ thuộc ngưỡng doanh thu theo quy định hiện hành. Dù được miễn thuế vẫn phải kê khai."
+  },
+  {
+   "q": "Tính thuế như thế nào?",
+   "a": "Thuế GTGT và TNCN = doanh thu tính thuế nhân với tỷ lệ theo ngành nghề. Kinh doanh nhiều ngành thì tính riêng từng ngành."
+  },
+  {
+   "q": "Hạn kê khai khi nào?",
+   "a": "Theo tháng: chậm nhất ngày 20 của tháng sau. Theo quý: chậm nhất ngày cuối cùng của tháng đầu quý sau. Lệ phí môn bài: thường trước ngày 30/01 hằng năm."
+  },
+  {
+   "q": "Có cần kế toán không?",
+   "a": "Kê khai theo doanh thu thực tế cần sổ sách ghi chép rõ ràng. Hộ kinh doanh nhiều ngành, nhiều hóa đơn nên cân nhắc dịch vụ kế toán."
+  }
+ ],
+ "sections": [
+  {
+   "id": "ba-loai-thue",
+   "eyebrow": "Các loại thuế",
+   "title": "3 khoản thuế, phí hộ kinh doanh thường gặp",
+   "intro": "Mỗi khoản có cách tính riêng. Hầu hết đều dựa trên doanh thu và ngành nghề của bạn.",
+   "blocks": [
+    {
+     "type": "cards",
+     "min": 270,
+     "items": [
+      {
+       "icon": "tag",
+       "title": "Lệ phí môn bài",
+       "text": "Khoản phí thường niên để duy trì hoạt động kinh doanh. Thường nộp trước ngày 30/01 hằng năm, hộ mới ra hoạt động có thời hạn riêng."
+      },
+      {
+       "icon": "percent",
+       "title": "Thuế giá trị gia tăng (GTGT)",
+       "text": "Thuế gián thu, cộng vào giá bán. Hộ kinh doanh thu hộ và nộp cho nhà nước, thường tính theo tỷ lệ % trên doanh thu."
+      },
+      {
+       "icon": "user",
+       "title": "Thuế thu nhập cá nhân (TNCN)",
+       "text": "Thuế trên thu nhập từ hoạt động kinh doanh, cũng thường tính theo tỷ lệ % trên doanh thu theo ngành."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Lưu ý:",
+     "text": "Kinh doanh nhiều ngành nghề thì phải khai và tính thuế riêng cho từng ngành theo tỷ lệ tương ứng."
+    }
+   ]
+  },
+  {
+   "id": "thue-khoan",
+   "eyebrow": "Thay đổi lớn",
+   "title": "Từ thuế khoán sang kê khai: có gì khác?",
+   "intro": "Từ ngày 01/01/2026, phương pháp thuế khoán được bãi bỏ với phần lớn hộ kinh doanh.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Nội dung",
+      "Trước đây (thuế khoán)",
+      "Từ 2026 (kê khai thực tế)"
+     ],
+     "rows": [
+      [
+       "Doanh thu tính thuế",
+       "Cơ quan thuế ấn định mức doanh thu",
+       "Hộ kinh doanh tự kê khai doanh thu thực tế"
+      ],
+      [
+       "Số thuế phải nộp",
+       "Cố định trong kỳ, dù doanh thu thực tế cao hay thấp hơn",
+       "Tính theo doanh thu thực tế của từng kỳ"
+      ],
+      [
+       "Việc cần làm",
+       "Nộp theo mức đã ấn định",
+       "Ghi chép doanh thu, chi phí rồi kê khai theo kỳ"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warn",
+     "title": "Lưu ý cực kỳ quan trọng:",
+     "text": "Dù doanh thu nằm dưới ngưỡng được miễn thuế, hộ kinh doanh vẫn phải kê khai định kỳ. Miễn nộp thuế không có nghĩa là miễn kê khai."
+    }
+   ]
+  },
+  {
+   "id": "ke-khai",
+   "eyebrow": "Hướng dẫn",
+   "title": "Kê khai thuế online trong 5 bước",
+   "intro": "Hầu hết hộ kinh doanh hiện nay kê khai và nộp thuế qua mạng để tiết kiệm thời gian.",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "icon": "globe",
+       "title": "Vào Cổng Dịch vụ công",
+       "text": "Truy cập dichvucong.gdt.gov.vn của Tổng cục Thuế."
+      },
+      {
+       "icon": "user",
+       "title": "Đăng nhập",
+       "text": "Dùng mã số thuế và mật khẩu. Hộ kinh doanh 10 số có thể dùng CCCD của chủ hộ."
+      },
+      {
+       "icon": "file",
+       "title": "Chọn tờ khai",
+       "text": "Tìm tờ khai thuế dành cho cá nhân, hộ kinh doanh."
+      },
+      {
+       "icon": "edit",
+       "title": "Điền doanh thu",
+       "text": "Nhập kỳ kê khai, ngành nghề, doanh thu tính thuế. Hệ thống tự tính số thuế."
+      },
+      {
+       "icon": "send",
+       "title": "Ký và nộp",
+       "text": "Ký điện tử, gửi tờ khai rồi nộp tiền thuế qua ngân hàng điện tử hoặc cổng dịch vụ công."
+      }
+     ]
+    },
+    {
+     "type": "checklist",
+     "items": [
+      "Mã số thuế của hộ kinh doanh",
+      "Tài khoản thuế điện tử",
+      "Sổ ghi chép doanh thu theo tháng hoặc quý",
+      "Tờ khai theo mẫu hiện hành"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-can-ke-toan",
+   "eyebrow": "Lựa chọn",
+   "title": "Hộ kinh doanh có cần kế toán không?",
+   "intro": "Mức độ cần hỗ trợ phụ thuộc quy mô của bạn.",
+   "blocks": [
+    {
+     "type": "two",
+     "left": {
+      "title": "Có thể tự làm khi",
+      "items": [
+       "Chỉ kinh doanh một ngành",
+       "Ít giao dịch, ít hóa đơn",
+       "Quen dùng cổng thuế điện tử"
+      ]
+     },
+     "right": {
+      "title": "Nên thuê kế toán khi",
+      "items": [
+       "Kinh doanh nhiều ngành nghề",
+       "Nhiều hóa đơn, nhiều kênh bán hàng",
+       "Không có thời gian ghi sổ và kê khai đúng hạn"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Cần kế toán cho hộ kinh doanh?",
+  "text": "Hưng Phúc hỗ trợ kê khai thuế, báo cáo thuế và lưu sổ sách cho hộ kinh doanh. Nhắn Zalo hoặc gọi để được tư vấn và báo giá phù hợp."
+ },
+ "faq": [
+  {
+   "q": "Thuế khoán còn áp dụng cho hộ kinh doanh từ năm 2026 không?",
+   "a": "Từ ngày 01/01/2026, phương pháp thuế khoán được bãi bỏ với phần lớn hộ kinh doanh. Hộ kinh doanh chuyển sang kê khai theo doanh thu thực tế phát sinh trong kỳ."
+  },
+  {
+   "q": "Doanh thu dưới ngưỡng miễn thuế có phải kê khai không?",
+   "a": "Có. Miễn nộp thuế không có nghĩa là miễn kê khai. Hộ kinh doanh vẫn phải kê khai thuế định kỳ để cơ quan thuế nắm được tình hình hoạt động."
+  },
+  {
+   "q": "Hộ kinh doanh có cần kế toán không?",
+   "a": "Khi kê khai theo doanh thu thực tế, hộ kinh doanh cần sổ sách ghi chép doanh thu và chi phí rõ ràng. Hộ kinh doanh nhiều ngành nghề hoặc không có thời gian nên cân nhắc thuê dịch vụ kế toán."
+  }
+ ],
+ "conclusion": "Thuế hộ kinh doanh không khó nếu bạn nắm được 3 điều: ghi sổ doanh thu đều đặn, kê khai đúng hạn và kiểm tra quy định mới nhất. Khi cần hỗ trợ, bạn có thể liên hệ Hưng Phúc để được tư vấn.",
+ "seo": {
+  "focus_keyword": "thuế hộ kinh doanh 2026",
+  "secondary_keywords": [
+   "thuế khoán"
+  ],
+  "title": "Thuế Hộ Kinh Doanh 2026: Thuế Khoán, Cách Tính, Kê Khai",
+  "description": "Thuế hộ kinh doanh 2026: thuế khoán còn không, có phải nộp thuế không, cách tính và kê khai. Cập nhật 03/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+  "slug": "thue-ho-kinh-doanh-2026"
+ },
+ "links": [
+  {
+   "text": "Bảng giá dịch vụ kế toán hộ kinh doanh",
+   "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/#doi-tuong"
+  },
+  {
+   "text": "Mức phạt chậm nộp tờ khai thuế mới nhất",
+   "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-to-khai-thue/"
+  },
+  {
+   "text": "Hướng dẫn thành lập hộ kinh doanh",
+   "href": "https://dailythuehungphuc.com/huong-dan-thanh-lap-ho-kinh-doanh/"
+  },
+  {
+   "text": "Cổng Dịch vụ công của Tổng cục Thuế",
+   "href": "https://dichvucong.gdt.gov.vn/",
+   "ext": true
+  }
+ ]
+}
