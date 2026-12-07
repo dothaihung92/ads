@@ -44,6 +44,22 @@ def ill(kind, T):
         body = '<rect x="40" y="96" width="230" height="140" rx="10" fill="#fff"/><path d="M30 96 L52 52 H258 L280 96 Z" fill="%s"/><rect x="164" y="122" width="82" height="114" rx="6" fill="%s"/><rect x="64" y="122" width="82" height="62" rx="6" fill="%s"/><rect x="300" y="70" width="190" height="150" rx="14" fill="#fff"/><rect x="318" y="88" width="90" height="10" rx="5" fill="%s"/><rect x="318" y="112" width="140" height="7" rx="3.5" fill="#C9D3E6"/><rect x="318" y="128" width="120" height="7" rx="3.5" fill="#C9D3E6"/><rect x="318" y="168" width="154" height="34" rx="10" fill="%s"/><circle cx="478" cy="76" r="22" fill="%s"/><path d="M468 76l7 7 13-15" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/>' % (a, d, t, d, t, a)
     elif kind == "calendar":
         body = '<rect x="90" y="50" width="340" height="200" rx="20" fill="#fff"/><rect x="90" y="50" width="340" height="52" rx="20" fill="%s"/>' % a + "".join('<rect x="%d" y="%d" width="38" height="30" rx="8" fill="%s"/>' % (116 + (i % 6) * 52, 124 + (i // 6) * 42, t if i != 8 else a) for i in range(18)) + '<circle cx="410" cy="60" r="20" fill="%s"/>' % d
+    elif kind == "invoice":
+        body = (f'<rect x="150" y="70" width="230" height="170" rx="14" fill="{t}"/>'
+                f'<rect x="130" y="52" width="230" height="170" rx="14" fill="#fff" stroke="{d}" stroke-width="3"/>'
+                + "".join(f'<rect x="156" y="{86+i*30}" width="{150-(i%2)*40}" height="12" rx="6" fill="{d}" opacity=".18"/>' for i in range(4))
+                + f'<circle cx="352" cy="196" r="46" fill="{a}"/><path d="M332 196l14 14 28-30" fill="none" stroke="{d}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>'
+                + f'<rect x="70" y="150" width="78" height="14" rx="7" fill="{a}"/><rect x="70" y="176" width="52" height="14" rx="7" fill="{d}" opacity=".25"/>')
+    elif kind == "team":
+        body = (f'<rect x="60" y="190" width="400" height="22" rx="11" fill="{t}"/>'
+                f'<circle cx="190" cy="104" r="36" fill="{d}"/><path d="M120 206c0-44 31-72 70-72s70 28 70 72z" fill="{d}"/>'
+                f'<circle cx="330" cy="116" r="32" fill="{a}"/><path d="M268 206c0-40 28-64 62-64s62 24 62 64z" fill="{a}"/>'
+                f'<rect x="212" y="40" width="100" height="62" rx="12" fill="#fff" stroke="{d}" stroke-width="3"/><path d="M236 72l16 16 28-32" fill="none" stroke="{a}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>')
+    elif kind == "report":
+        body = (f'<rect x="80" y="44" width="360" height="212" rx="20" fill="#fff" stroke="{d}" stroke-width="3"/>'
+                + "".join(f'<rect x="{118+i*62}" y="{208-h}" width="40" height="{h}" rx="8" fill="{a if i==3 else d}" opacity="{1 if i==3 else .75}"/>' for i, h in enumerate([50, 80, 112, 146]))
+                + f'<rect x="118" y="70" width="120" height="12" rx="6" fill="{d}" opacity=".2"/><rect x="118" y="92" width="80" height="12" rx="6" fill="{d}" opacity=".2"/>'
+                + f'<circle cx="396" cy="84" r="24" fill="{a}"/><path d="M386 84l8 8 14-16" fill="none" stroke="{d}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>')
     else:  # question / steps
         body = '<circle cx="260" cy="140" r="96" fill="%s"/><circle cx="260" cy="140" r="64" fill="#fff"/><text x="260" y="168" text-anchor="middle" font-size="86" font-weight="700" fill="%s" font-family="Be Vietnam Pro,Arial,sans-serif">?</text><circle cx="120" cy="80" r="18" fill="%s"/><circle cx="410" cy="210" r="24" fill="%s"/><rect x="60" y="190" width="70" height="14" rx="7" fill="%s"/>' % (a, d, t, t, t)
     s = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300"><rect width="520" height="300" rx="24" fill="none"/>%s</svg>' % body
@@ -92,6 +108,7 @@ def build(spec, tname=None):
             li = lambda xs, c: "".join("<li>%s</li>" % x for x in xs)
             return '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%%),1fr));gap:16px"><div style="background:#fff;border:1px solid %s;border-radius:%dpx;padding:24px"><h3 style="margin:0 0 10px;font-size:20px;color:%s">%s</h3><ul style="margin:0;padding-left:20px;color:%s;line-height:1.7">%s</ul></div><div style="background:%s;border-radius:%dpx;padding:24px"><h3 style="margin:0 0 10px;font-size:20px;color:%s">%s</h3><ul style="margin:0;padding-left:20px;color:#EDEAF7;line-height:1.7">%s</ul></div></div>' % (T["line"], R, T["ink"], L["title"], T["body"], li(L["items"], 0), T["dark"], R, T["accent"], Rr["title"], li(Rr["items"], 0))
         if ty == "stats": return '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:6px">%s</div>' % "".join('<div style="background:%s;color:#fff;border-radius:%dpx;padding:20px"><div style="font-size:clamp(28px,3.4vw,42px);font-weight:700;color:%s;line-height:1.1">%s</div><div style="margin-top:6px;font-size:15px;color:#E6E9F5">%s</div></div>' % (T["dark"], R, T["accent"], x["big"], x["small"]) for x in b["items"])
+        if ty == "figure": return '<figure style="margin:20px 0 0;max-width:560px">%s<figcaption style="margin-top:8px;font-size:14.5px;color:%s">%s</figcaption></figure>' % (img(b["kind"], T, b["alt"]), T["mute"], b.get("caption", ""))
         if ty == "text": return '<div style="color:%s;max-width:46em">%s</div>' % (T["body"], b["html"])
         return ""
     tel = '<a class="h4-btn h4-btn-amber" href="tel:0986883137" style="background:%s;color:%s">Gọi 098.688.3137</a>' % (T["accent"], T["accent_txt"])
