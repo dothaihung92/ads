@@ -113,7 +113,13 @@
       "Nộp báo cáo thuế và báo cáo tài chính",
       "Quyết toán thuế cuối năm",
       "Làm việc với cơ quan thuế thay doanh nghiệp"
-     ]
+     ],
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/d%E1%BB%8Bch-v%E1%BB%A5-k%E1%BA%BF-to%C3%A1n-h%C6%B0ng-ph%C3%BAc-01-1-1024x750.jpg",
+      "alt": "Nhân viên kế toán Hưng Phúc kiểm tra hóa đơn, chứng từ tại bàn làm việc",
+      "w": 1024,
+      "h": 750
+     }
     },
     {
      "type": "callout",
@@ -352,7 +358,13 @@
      "side": "left",
      "alt": "Một kế toán và một quản lý phụ trách hồ sơ của doanh nghiệp",
      "title": "Một kế toán và một quản lý cho mỗi doanh nghiệp",
-     "text": "Kế toán phụ trách sổ sách hằng ngày, quản lý theo dõi và kiểm tra hồ sơ trước khi nộp."
+     "text": "Kế toán phụ trách sổ sách hằng ngày, quản lý theo dõi và kiểm tra hồ sơ trước khi nộp.",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-1-1.jpg",
+      "alt": "Nhân viên kế toán trao đổi và làm việc trên máy tính tại văn phòng Hưng Phúc",
+      "w": 600,
+      "h": 523
+     }
     }
    ]
   },
@@ -373,7 +385,13 @@
       "Bảo mật số liệu của doanh nghiệp",
       "Tư vấn miễn phí, báo giá trong ngày",
       "Làm việc với cơ quan thuế thay doanh nghiệp"
-     ]
+     ],
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Nhân viên tư vấn Hưng Phúc tiếp nhận cuộc gọi của khách hàng tại văn phòng",
+      "w": 600,
+      "h": 523
+     }
     }
    ]
   }
@@ -449,5 +467,11 @@
    "href": "https://dichvucong.gdt.gov.vn/",
    "ext": true
   }
- ]
+ ],
+ "hero_image": {
+  "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/d%E1%BB%8Bch-v%E1%BB%A5-k%E1%BA%BF-to%C3%A1n-h%C6%B0ng-ph%C3%BAc-1-1024x750.jpg",
+  "alt": "Văn phòng kế toán với tủ hồ sơ và nhân viên đang làm việc, dịch vụ kế toán trọn gói Hưng Phúc",
+  "w": 1024,
+  "h": 750
+ }
 }
