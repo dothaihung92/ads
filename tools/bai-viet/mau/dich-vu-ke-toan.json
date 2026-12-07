@@ -32,7 +32,7 @@
   "Bàn giao hồ sơ",
   "Hưng Phúc kê khai"
  ],
- "illustration": "store",
+ "illustration": "office",
  "image_alt": "Dịch vụ kế toán trọn gói tại TP.HCM: sổ sách, hóa đơn và báo cáo thuế",
  "quick_title": "Dịch vụ kế toán trọn gói: 5 điều cần biết",
  "note": "Thông tin cập nhật ngày 07/12/2026. Phí thực tế phụ thuộc số hóa đơn của doanh nghiệp. Liên hệ Hưng Phúc để được báo giá cụ thể.",
@@ -102,10 +102,18 @@
      ]
     },
     {
-     "type": "figure",
-     "kind": "report",
-     "alt": "Dịch vụ kế toán trọn gói: kê khai thuế, báo cáo thuế và quyết toán cuối năm",
-     "caption": "Kê khai thuế, báo cáo thuế và quyết toán cuối năm do Hưng Phúc thực hiện."
+     "type": "split",
+     "kind": "tax",
+     "side": "left",
+     "alt": "Dịch vụ kế toán trọn gói: kê khai thuế, báo cáo thuế và quyết toán cuối năm cho doanh nghiệp",
+     "title": "Giao việc một lần, Hưng Phúc lo từ ghi sổ đến nộp báo cáo",
+     "text": "Bạn gửi hóa đơn và chứng từ, phần còn lại do kế toán phụ trách và quản lý của Hưng Phúc thực hiện.",
+     "items": [
+      "Kê khai thuế đúng hạn qua cổng thuế điện tử",
+      "Nộp báo cáo thuế và báo cáo tài chính",
+      "Quyết toán thuế cuối năm",
+      "Làm việc với cơ quan thuế thay doanh nghiệp"
+     ]
     },
     {
      "type": "callout",
@@ -219,16 +227,17 @@
      ]
     },
     {
-     "type": "callout",
-     "kind": "info",
-     "title": "Cách xem phí:",
-     "text": "Chọn cột đúng lĩnh vực của bạn, rồi tìm dòng khớp số hóa đơn dự kiến mỗi quý. Hưng Phúc báo giá cụ thể trong ngày."
-    },
-    {
-     "type": "figure",
-     "kind": "invoice",
-     "alt": "Bảng phí dịch vụ kế toán trọn gói tính theo số hóa đơn mỗi quý",
-     "caption": "Phí dịch vụ kế toán trọn gói tính theo số hóa đơn."
+     "type": "split",
+     "kind": "calc",
+     "side": "right",
+     "alt": "Cách tính phí dịch vụ kế toán trọn gói theo số hóa đơn mỗi quý",
+     "title": "Cách xem phí trong 3 bước",
+     "text": "Phí tính theo số hóa đơn phát sinh mỗi quý và lĩnh vực hoạt động.",
+     "items": [
+      "Chọn cột đúng lĩnh vực của bạn trong bảng trên",
+      "Đếm số hóa đơn dự kiến mỗi quý",
+      "Đối chiếu dòng khớp, Hưng Phúc báo giá cụ thể trong ngày"
+     ]
     },
     {
      "type": "text",
@@ -338,10 +347,12 @@
      }
     },
     {
-     "type": "figure",
+     "type": "split",
      "kind": "team",
-     "alt": "Một kế toán và một quản lý phụ trách hồ sơ doanh nghiệp",
-     "caption": "Mỗi doanh nghiệp có một kế toán phụ trách và một quản lý theo dõi."
+     "side": "left",
+     "alt": "Một kế toán và một quản lý phụ trách hồ sơ của doanh nghiệp",
+     "title": "Một kế toán và một quản lý cho mỗi doanh nghiệp",
+     "text": "Kế toán phụ trách sổ sách hằng ngày, quản lý theo dõi và kiểm tra hồ sơ trước khi nộp."
     }
    ]
   },
@@ -352,7 +363,11 @@
    "intro": "Các điều dưới đây là điều bạn nên kiểm tra với bất kỳ đơn vị kế toán nào.",
    "blocks": [
     {
-     "type": "checklist",
+     "type": "split",
+     "kind": "secure",
+     "side": "right",
+     "alt": "Cam kết bảo mật số liệu và trách nhiệm của Hưng Phúc với doanh nghiệp",
+     "title": "Cam kết của Hưng Phúc",
      "items": [
       "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế",
       "Bảo mật số liệu của doanh nghiệp",

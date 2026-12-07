@@ -44,6 +44,40 @@ def ill(kind, T):
         body = '<rect x="40" y="96" width="230" height="140" rx="10" fill="#fff"/><path d="M30 96 L52 52 H258 L280 96 Z" fill="%s"/><rect x="164" y="122" width="82" height="114" rx="6" fill="%s"/><rect x="64" y="122" width="82" height="62" rx="6" fill="%s"/><rect x="300" y="70" width="190" height="150" rx="14" fill="#fff"/><rect x="318" y="88" width="90" height="10" rx="5" fill="%s"/><rect x="318" y="112" width="140" height="7" rx="3.5" fill="#C9D3E6"/><rect x="318" y="128" width="120" height="7" rx="3.5" fill="#C9D3E6"/><rect x="318" y="168" width="154" height="34" rx="10" fill="%s"/><circle cx="478" cy="76" r="22" fill="%s"/><path d="M468 76l7 7 13-15" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/>' % (a, d, t, d, t, a)
     elif kind == "calendar":
         body = '<rect x="90" y="50" width="340" height="200" rx="20" fill="#fff"/><rect x="90" y="50" width="340" height="52" rx="20" fill="%s"/>' % a + "".join('<rect x="%d" y="%d" width="38" height="30" rx="8" fill="%s"/>' % (116 + (i % 6) * 52, 124 + (i // 6) * 42, t if i != 8 else a) for i in range(18)) + '<circle cx="410" cy="60" r="20" fill="%s"/>' % d
+    elif kind == "office":
+        body = (f'<circle cx="400" cy="90" r="110" fill="{t}"/>'
+                f'<rect x="40" y="226" width="440" height="16" rx="8" fill="{d}"/><rect x="70" y="242" width="12" height="40" rx="4" fill="{d}" opacity=".6"/><rect x="438" y="242" width="12" height="40" rx="4" fill="{d}" opacity=".6"/>'
+                f'<rect x="148" y="52" width="210" height="140" rx="14" fill="#fff" stroke="{d}" stroke-width="4"/><rect x="164" y="68" width="178" height="108" rx="8" fill="{t}"/>'
+                + "".join(f'<rect x="{182+i*36}" y="{160-h}" width="22" height="{h}" rx="5" fill="{a if i==4 else d}" opacity="{1 if i==4 else .7}"/>' for i, h in enumerate([28, 46, 38, 62, 84]))
+                + f'<rect x="236" y="192" width="22" height="22" fill="{d}" opacity=".7"/><rect x="214" y="212" width="66" height="14" rx="7" fill="{d}"/>'
+                f'<circle cx="352" cy="62" r="24" fill="{a}"/><path d="M341 62l8 8 14-16" fill="none" stroke="{d}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+                f'<rect x="372" y="138" width="78" height="88" rx="12" fill="{d}"/><rect x="384" y="150" width="54" height="20" rx="5" fill="{a}"/>'
+                + "".join(f'<circle cx="{392+c*20}" cy="{188+r*16}" r="5" fill="#fff" opacity=".85"/>' for r in range(2) for c in range(3))
+                + f'<rect x="56" y="156" width="74" height="70" rx="8" fill="#fff" stroke="{d}" stroke-width="3"/><rect x="68" y="172" width="44" height="8" rx="4" fill="{d}" opacity=".25"/><rect x="68" y="190" width="34" height="8" rx="4" fill="{a}"/><rect x="68" y="206" width="44" height="8" rx="4" fill="{d}" opacity=".25"/>'
+                f'<path d="M462 226h30l-4 -26h-22z" fill="{a}"/><path d="M477 200c-14-8-18-26-10-38 8 14 12 20 10 38zM477 200c10-6 16-22 8-34-6 12-8 20-8 34z" fill="{d}" opacity=".75"/>')
+    elif kind == "calc":
+        body = (f'<circle cx="260" cy="150" r="120" fill="{t}"/>'
+                f'<path d="M150 40h160v196l-16-12-16 12-16-12-16 12-16-12-16 12-16-12-16 12z" fill="#fff" stroke="{d}" stroke-width="4" stroke-linejoin="round"/>'
+                + "".join(f'<rect x="172" y="{66+i*30}" width="{96-(i%2)*30}" height="10" rx="5" fill="{d}" opacity=".22"/><rect x="278" y="{66+i*30}" width="16" height="10" rx="5" fill="{d}" opacity=".5"/>' for i in range(5))
+                + f'<rect x="172" y="212" width="122" height="0" fill="{d}"/>'
+                f'<ellipse cx="370" cy="214" rx="46" ry="14" fill="{a}"/><rect x="324" y="190" width="92" height="24" fill="{a}"/><ellipse cx="370" cy="190" rx="46" ry="14" fill="{a}" opacity=".85"/>'
+                f'<ellipse cx="370" cy="166" rx="46" ry="14" fill="{a}"/><rect x="324" y="166" width="92" height="24" fill="{a}" opacity=".9"/><ellipse cx="370" cy="166" rx="46" ry="14" fill="#fff" opacity=".35"/>'
+                f'<circle cx="370" cy="108" r="30" fill="{d}"/><text x="370" y="120" text-anchor="middle" font-size="34" font-weight="700" fill="#fff" font-family="Be Vietnam Pro,Arial,sans-serif">đ</text>')
+    elif kind == "tax":
+        body = (f'<circle cx="260" cy="150" r="124" fill="{t}"/>'
+                f'<path d="M150 112l110-58 110 58z" fill="{d}"/><rect x="150" y="112" width="220" height="12" fill="{d}" opacity=".85"/>'
+                + "".join(f'<rect x="{170+i*50}" y="128" width="26" height="76" rx="4" fill="#fff" stroke="{d}" stroke-width="3"/>' for i in range(4))
+                + f'<rect x="136" y="206" width="248" height="18" rx="6" fill="{d}"/><rect x="122" y="224" width="276" height="14" rx="6" fill="{d}" opacity=".7"/>'
+                f'<circle cx="260" cy="88" r="12" fill="{a}"/>'
+                f'<rect x="380" y="150" width="86" height="104" rx="10" fill="#fff" stroke="{d}" stroke-width="3"/><rect x="394" y="166" width="58" height="8" rx="4" fill="{d}" opacity=".25"/><rect x="394" y="184" width="40" height="8" rx="4" fill="{d}" opacity=".25"/>'
+                f'<circle cx="436" cy="226" r="22" fill="{a}"/><path d="M426 226l7 7 13-14" fill="none" stroke="{d}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>')
+    elif kind == "secure":
+        body = (f'<circle cx="260" cy="150" r="124" fill="{t}"/>'
+                f'<path d="M260 36l92 34v76c0 58-40 92-92 114-52-22-92-56-92-114V70z" fill="{d}"/>'
+                f'<path d="M260 58l72 26v62c0 46-30 74-72 92-42-18-72-46-72-92V84z" fill="#fff" opacity=".12"/>'
+                f'<rect x="224" y="124" width="72" height="62" rx="12" fill="{a}"/><path d="M238 124v-16a22 22 0 0 1 44 0v16" fill="none" stroke="{a}" stroke-width="10"/><circle cx="260" cy="152" r="8" fill="{d}"/><rect x="257" y="156" width="6" height="18" rx="3" fill="{d}"/>'
+                f'<rect x="64" y="170" width="70" height="86" rx="8" fill="#fff" stroke="{d}" stroke-width="3"/><rect x="76" y="186" width="46" height="8" rx="4" fill="{d}" opacity=".25"/><rect x="76" y="204" width="34" height="8" rx="4" fill="{d}" opacity=".25"/>'
+                f'<circle cx="440" cy="84" r="26" fill="{a}"/><path d="M429 84l8 8 15-17" fill="none" stroke="{d}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>')
     elif kind == "invoice":
         body = (f'<rect x="150" y="70" width="230" height="170" rx="14" fill="{t}"/>'
                 f'<rect x="130" y="52" width="230" height="170" rx="14" fill="#fff" stroke="{d}" stroke-width="3"/>'
@@ -108,6 +142,11 @@ def build(spec, tname=None):
             li = lambda xs, c: "".join("<li>%s</li>" % x for x in xs)
             return '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%%),1fr));gap:16px"><div style="background:#fff;border:1px solid %s;border-radius:%dpx;padding:24px"><h3 style="margin:0 0 10px;font-size:20px;color:%s">%s</h3><ul style="margin:0;padding-left:20px;color:%s;line-height:1.7">%s</ul></div><div style="background:%s;border-radius:%dpx;padding:24px"><h3 style="margin:0 0 10px;font-size:20px;color:%s">%s</h3><ul style="margin:0;padding-left:20px;color:#EDEAF7;line-height:1.7">%s</ul></div></div>' % (T["line"], R, T["ink"], L["title"], T["body"], li(L["items"], 0), T["dark"], R, T["accent"], Rr["title"], li(Rr["items"], 0))
         if ty == "stats": return '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:6px">%s</div>' % "".join('<div style="background:%s;color:#fff;border-radius:%dpx;padding:20px"><div style="font-size:clamp(28px,3.4vw,42px);font-weight:700;color:%s;line-height:1.1">%s</div><div style="margin-top:6px;font-size:15px;color:#E6E9F5">%s</div></div>' % (T["dark"], R, T["accent"], x["big"], x["small"]) for x in b["items"])
+        if ty == "split":
+            rev = "flex-direction:row-reverse;" if b.get("side") == "right" else ""
+            lis = "".join('<li style="display:flex;gap:10px;align-items:flex-start;margin:0 0 10px"><span style="flex:0 0 auto;color:%s;margin-top:2px">%s</span><span>%s</span></li>' % (T["tint_ico"], svg("check", 22), x) for x in b.get("items", []))
+            txt = ('<h3 style="margin:0 0 8px;font-size:clamp(22px,2.4vw,28px);line-height:1.25;font-weight:700;color:%s">%s</h3>' % (T["ink"], b["title"]) if b.get("title") else "") + ('<p style="margin:0 0 14px;color:%s">%s</p>' % (T["body"], b["text"]) if b.get("text") else "") + ('<ul style="list-style:none;margin:0;padding:0;color:%s">%s</ul>' % (T["body"], lis) if lis else "")
+            return '<div style="display:flex;flex-wrap:wrap;%sgap:22px 40px;align-items:center;margin-top:22px"><div style="flex:1 1 300px;min-width:0;background:%s;border-radius:%dpx;padding:16px">%s</div><div style="flex:1 1 300px;min-width:0">%s</div></div>' % (rev, T["tint"], R, img(b["kind"], T, b["alt"]), txt)
         if ty == "figure": return '<figure style="margin:20px 0 0;max-width:560px">%s<figcaption style="margin-top:8px;font-size:14.5px;color:%s">%s</figcaption></figure>' % (img(b["kind"], T, b["alt"]), T["mute"], b.get("caption", ""))
         if ty == "text": return '<div style="color:%s;max-width:46em">%s</div>' % (T["body"], b["html"])
         return ""
