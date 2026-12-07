@@ -1,0 +1,140 @@
+{
+ "template": "cam-nang",
+ "hero_h1": true,
+ "keyword": "dịch vụ kế toán trọn gói",
+ "lead": "Dịch vụ kế toán trọn gói tại TP.HCM từ 900.000đ/quý: kê khai thuế, báo cáo thuế, sổ sách và quyết toán năm do Đại Lý Thuế Hưng Phúc thực hiện, tư vấn miễn phí và báo giá trong ngày.",
+ "kicker": "Đại Lý Thuế Hưng Phúc · TP.HCM",
+ "title": "Dịch vụ kế toán trọn gói tại TP.HCM",
+ "summary": "Giao việc kế toán và thuế cho Hưng Phúc: mỗi doanh nghiệp có một kế toán phụ trách và một quản lý theo dõi. Phí từ 900.000đ/quý, tính theo số hóa đơn.",
+ "chips": ["Từ 900.000đ/quý", "Tính theo số hóa đơn", "Báo giá trong ngày", "Bảo mật số liệu"],
+ "hero_stats": [
+  {"big": "900.000đ", "small": "Mức phí khởi điểm mỗi quý"},
+  {"big": "1 + 1", "small": "Một kế toán và một quản lý phụ trách"},
+  {"big": "Trong ngày", "small": "Báo giá sau khi nhận thông tin"}
+ ],
+ "hero_steps": ["Liên hệ tư vấn", "Nhận báo giá", "Bàn giao hồ sơ", "Hưng Phúc kê khai"],
+ "illustration": "store",
+ "image_alt": "Dịch vụ kế toán trọn gói tại TP.HCM: sổ sách, hóa đơn và báo cáo thuế",
+ "quick_title": "Dịch vụ kế toán trọn gói: 5 điều cần biết",
+ "note": "Thông tin cập nhật ngày 07/12/2026. Phí thực tế phụ thuộc số hóa đơn của doanh nghiệp. Liên hệ Hưng Phúc để được báo giá cụ thể.",
+ "quick": [
+  {"q": "Dịch vụ kế toán trọn gói là gì?", "a": "Là hình thức doanh nghiệp giao toàn bộ công việc kế toán và thuế cho đơn vị bên ngoài: ghi sổ, kê khai thuế, báo cáo thuế và quyết toán cuối năm."},
+  {"q": "Phí dịch vụ kế toán trọn gói bao nhiêu?", "a": "Từ 900.000đ/quý. Phí tính theo số hóa đơn phát sinh, nên Hưng Phúc báo giá cụ thể trong ngày sau khi nhận thông tin."},
+  {"q": "Ai phụ trách công việc?", "a": "Mỗi doanh nghiệp có một kế toán phụ trách và một quản lý theo dõi hồ sơ."},
+  {"q": "Công ty mới thành lập dùng được không?", "a": "Được. Dịch vụ kế toán trọn gói phù hợp công ty mới thành lập và doanh nghiệp nhỏ chưa muốn tuyển kế toán nội bộ."},
+  {"q": "Nếu làm sai và bị phạt thuế thì sao?", "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi với Hưng Phúc."}
+ ],
+ "sections": [
+  {
+   "id": "gom-gi",
+   "eyebrow": "Phạm vi công việc",
+   "title": "Dịch vụ kế toán trọn gói gồm những gì?",
+   "intro": "Hưng Phúc nhận các công việc kế toán và thuế thường gặp của doanh nghiệp nhỏ, để bạn tập trung vào kinh doanh.",
+   "blocks": [
+    {"type": "cards", "min": 270, "items": [
+     {"icon": "file", "title": "Kê khai thuế hàng tháng hoặc hàng quý", "text": "Lập và nộp tờ khai thuế qua cổng thuế điện tử, đúng hạn theo quy định."},
+     {"icon": "book", "title": "Sổ sách và chứng từ", "text": "Ghi chép, phân loại và lưu trữ hóa đơn, chứng từ để số liệu luôn rõ ràng."},
+     {"icon": "calendar", "title": "Báo cáo thuế và báo cáo tài chính", "text": "Nộp báo cáo thuế theo quý và báo cáo tài chính cuối năm."},
+     {"icon": "bank", "title": "Quyết toán thuế cuối năm", "text": "Lập hồ sơ quyết toán thuế cuối năm cho doanh nghiệp."},
+     {"icon": "shield", "title": "Làm việc với cơ quan thuế", "text": "Hưng Phúc làm việc với cơ quan thuế thay doanh nghiệp khi có yêu cầu."},
+     {"icon": "users", "title": "Một kế toán và một quản lý", "text": "Một kế toán phụ trách sổ sách, một quản lý theo dõi và kiểm tra hồ sơ."}
+    ]},
+    {"type": "callout", "kind": "info", "title": "Lưu ý:", "text": "Khối lượng công việc phụ thuộc số hóa đơn và loại hình doanh nghiệp. Hưng Phúc báo giá cụ thể trong ngày."}
+   ]
+  },
+  {
+   "id": "chi-phi",
+   "eyebrow": "Chi phí",
+   "title": "Chi phí dịch vụ kế toán trọn gói",
+   "intro": "Phí tính theo số hóa đơn nên doanh nghiệp ít giao dịch trả ít hơn, doanh nghiệp nhiều hóa đơn trả theo khối lượng thật.",
+   "blocks": [
+    {"type": "stats", "items": [
+     {"big": "900.000đ", "small": "Mức phí khởi điểm mỗi quý"},
+     {"big": "Theo hóa đơn", "small": "Phí tính theo số hóa đơn phát sinh"},
+     {"big": "Trong ngày", "small": "Báo giá sau khi nhận thông tin"}
+    ]},
+    {"type": "text", "html": "<p style=\"margin:14px 0 0\">Để xem chi tiết các mức phí, bạn có thể tham khảo <a href=\"https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/\">bảng giá dịch vụ kế toán trọn gói</a> của Hưng Phúc hoặc nhắn Zalo để được báo giá đúng số hóa đơn của bạn.</p>"}
+   ]
+  },
+  {
+   "id": "so-sanh",
+   "eyebrow": "Lựa chọn",
+   "title": "Thuê dịch vụ kế toán thuê ngoài hay tự tuyển kế toán?",
+   "intro": "Hai cách làm khác nhau về chi phí, nhân sự và trách nhiệm.",
+   "blocks": [
+    {"type": "table", "head": ["Tiêu chí", "Tự tuyển kế toán nội bộ", "Dịch vụ kế toán trọn gói"], "rows": [
+     ["Chi phí", "Lương và bảo hiểm cố định hàng tháng", "Tính theo số hóa đơn, từ 900.000đ/quý"],
+     ["Nhân sự", "Tự tuyển, quản lý, tìm người thay khi nghỉ việc", "Có một kế toán phụ trách và một quản lý theo dõi"],
+     ["Làm việc với cơ quan thuế", "Do nhân sự nội bộ thực hiện", "Hưng Phúc làm việc với cơ quan thuế"],
+     ["Trách nhiệm khi sai sót", "Doanh nghiệp tự chịu rủi ro", "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế"]
+    ]}
+   ]
+  },
+  {
+   "id": "quy-trinh",
+   "eyebrow": "Cách làm việc",
+   "title": "Quy trình sử dụng dịch vụ kế toán trọn gói",
+   "intro": "Năm bước đơn giản, bạn chỉ cần cung cấp thông tin và hóa đơn.",
+   "blocks": [
+    {"type": "steps", "items": [
+     {"icon": "user", "title": "Liên hệ và tư vấn miễn phí", "text": "Nhắn Zalo hoặc gọi Hưng Phúc, nêu loại hình và số hóa đơn dự kiến."},
+     {"icon": "coin", "title": "Nhận báo giá trong ngày", "text": "Hưng Phúc báo giá cụ thể theo số hóa đơn của doanh nghiệp."},
+     {"icon": "file", "title": "Bàn giao hồ sơ", "text": "Doanh nghiệp gửi hóa đơn, chứng từ và thông tin cần thiết."},
+     {"icon": "edit", "title": "Ghi sổ và lập tờ khai", "text": "Kế toán phụ trách ghi sổ và lập tờ khai thuế, báo cáo thuế."},
+     {"icon": "send", "title": "Kiểm tra và nộp", "text": "Quản lý kiểm tra hồ sơ kỹ trước khi nộp cho cơ quan thuế."}
+    ]}
+   ]
+  },
+  {
+   "id": "phu-hop",
+   "eyebrow": "Lựa chọn",
+   "title": "Doanh nghiệp nào nên dùng dịch vụ kế toán trọn gói?",
+   "intro": "Dịch vụ phù hợp nhất với doanh nghiệp chưa cần một bộ phận kế toán riêng.",
+   "blocks": [
+    {"type": "two",
+     "left": {"title": "Phù hợp khi", "items": ["Công ty mới thành lập", "Doanh nghiệp nhỏ không muốn tuyển kế toán", "Cần kê khai và nộp báo cáo thuế đúng hạn"]},
+     "right": {"title": "Cần dịch vụ chuyên sâu hơn khi", "items": ["Cần hoàn thuế giá trị gia tăng", "Cần kế toán trưởng phụ trách", "Có nhu cầu thành lập hoặc thay đổi hộ kinh doanh"]}}
+   ]
+  },
+  {
+   "id": "cam-ket",
+   "eyebrow": "Cam kết",
+   "title": "Hưng Phúc cam kết gì khi bạn thuê kế toán trọn gói?",
+   "intro": "Các điều dưới đây là điều bạn nên kiểm tra với bất kỳ đơn vị kế toán nào.",
+   "blocks": [
+    {"type": "checklist", "items": [
+     "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế",
+     "Bảo mật số liệu của doanh nghiệp",
+     "Tư vấn miễn phí, báo giá trong ngày",
+     "Làm việc với cơ quan thuế thay doanh nghiệp"
+    ]}
+   ]
+  }
+ ],
+ "cta": {"title": "Cần báo giá dịch vụ kế toán trọn gói?", "text": "Nhắn Zalo hoặc gọi Hưng Phúc. Tư vấn miễn phí, báo giá trong ngày theo số hóa đơn của doanh nghiệp bạn."},
+ "faq": [
+  {"q": "Dịch vụ kế toán trọn gói là gì?", "a": "Là hình thức doanh nghiệp giao toàn bộ công việc kế toán và thuế cho đơn vị bên ngoài, gồm ghi sổ, kê khai thuế, báo cáo thuế và quyết toán cuối năm."},
+  {"q": "Phí dịch vụ kế toán trọn gói là bao nhiêu?", "a": "Phí từ 900.000đ/quý và tính theo số hóa đơn phát sinh. Hưng Phúc báo giá cụ thể trong ngày sau khi nhận thông tin của doanh nghiệp."},
+  {"q": "Thuê dịch vụ kế toán trọn gói khác tự tuyển kế toán thế nào?", "a": "Khi thuê dịch vụ, bạn không phải tuyển và quản lý nhân sự kế toán. Phí tính theo số hóa đơn thay vì lương cố định, và có một kế toán cùng một quản lý phụ trách."},
+  {"q": "Công ty mới thành lập có dùng được dịch vụ này không?", "a": "Được. Dịch vụ phù hợp công ty mới thành lập và doanh nghiệp nhỏ chưa cần kế toán nội bộ."},
+  {"q": "Nếu kế toán làm sai và bị phạt thuế thì ai chịu?", "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi với Hưng Phúc."},
+  {"q": "Số liệu của doanh nghiệp có được bảo mật không?", "a": "Có. Hưng Phúc cam kết bảo mật số liệu của doanh nghiệp."},
+  {"q": "Làm sao để nhận báo giá?", "a": "Nhắn Zalo hoặc gọi 098.688.3137, cho biết loại hình doanh nghiệp và số hóa đơn dự kiến mỗi quý. Hưng Phúc báo giá trong ngày."}
+ ],
+ "conclusion": "Dịch vụ kế toán trọn gói giúp doanh nghiệp nhỏ có kế toán và quản lý phụ trách, kê khai thuế đúng hạn mà không phải tuyển nhân sự. Phí từ 900.000đ/quý, tính theo số hóa đơn. Nhắn Zalo hoặc gọi Hưng Phúc để được tư vấn miễn phí.",
+ "seo": {
+  "focus_keyword": "dịch vụ kế toán trọn gói",
+  "secondary_keywords": ["dịch vụ kế toán thuê ngoài", "dịch vụ báo cáo thuế"],
+  "title": "Dịch Vụ Kế Toán Trọn Gói TPHCM Từ 900.000đ/Quý | Hưng Phúc",
+  "description": "Dịch vụ kế toán trọn gói tại TPHCM từ 900.000đ/quý: kê khai thuế, báo cáo thuế, quyết toán năm. Tư vấn miễn phí, báo giá trong ngày.",
+  "slug": "dich-vu-ke-toan"
+ },
+ "links": [
+  {"text": "Bảng giá dịch vụ kế toán trọn gói", "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"},
+  {"text": "Dịch vụ hoàn thuế GTGT", "href": "https://dailythuehungphuc.com/dich-vu-hoan-thue-vat/"},
+  {"text": "Dịch vụ kế toán trưởng", "href": "https://dailythuehungphuc.com/dich-vu-ke-toan-truong/"},
+  {"text": "Mức phạt chậm nộp tờ khai thuế", "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-to-khai-thue/"},
+  {"text": "Hướng dẫn thành lập hộ kinh doanh", "href": "https://dailythuehungphuc.com/huong-dan-thanh-lap-ho-kinh-doanh/"},
+  {"text": "Cổng Dịch vụ công của Tổng cục Thuế", "href": "https://dichvucong.gdt.gov.vn/", "ext": true}
+ ]
+}

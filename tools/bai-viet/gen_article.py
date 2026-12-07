@@ -130,6 +130,8 @@ def build(spec, tname=None):
     extra = css.replace("</style>", ".hp4 h1,.hp4 h2,.hp4 h3,.hp4 h4,.hp4 b,.hp4 .h4-btn{font-family:'Be Vietnam Pro','Segoe UI',Roboto,Arial,sans-serif!important}.hp4 h1,.hp4 h2,.hp4 h3,.hp4 h4{font-weight:700!important}.hp4 .h4-gt th{padding:14px 16px;text-align:left;background:%s;color:#fff;font-weight:700}.hp4 .h4-gt td{padding:14px 16px;text-align:left;vertical-align:top;border-top:1px solid %s}.hp4 .h4-gt td:first-child{font-weight:700;color:%s}@media(max-width:640px){.hp4 .h4-gt th,.hp4 .h4-gt td{padding:11px;font-size:14.5px}}</style>" % (T["dark"], T["line"], T["ink"]))
     wrap = re.sub(r"background:#F4F1EA", "background:" + T["bg"], wrapper.split("<section", 1)[0] if "<section" in wrapper else wrapper, count=1)
     figure = '' if hs == "split" else '<figure style="max-width:520px;margin:22px auto 0"><div style="background:%s;border-radius:%dpx;padding:12px">%s</div></figure>' % (T["tint"], R + 4, img(hero_kind, T, alt))
+    if spec.get("hero_h1"):
+        hero = hero.replace("<h2", "<h1", 1).replace("</h2>", "</h1>", 1)
     page = lead + head + extra + "\n" + wrap + "\n" + hero + "\n" + figure + "\n\n" + quick + "\n\n" + body + ctasec + "\n\n" + linksec + "\n\n" + faqsec + "\n\n" + concl + "\n\n</div>\n</div>"
     if faq: page += '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n'
     assert page.count("<div") == page.count("</div>"), (page.count("<div"), page.count("</div>"))
