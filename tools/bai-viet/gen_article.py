@@ -192,7 +192,7 @@ def build(spec, tname=None):
     if spec.get("hero_h1"):
         hero = hero.replace("<h2", "<h1", 1).replace("</h2>", "</h1>", 1)
     sticky = '<div class="h4-sticky"><a class="h4-btn h4-btn-amber" href="tel:0986883137" style="background:%s;color:%s">Gọi ngay</a><a class="h4-btn" href="https://zalo.me/0986883137" target="_blank" rel="noopener" style="background:#0068FF;color:#fff;border:2px solid #0068FF">Nhắn Zalo</a></div>' % (T["accent"], T["accent_txt"])
-    page = lead + head + extra + "\n" + wrap + "\n" + hero + "\n" + figure + "\n\n" + quick + "\n\n" + body + ctasec + "\n\n" + linksec + "\n\n" + faqsec + "\n\n" + concl + "\n\n" + sticky + "\n\n</div>\n</div>"
+    page = lead + head + extra + "\n" + wrap + "\n" + hero + "\n" + figure + "\n\n" + quick + "\n\n" + body + ctasec + "\n\n" + linksec + "\n\n" + faqsec + "\n\n" + concl + "\n\n" + (sticky if spec.get("sticky", True) else "") + "\n\n</div>\n</div>"
     if faq: page += '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n'
     assert page.count("<div") == page.count("</div>"), (page.count("<div"), page.count("</div>"))
     return page
