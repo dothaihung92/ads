@@ -1,0 +1,229 @@
+{
+ "template": "quy-trinh",
+ "keyword": "dịch vụ kế toán cho công ty có vốn nước ngoài",
+ "lead": "Dịch vụ kế toán cho công ty có vốn nước ngoài cần chuẩn bị gì? Bài này liệt kê hồ sơ, các bước làm việc và lợi ích khi giao kế toán cho Đại Lý Thuế Hưng Phúc tại TP.HCM.",
+ "kicker": "Hướng dẫn · Công ty có vốn nước ngoài",
+ "title": "Thuê dịch vụ kế toán cho công ty có vốn nước ngoài: cần chuẩn bị gì?",
+ "summary": "Hồ sơ cần chuẩn bị, 5 bước làm việc và lợi ích khi thuê dịch vụ kế toán cho công ty có vốn nước ngoài.",
+ "hero_steps": [
+  "Liên hệ",
+  "Chuẩn bị hồ sơ",
+  "Nhận báo giá",
+  "Bàn giao"
+ ],
+ "illustration": "global",
+ "image_alt": "Dịch vụ kế toán cho công ty có vốn nước ngoài: hồ sơ và các bước thực hiện",
+ "quick_title": "Tóm tắt trong 4 ý",
+ "note": "Thông tin cập nhật ngày 07/12/2026. Danh sách hồ sơ mang tính tham khảo, Hưng Phúc hướng dẫn cụ thể cho từng công ty.",
+ "quick": [
+  {
+   "q": "Cần chuẩn bị hồ sơ gì?",
+   "a": "Thông tin đăng ký và thông tin thuế của công ty, hóa đơn chứng từ, sao kê ngân hàng và thông tin người liên hệ."
+  },
+  {
+   "q": "Mất bao lâu để bắt đầu?",
+   "a": "Hưng Phúc tư vấn miễn phí và báo giá trong ngày. Sau khi thống nhất, kế toán phụ trách tiếp nhận hồ sơ."
+  },
+  {
+   "q": "Phí bao nhiêu?",
+   "a": "Dịch vụ kế toán cho công ty có vốn nước ngoài từ 3.000.000đ/quý, báo giá cụ thể theo hồ sơ."
+  },
+  {
+   "q": "Ai phụ trách hồ sơ?",
+   "a": "Một kế toán phụ trách và một quản lý kiểm tra hồ sơ trước khi nộp."
+  }
+ ],
+ "sections": [
+  {
+   "id": "ho-so",
+   "eyebrow": "Bước chuẩn bị",
+   "title": "Hồ sơ cần chuẩn bị khi thuê dịch vụ kế toán cho công ty có vốn nước ngoài",
+   "intro": "Danh sách tham khảo. Hưng Phúc sẽ hướng dẫn cụ thể khi tư vấn.",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      "Thông tin đăng ký của công ty",
+      "Thông tin thuế và tài khoản kê khai thuế điện tử",
+      "Hóa đơn, chứng từ đã phát sinh",
+      "Sao kê ngân hàng",
+      "Thông tin người liên hệ phía công ty"
+     ]
+    },
+    {
+     "type": "split",
+     "kind": "tax",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-1-1.jpg",
+      "alt": "Nhân viên kế toán Hưng Phúc trao đổi và làm việc trên máy tính",
+      "w": 600,
+      "h": 523
+     },
+     "alt": "Nhân viên kế toán Hưng Phúc trao đổi và làm việc trên máy tính",
+     "side": "right",
+     "title": "Chưa có đủ hồ sơ cũng không sao",
+     "text": "Nếu công ty mới thành lập hoặc hồ sơ chưa đầy đủ, Hưng Phúc hướng dẫn bổ sung từng bước để bạn không bị rối."
+    }
+   ]
+  },
+  {
+   "id": "cac-buoc",
+   "eyebrow": "Quy trình",
+   "title": "5 bước làm việc với Hưng Phúc",
+   "intro": "Từ lần liên hệ đầu tiên đến khi kế toán phụ trách bắt đầu làm việc.",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "icon": "user",
+       "title": "Liên hệ và tư vấn miễn phí",
+       "text": "Nhắn Zalo hoặc gọi Hưng Phúc, nêu loại hình và nhu cầu."
+      },
+      {
+       "icon": "file",
+       "title": "Gửi thông tin công ty",
+       "text": "Cung cấp thông tin đăng ký, thông tin thuế và hồ sơ hiện có."
+      },
+      {
+       "icon": "coin",
+       "title": "Nhận báo giá trong ngày",
+       "text": "Phí từ 3.000.000đ/quý, báo giá cụ thể theo hồ sơ."
+      },
+      {
+       "icon": "edit",
+       "title": "Bàn giao hồ sơ",
+       "text": "Kế toán phụ trách tiếp nhận hóa đơn, chứng từ, bắt đầu ghi sổ."
+      },
+      {
+       "icon": "send",
+       "title": "Kê khai và nộp báo cáo",
+       "text": "Quản lý kiểm tra hồ sơ kỹ trước khi nộp cho cơ quan thuế."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "loi-ich",
+   "eyebrow": "Lợi ích",
+   "title": "Lợi ích khi thuê dịch vụ kế toán cho công ty có vốn nước ngoài",
+   "intro": "Những điều bạn nhận được khi giao kế toán cho Hưng Phúc.",
+   "blocks": [
+    {
+     "type": "cards",
+     "min": 270,
+     "items": [
+      {
+       "icon": "clock",
+       "title": "Tiết kiệm thời gian",
+       "text": "Bạn không phải theo dõi sổ sách và hạn nộp thuế hằng ngày."
+      },
+      {
+       "icon": "check",
+       "title": "Hồ sơ rõ ràng",
+       "text": "Sổ sách và chứng từ được ghi chép, lưu trữ có hệ thống."
+      },
+      {
+       "icon": "shield",
+       "title": "Bảo mật số liệu",
+       "text": "Số liệu và hồ sơ của công ty được giữ bí mật."
+      },
+      {
+       "icon": "users",
+       "title": "Người phụ trách riêng",
+       "text": "Có kế toán phụ trách và quản lý kiểm tra trước khi nộp."
+      }
+     ]
+    },
+    {
+     "type": "split",
+     "kind": "secure",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Nhân viên tư vấn Hưng Phúc tiếp nhận cuộc gọi của khách hàng",
+      "w": 600,
+      "h": 523
+     },
+     "alt": "Nhân viên tư vấn Hưng Phúc tiếp nhận cuộc gọi của khách hàng",
+     "side": "left",
+     "title": "Hưng Phúc cam kết",
+     "items": [
+      "Chịu trách nhiệm nếu làm sai dẫn đến phạt thuế",
+      "Bảo mật số liệu của công ty",
+      "Tư vấn miễn phí, báo giá trong ngày"
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Cần dịch vụ kế toán cho công ty có vốn nước ngoài?",
+  "text": "Nhắn Zalo hoặc gọi Hưng Phúc. Tư vấn miễn phí, báo giá trong ngày. Phí từ 3.000.000đ/quý."
+ },
+ "faq": [
+  {
+   "q": "Thuê dịch vụ kế toán cho công ty có vốn nước ngoài cần chuẩn bị gì?",
+   "a": "Thông tin đăng ký và thông tin thuế của công ty, hóa đơn chứng từ, sao kê ngân hàng và thông tin người liên hệ. Hưng Phúc hướng dẫn cụ thể khi tư vấn."
+  },
+  {
+   "q": "Phí dịch vụ kế toán cho công ty có vốn nước ngoài là bao nhiêu?",
+   "a": "Từ 3.000.000đ/quý. Hưng Phúc báo giá cụ thể trong ngày sau khi nhận thông tin."
+  },
+  {
+   "q": "Công ty mới thành lập có thuê được không?",
+   "a": "Được. Hưng Phúc hướng dẫn bổ sung hồ sơ từng bước."
+  },
+  {
+   "q": "Ai chịu trách nhiệm nếu làm sai?",
+   "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi."
+  },
+  {
+   "q": "Số liệu có được bảo mật không?",
+   "a": "Có. Hưng Phúc cam kết bảo mật số liệu và hồ sơ của công ty."
+  }
+ ],
+ "conclusion": "Chuẩn bị hồ sơ không khó: chỉ cần thông tin công ty, thông tin thuế, hóa đơn chứng từ và sao kê ngân hàng. Phần còn lại Hưng Phúc lo, với phí từ 3.000.000đ/quý. Nhắn Zalo hoặc gọi để được tư vấn miễn phí.",
+ "seo": {
+  "focus_keyword": "dịch vụ kế toán cho công ty có vốn nước ngoài",
+  "secondary_keywords": [
+   "kế toán công ty có vốn nước ngoài",
+   "dịch vụ kế toán FDI"
+  ],
+  "title": "Dịch Vụ Kế Toán Cho Công Ty Có Vốn Nước Ngoài: Cần Chuẩn Bị Gì",
+  "description": "Dịch vụ kế toán cho công ty có vốn nước ngoài cần chuẩn bị gì? Hồ sơ, 5 bước làm việc, phí từ 3.000.000đ/quý. Tư vấn miễn phí.",
+  "slug": "dich-vu-ke-toan-cho-cong-ty-co-von-nuoc-ngoai"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán FDI tại TP.HCM",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan-fdi/"
+  },
+  {
+   "text": "Dịch vụ kế toán trọn gói tại TP.HCM",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Bảng giá dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"
+  },
+  {
+   "text": "Dịch vụ hoàn thuế GTGT",
+   "href": "https://dailythuehungphuc.com/dich-vu-hoan-thue-vat/"
+  },
+  {
+   "text": "Dịch vụ kế toán trưởng",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan-truong/"
+  },
+  {
+   "text": "Mức phạt chậm nộp tờ khai thuế",
+   "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-to-khai-thue/"
+  },
+  {
+   "text": "Cổng Dịch vụ công của Tổng cục Thuế",
+   "href": "https://dichvucong.gdt.gov.vn/",
+   "ext": true
+  }
+ ],
+ "sticky": false
+}

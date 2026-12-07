@@ -1,0 +1,213 @@
+{
+ "template": "hoi-dap",
+ "keyword": "kế toán FDI",
+ "lead": "Kế toán FDI khác kế toán doanh nghiệp trong nước ở điểm nào? Bài này giải thích ngắn gọn các điểm thường gặp khi làm kế toán cho công ty có vốn nước ngoài, và cách chọn dịch vụ phù hợp tại TP.HCM.",
+ "kicker": "Hỏi đáp kế toán FDI",
+ "title": "Kế toán FDI khác kế toán doanh nghiệp trong nước thế nào?",
+ "summary": "Những điểm thường gặp khi làm kế toán cho công ty có vốn nước ngoài, giải thích đơn giản cho chủ doanh nghiệp.",
+ "illustration": "global",
+ "image_alt": "Kế toán FDI khác kế toán doanh nghiệp trong nước: sơ đồ công ty có vốn nước ngoài",
+ "quick_title": "Kế toán FDI: câu trả lời nhanh",
+ "note": "Thông tin mang tính tổng quát, cập nhật 07/12/2026. Quy định có thể thay đổi, hãy đối chiếu văn bản hiện hành hoặc hỏi Hưng Phúc cho trường hợp cụ thể.",
+ "quick": [
+  {
+   "q": "Kế toán FDI là gì?",
+   "a": "Là công việc kế toán và thuế cho công ty có vốn đầu tư nước ngoài, gồm ghi sổ, kê khai thuế, báo cáo thuế và báo cáo tài chính."
+  },
+  {
+   "q": "Có khác kế toán doanh nghiệp trong nước không?",
+   "a": "Về nguyên tắc ghi sổ và nộp thuế thì tương tự. Công ty FDI thường có thêm yêu cầu riêng về hồ sơ pháp lý, báo cáo cho nhà đầu tư và cách trao đổi."
+  },
+  {
+   "q": "Công ty FDI nên tự làm hay thuê dịch vụ?",
+   "a": "Tùy quy mô. Công ty mới hoặc chưa có bộ phận kế toán thường thuê dịch vụ để có hồ sơ đúng ngay từ đầu."
+  },
+  {
+   "q": "Phí dịch vụ kế toán FDI bao nhiêu?",
+   "a": "Tại Hưng Phúc, từ 3.000.000đ/quý, báo giá cụ thể trong ngày."
+  }
+ ],
+ "sections": [
+  {
+   "id": "khac-biet",
+   "eyebrow": "So sánh",
+   "title": "Kế toán FDI thường khác doanh nghiệp trong nước ở đâu?",
+   "intro": "Bảng dưới là các điểm thường gặp. Mỗi công ty có đặc điểm riêng nên cần trao đổi cụ thể.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Nội dung",
+      "Doanh nghiệp trong nước",
+      "Công ty có vốn nước ngoài (thường gặp)"
+     ],
+     "rows": [
+      [
+       "Hồ sơ pháp lý",
+       "Giấy đăng ký doanh nghiệp",
+       "Có thêm hồ sơ liên quan đến vốn đầu tư nước ngoài"
+      ],
+      [
+       "Người nhận báo cáo",
+       "Chủ doanh nghiệp, cơ quan thuế",
+       "Thêm nhà đầu tư hoặc công ty mẹ, có thể cần định dạng riêng"
+      ],
+      [
+       "Ngôn ngữ làm việc",
+       "Tiếng Việt",
+       "Có thể cần trao đổi hoặc báo cáo bằng ngôn ngữ khác"
+      ],
+      [
+       "Giao dịch",
+       "Chủ yếu trong nước",
+       "Có thể có giao dịch ngoại tệ, thanh toán cho đối tác nước ngoài"
+      ],
+      [
+       "Hồ sơ thuế",
+       "Kê khai thuế, báo cáo tài chính",
+       "Như doanh nghiệp trong nước, có thể thêm yêu cầu riêng tùy trường hợp"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warn",
+     "title": "Lưu ý:",
+     "text": "Đây là các điểm thường gặp, không phải quy định bắt buộc cho mọi công ty. Quy định thay đổi theo thời gian, hãy hỏi Hưng Phúc hoặc đối chiếu văn bản hiện hành cho trường hợp của bạn."
+    }
+   ]
+  },
+  {
+   "id": "khi-nao",
+   "eyebrow": "Lựa chọn",
+   "title": "Khi nào công ty FDI nên thuê dịch vụ kế toán?",
+   "intro": "Có ba tình huống thường gặp.",
+   "blocks": [
+    {
+     "type": "cards",
+     "min": 270,
+     "items": [
+      {
+       "icon": "user",
+       "title": "Công ty mới thành lập",
+       "text": "Cần sổ sách và hồ sơ thuế đúng ngay từ kỳ đầu tiên."
+      },
+      {
+       "icon": "users",
+       "title": "Chưa có bộ phận kế toán",
+       "text": "Không muốn tuyển và quản lý nhân sự kế toán riêng."
+      },
+      {
+       "icon": "shield",
+       "title": "Muốn yên tâm về hồ sơ thuế",
+       "text": "Giao việc cho đơn vị có người phụ trách và kiểm tra hồ sơ."
+      }
+     ]
+    },
+    {
+     "type": "split",
+     "kind": "report",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/d%E1%BB%8Bch-v%E1%BB%A5-k%E1%BA%BF-to%C3%A1n-h%C6%B0ng-ph%C3%BAc-01-1-1024x750.jpg",
+      "alt": "Nhân viên kế toán Hưng Phúc kiểm tra hóa đơn, chứng từ cho công ty có vốn nước ngoài",
+      "w": 1024,
+      "h": 750
+     },
+     "alt": "Nhân viên kế toán Hưng Phúc kiểm tra hóa đơn, chứng từ cho công ty có vốn nước ngoài",
+     "side": "left",
+     "title": "Hưng Phúc hỗ trợ gì cho công ty FDI?",
+     "text": "Ghi sổ, kê khai thuế, báo cáo thuế, báo cáo tài chính và quyết toán cuối năm, với một kế toán phụ trách và một quản lý kiểm tra hồ sơ.",
+     "items": [
+      "Phí từ 3.000.000đ/quý",
+      "Báo giá trong ngày",
+      "Bảo mật số liệu",
+      "Chịu trách nhiệm nếu làm sai dẫn đến phạt thuế"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chon",
+   "eyebrow": "Chọn dịch vụ",
+   "title": "Chọn dịch vụ kế toán FDI cần hỏi những gì?",
+   "intro": "Năm câu hỏi giúp bạn so sánh các đơn vị.",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      "Phí bao nhiêu và tính theo gì?",
+      "Ai phụ trách hồ sơ của công ty và ai kiểm tra?",
+      "Nếu làm sai dẫn đến phạt thuế thì ai chịu trách nhiệm?",
+      "Số liệu và hồ sơ có được bảo mật không?",
+      "Trao đổi và nhận báo cáo qua kênh nào?"
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Cần tư vấn kế toán cho công ty FDI?",
+  "text": "Nhắn Zalo hoặc gọi Hưng Phúc. Tư vấn miễn phí, báo giá trong ngày."
+ },
+ "faq": [
+  {
+   "q": "Công ty FDI có bắt buộc thuê dịch vụ kế toán không?",
+   "a": "Không bắt buộc. Công ty có thể tự tổ chức bộ phận kế toán hoặc thuê dịch vụ, tùy quy mô và nhu cầu."
+  },
+  {
+   "q": "Kế toán FDI có làm khác doanh nghiệp trong nước không?",
+   "a": "Nguyên tắc ghi sổ và nộp thuế tương tự. Công ty FDI thường có thêm yêu cầu riêng về hồ sơ và báo cáo cho nhà đầu tư."
+  },
+  {
+   "q": "Phí dịch vụ kế toán FDI tại Hưng Phúc là bao nhiêu?",
+   "a": "Từ 3.000.000đ/quý. Hưng Phúc báo giá cụ thể trong ngày."
+  },
+  {
+   "q": "Nếu kế toán làm sai thì sao?",
+   "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi."
+  }
+ ],
+ "conclusion": "Kế toán FDI về nguyên tắc tương tự doanh nghiệp trong nước, nhưng thường có thêm yêu cầu riêng về hồ sơ và báo cáo. Nếu bạn cần người phụ trách, Hưng Phúc có dịch vụ kế toán FDI từ 3.000.000đ/quý.",
+ "seo": {
+  "focus_keyword": "kế toán FDI",
+  "secondary_keywords": [
+   "dịch vụ kế toán FDI",
+   "kế toán công ty FDI"
+  ],
+  "title": "Kế Toán FDI Khác Kế Toán Doanh Nghiệp Trong Nước Thế Nào?",
+  "description": "Kế toán FDI khác kế toán doanh nghiệp trong nước ở điểm nào? Giải thích đơn giản và cách chọn dịch vụ kế toán FDI từ 3.000.000đ/quý.",
+  "slug": "ke-toan-fdi-khac-gi-ke-toan-doanh-nghiep-trong-nuoc"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán FDI tại TP.HCM",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan-fdi/"
+  },
+  {
+   "text": "Dịch vụ kế toán trọn gói tại TP.HCM",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Bảng giá dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"
+  },
+  {
+   "text": "Dịch vụ hoàn thuế GTGT",
+   "href": "https://dailythuehungphuc.com/dich-vu-hoan-thue-vat/"
+  },
+  {
+   "text": "Dịch vụ kế toán trưởng",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan-truong/"
+  },
+  {
+   "text": "Mức phạt chậm nộp tờ khai thuế",
+   "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-to-khai-thue/"
+  },
+  {
+   "text": "Cổng Dịch vụ công của Tổng cục Thuế",
+   "href": "https://dichvucong.gdt.gov.vn/",
+   "ext": true
+  }
+ ],
+ "sticky": false
+}

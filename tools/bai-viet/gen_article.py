@@ -78,6 +78,16 @@ def ill(kind, T):
                 f'<rect x="224" y="124" width="72" height="62" rx="12" fill="{a}"/><path d="M238 124v-16a22 22 0 0 1 44 0v16" fill="none" stroke="{a}" stroke-width="10"/><circle cx="260" cy="152" r="8" fill="{d}"/><rect x="257" y="156" width="6" height="18" rx="3" fill="{d}"/>'
                 f'<rect x="64" y="170" width="70" height="86" rx="8" fill="#fff" stroke="{d}" stroke-width="3"/><rect x="76" y="186" width="46" height="8" rx="4" fill="{d}" opacity=".25"/><rect x="76" y="204" width="34" height="8" rx="4" fill="{d}" opacity=".25"/>'
                 f'<circle cx="440" cy="84" r="26" fill="{a}"/><path d="M429 84l8 8 15-17" fill="none" stroke="{d}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>')
+    elif kind == "global":
+        body = (f'<circle cx="260" cy="150" r="124" fill="{t}"/>'
+                f'<circle cx="260" cy="150" r="96" fill="#fff" stroke="{d}" stroke-width="4"/>'
+                f'<ellipse cx="260" cy="150" rx="40" ry="96" fill="none" stroke="{d}" stroke-width="3" opacity=".55"/>'
+                f'<path d="M164 150h192M178 106h164M178 194h164" stroke="{d}" stroke-width="3" opacity=".45" fill="none"/>'
+                f'<path d="M260 54v192" stroke="{d}" stroke-width="3" opacity=".45"/>'
+                f'<rect x="372" y="120" width="70" height="116" rx="8" fill="{d}"/>'
+                + "".join(f'<rect x="{384+c*22}" y="{134+r*22}" width="12" height="12" rx="2" fill="{a if (r+c)%3==0 else "#fff"}" opacity=".9"/>' for r in range(4) for c in range(3))
+                + f'<path d="M96 214c40-70 110-96 176-84" fill="none" stroke="{a}" stroke-width="8" stroke-linecap="round"/><path d="M262 108l22 22-30 8z" fill="{a}"/>'
+                f'<circle cx="96" cy="214" r="14" fill="{a}"/><circle cx="96" cy="214" r="6" fill="#fff"/>')
     elif kind == "invoice":
         body = (f'<rect x="150" y="70" width="230" height="170" rx="14" fill="{t}"/>'
                 f'<rect x="130" y="52" width="230" height="170" rx="14" fill="#fff" stroke="{d}" stroke-width="3"/>'

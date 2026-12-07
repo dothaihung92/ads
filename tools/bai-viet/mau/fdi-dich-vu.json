@@ -1,0 +1,374 @@
+{
+ "template": "so-sanh",
+ "keyword": "dịch vụ kế toán FDI",
+ "lead": "Dịch vụ kế toán FDI tại TP.HCM từ 3.000.000đ/quý: kế toán, kê khai thuế, báo cáo thuế và quyết toán cho công ty có vốn nước ngoài, do Đại Lý Thuế Hưng Phúc thực hiện. Tư vấn miễn phí, báo giá trong ngày.",
+ "kicker": "Dịch vụ kế toán FDI · TP.HCM",
+ "title": "Dịch vụ kế toán FDI cho công ty có vốn nước ngoài",
+ "summary": "Giao kế toán và thuế cho Hưng Phúc: hồ sơ rõ ràng, kê khai đúng hạn, có người phụ trách riêng. Phí từ 3.000.000đ/quý, báo giá cụ thể trong ngày.",
+ "hero_stats": [
+  {
+   "big": "3.000.000đ",
+   "small": "Phí khởi điểm mỗi quý"
+  },
+  {
+   "big": "Trong ngày",
+   "small": "Báo giá sau khi nhận thông tin"
+  },
+  {
+   "big": "Bảo mật",
+   "small": "Số liệu và hồ sơ doanh nghiệp"
+  }
+ ],
+ "illustration": "global",
+ "hero_image": {
+  "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/d%E1%BB%8Bch-v%E1%BB%A5-k%E1%BA%BF-to%C3%A1n-h%C6%B0ng-ph%C3%BAc-1-1024x750.jpg",
+  "alt": "Văn phòng kế toán Hưng Phúc, dịch vụ kế toán FDI tại TP.HCM",
+  "w": 1024,
+  "h": 750
+ },
+ "image_alt": "Dịch vụ kế toán FDI cho công ty có vốn nước ngoài tại TP.HCM",
+ "quick_title": "Dịch vụ kế toán FDI: 5 điều cần biết",
+ "note": "Thông tin cập nhật ngày 07/12/2026. Phạm vi và phí cụ thể phụ thuộc loại hình công ty và hồ sơ thực tế. Liên hệ Hưng Phúc để được báo giá.",
+ "quick": [
+  {
+   "q": "Dịch vụ kế toán FDI là gì?",
+   "a": "Là dịch vụ kế toán và thuế dành cho công ty có vốn đầu tư nước ngoài: ghi sổ, kê khai thuế, báo cáo thuế, báo cáo tài chính và quyết toán cuối năm do đơn vị bên ngoài thực hiện."
+  },
+  {
+   "q": "Phí dịch vụ kế toán FDI bao nhiêu?",
+   "a": "Từ 3.000.000đ/quý. Hưng Phúc báo giá cụ thể trong ngày sau khi nhận thông tin về công ty và khối lượng hồ sơ."
+  },
+  {
+   "q": "Công ty mới thành lập có dùng được không?",
+   "a": "Được. Bạn có thể giao kế toán cho Hưng Phúc ngay từ đầu để hồ sơ thuế và sổ sách được lập đúng từ kỳ đầu tiên."
+  },
+  {
+   "q": "Cần chuẩn bị gì để bắt đầu?",
+   "a": "Thông tin đăng ký của công ty, thông tin thuế, hóa đơn chứng từ và sao kê ngân hàng. Hưng Phúc sẽ hướng dẫn cụ thể khi tư vấn."
+  },
+  {
+   "q": "Có chịu trách nhiệm nếu làm sai không?",
+   "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi với Hưng Phúc."
+  }
+ ],
+ "sections": [
+  {
+   "id": "gom-gi",
+   "eyebrow": "Phạm vi công việc",
+   "title": "Dịch vụ kế toán cho công ty có vốn nước ngoài gồm những gì?",
+   "intro": "Hưng Phúc nhận các công việc kế toán và thuế thường gặp của công ty có vốn nước ngoài, để lãnh đạo tập trung vào kinh doanh.",
+   "blocks": [
+    {
+     "type": "cards",
+     "min": 270,
+     "items": [
+      {
+       "icon": "book",
+       "title": "Ghi sổ và chứng từ",
+       "text": "Ghi chép, phân loại và lưu trữ hóa đơn, chứng từ để số liệu luôn rõ ràng."
+      },
+      {
+       "icon": "file",
+       "title": "Kê khai thuế hàng tháng, hàng quý",
+       "text": "Lập và nộp tờ khai thuế qua cổng thuế điện tử, đúng hạn theo quy định."
+      },
+      {
+       "icon": "calendar",
+       "title": "Báo cáo thuế, báo cáo tài chính",
+       "text": "Nộp báo cáo thuế định kỳ và lập báo cáo tài chính cuối năm."
+      },
+      {
+       "icon": "bank",
+       "title": "Quyết toán thuế cuối năm",
+       "text": "Lập hồ sơ quyết toán thuế cuối năm cho công ty."
+      },
+      {
+       "icon": "shield",
+       "title": "Làm việc với cơ quan thuế",
+       "text": "Hưng Phúc làm việc với cơ quan thuế thay công ty khi có yêu cầu."
+      },
+      {
+       "icon": "users",
+       "title": "Người phụ trách rõ ràng",
+       "text": "Có kế toán phụ trách và quản lý theo dõi, kiểm tra hồ sơ trước khi nộp."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Lưu ý:",
+     "text": "Phạm vi cụ thể phụ thuộc loại hình công ty (100% vốn nước ngoài, liên doanh...) và hồ sơ thực tế. Hưng Phúc trao đổi rõ khi báo giá."
+    }
+   ]
+  },
+  {
+   "id": "loi-ich",
+   "eyebrow": "Lợi ích",
+   "title": "Lợi ích khi giao kế toán FDI cho Hưng Phúc",
+   "intro": "Điều bạn nhận được không chỉ là bộ sổ sách đúng, mà là sự yên tâm về hồ sơ thuế.",
+   "blocks": [
+    {
+     "type": "split",
+     "kind": "global",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/d%E1%BB%8Bch-v%E1%BB%A5-k%E1%BA%BF-to%C3%A1n-h%C6%B0ng-ph%C3%BAc-01-1-1024x750.jpg",
+      "alt": "Nhân viên kế toán Hưng Phúc kiểm tra hóa đơn, chứng từ cho khách hàng",
+      "w": 1024,
+      "h": 750
+     },
+     "alt": "Nhân viên kế toán Hưng Phúc kiểm tra hóa đơn, chứng từ cho khách hàng",
+     "side": "left",
+     "title": "Bạn tập trung kinh doanh, hồ sơ thuế để Hưng Phúc lo",
+     "text": "Công ty có vốn nước ngoài cần hồ sơ rõ ràng và đúng hạn. Hưng Phúc nhận phần kế toán và thuế để bạn không phải lo việc sổ sách hằng ngày.",
+     "items": [
+      "Hồ sơ thuế, báo cáo nộp đúng hạn theo quy định",
+      "Có kế toán phụ trách và quản lý kiểm tra trước khi nộp",
+      "Bảo mật số liệu và hồ sơ của công ty",
+      "Báo giá cụ thể trong ngày, chi phí rõ ràng",
+      "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chi-phi",
+   "eyebrow": "Chi phí",
+   "title": "Phí dịch vụ kế toán FDI",
+   "intro": "Phí dịch vụ kế toán FDI bắt đầu từ 3.000.000đ/quý. Hưng Phúc báo giá cụ thể sau khi nhận thông tin về công ty.",
+   "blocks": [
+    {
+     "type": "stats",
+     "items": [
+      {
+       "big": "3.000.000đ",
+       "small": "Phí khởi điểm mỗi quý"
+      },
+      {
+       "big": "Trong ngày",
+       "small": "Thời gian báo giá"
+      },
+      {
+       "big": "Miễn phí",
+       "small": "Tư vấn ban đầu"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nội dung",
+      "Doanh nghiệp trong nước",
+      "Công ty có vốn nước ngoài (FDI)"
+     ],
+     "rows": [
+      [
+       "Phí khởi điểm",
+       "Từ 900.000đ/quý",
+       "Từ 3.000.000đ/quý"
+      ],
+      [
+       "Cách báo giá",
+       "Theo số hóa đơn mỗi quý (xem bảng giá)",
+       "Báo giá cụ thể theo hồ sơ của công ty"
+      ],
+      [
+       "Tư vấn ban đầu",
+       "Miễn phí",
+       "Miễn phí"
+      ],
+      [
+       "Thời gian báo giá",
+       "Trong ngày",
+       "Trong ngày"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p style=\"margin:14px 0 0\">Nếu doanh nghiệp bạn là công ty trong nước, hãy xem <a href=\"https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/\">bảng giá dịch vụ kế toán trọn gói</a>. Với công ty FDI, nhắn Zalo để được báo giá đúng hồ sơ của bạn.</p>"
+    }
+   ]
+  },
+  {
+   "id": "quy-trinh",
+   "eyebrow": "Cách làm việc",
+   "title": "Quy trình sử dụng dịch vụ kế toán FDI",
+   "intro": "Năm bước rõ ràng, bạn chỉ cần cung cấp thông tin và chứng từ.",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "icon": "user",
+       "title": "Liên hệ và tư vấn miễn phí",
+       "text": "Nhắn Zalo hoặc gọi Hưng Phúc, nêu loại hình và tình hình công ty."
+      },
+      {
+       "icon": "file",
+       "title": "Cung cấp thông tin công ty",
+       "text": "Gửi thông tin đăng ký, thông tin thuế và hồ sơ hiện có."
+      },
+      {
+       "icon": "coin",
+       "title": "Nhận báo giá trong ngày",
+       "text": "Hưng Phúc báo giá cụ thể, phí từ 3.000.000đ/quý."
+      },
+      {
+       "icon": "edit",
+       "title": "Bàn giao và bắt đầu phụ trách",
+       "text": "Kế toán phụ trách tiếp nhận hồ sơ, ghi sổ và lập tờ khai."
+      },
+      {
+       "icon": "send",
+       "title": "Kiểm tra và nộp báo cáo",
+       "text": "Quản lý kiểm tra hồ sơ kỹ trước khi nộp cho cơ quan thuế."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phu-hop",
+   "eyebrow": "Dành cho ai",
+   "title": "Công ty nào nên dùng dịch vụ kế toán FDI?",
+   "intro": "Dịch vụ phù hợp với công ty chưa cần bộ phận kế toán riêng, hoặc muốn giao việc cho đơn vị chuyên nghiệp.",
+   "blocks": [
+    {
+     "type": "two",
+     "left": {
+      "title": "Phù hợp khi",
+      "items": [
+       "Công ty FDI mới thành lập",
+       "Chưa có bộ phận kế toán riêng",
+       "Muốn giao kế toán và thuế cho đơn vị bên ngoài",
+       "Được người quen hoặc đối tác giới thiệu"
+      ]
+     },
+     "right": {
+      "title": "Nên chuẩn bị",
+      "items": [
+       "Thông tin đăng ký của công ty",
+       "Thông tin thuế của công ty",
+       "Hóa đơn, chứng từ và sao kê ngân hàng"
+      ]
+     }
+    },
+    {
+     "type": "split",
+     "kind": "team",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-1-1.jpg",
+      "alt": "Nhân viên kế toán Hưng Phúc trao đổi và làm việc trên máy tính",
+      "w": 600,
+      "h": 523
+     },
+     "alt": "Nhân viên kế toán Hưng Phúc trao đổi và làm việc trên máy tính",
+     "side": "right",
+     "title": "Dành cho khách được giới thiệu",
+     "text": "Nếu bạn được người quen giới thiệu, hãy nhắn Zalo hoặc gọi Hưng Phúc, nêu tên người giới thiệu (nếu có). Hưng Phúc tư vấn miễn phí và báo giá trong ngày."
+    }
+   ]
+  },
+  {
+   "id": "cam-ket",
+   "eyebrow": "Cam kết",
+   "title": "Cam kết của Hưng Phúc với khách hàng FDI",
+   "intro": "Các điều bạn nên kiểm tra với bất kỳ đơn vị kế toán nào.",
+   "blocks": [
+    {
+     "type": "split",
+     "kind": "secure",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Nhân viên tư vấn Hưng Phúc tiếp nhận cuộc gọi của khách hàng",
+      "w": 600,
+      "h": 523
+     },
+     "alt": "Nhân viên tư vấn Hưng Phúc tiếp nhận cuộc gọi của khách hàng",
+     "side": "left",
+     "title": "Chúng tôi cam kết",
+     "items": [
+      "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế",
+      "Bảo mật số liệu của công ty",
+      "Tư vấn miễn phí, báo giá trong ngày",
+      "Làm việc với cơ quan thuế thay công ty"
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Cần dịch vụ kế toán FDI?",
+  "text": "Nhắn Zalo hoặc gọi Hưng Phúc. Tư vấn miễn phí, báo giá trong ngày. Phí từ 3.000.000đ/quý."
+ },
+ "faq": [
+  {
+   "q": "Dịch vụ kế toán FDI là gì?",
+   "a": "Là dịch vụ kế toán và thuế dành cho công ty có vốn đầu tư nước ngoài, gồm ghi sổ, kê khai thuế, báo cáo thuế, báo cáo tài chính và quyết toán cuối năm."
+  },
+  {
+   "q": "Phí dịch vụ kế toán FDI là bao nhiêu?",
+   "a": "Phí từ 3.000.000đ/quý. Hưng Phúc báo giá cụ thể trong ngày sau khi nhận thông tin về công ty và khối lượng hồ sơ."
+  },
+  {
+   "q": "Công ty mới thành lập có thuê dịch vụ kế toán FDI được không?",
+   "a": "Được. Giao kế toán cho Hưng Phúc ngay từ đầu giúp hồ sơ thuế và sổ sách được lập đúng từ kỳ đầu tiên."
+  },
+  {
+   "q": "Cần chuẩn bị gì để bắt đầu?",
+   "a": "Thông tin đăng ký và thông tin thuế của công ty, hóa đơn chứng từ và sao kê ngân hàng. Hưng Phúc hướng dẫn cụ thể khi tư vấn."
+  },
+  {
+   "q": "Nếu kế toán làm sai và bị phạt thuế thì ai chịu?",
+   "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi với Hưng Phúc."
+  },
+  {
+   "q": "Số liệu của công ty có được bảo mật không?",
+   "a": "Có. Hưng Phúc cam kết bảo mật số liệu và hồ sơ của công ty."
+  },
+  {
+   "q": "Làm sao để nhận báo giá?",
+   "a": "Nhắn Zalo hoặc gọi 098.688.3137, cho biết loại hình công ty và tình hình hồ sơ. Hưng Phúc báo giá trong ngày."
+  }
+ ],
+ "conclusion": "Dịch vụ kế toán FDI của Hưng Phúc giúp công ty có vốn nước ngoài có hồ sơ thuế rõ ràng, kê khai đúng hạn và có người phụ trách riêng. Phí từ 3.000.000đ/quý. Nhắn Zalo hoặc gọi Hưng Phúc để được tư vấn miễn phí.",
+ "seo": {
+  "focus_keyword": "dịch vụ kế toán FDI",
+  "secondary_keywords": [
+   "dịch vụ kế toán cho công ty có vốn nước ngoài",
+   "kế toán công ty FDI"
+  ],
+  "title": "Dịch Vụ Kế Toán FDI TPHCM Từ 3.000.000đ/Quý | Hưng Phúc",
+  "description": "Dịch vụ kế toán FDI tại TPHCM từ 3.000.000đ/quý: kê khai thuế, báo cáo thuế, quyết toán cho công ty có vốn nước ngoài. Tư vấn miễn phí.",
+  "slug": "dich-vu-ke-toan-fdi"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói tại TP.HCM",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Bảng giá dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"
+  },
+  {
+   "text": "Dịch vụ hoàn thuế GTGT",
+   "href": "https://dailythuehungphuc.com/dich-vu-hoan-thue-vat/"
+  },
+  {
+   "text": "Dịch vụ kế toán trưởng",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan-truong/"
+  },
+  {
+   "text": "Mức phạt chậm nộp tờ khai thuế",
+   "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-to-khai-thue/"
+  },
+  {
+   "text": "Cổng Dịch vụ công của Tổng cục Thuế",
+   "href": "https://dichvucong.gdt.gov.vn/",
+   "ext": true
+  }
+ ],
+ "sticky": false
+}
