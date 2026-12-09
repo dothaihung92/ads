@@ -1,0 +1,311 @@
+{
+ "template": "cam-nang",
+ "hero_h1": true,
+ "sticky": false,
+ "keyword": "dịch vụ kế toán trọn gói",
+ "lead": "Dịch vụ kế toán trọn gói tại TP.HCM từ 900.000đ/quý, báo giá trong ngày.",
+ "kicker": "Đại Lý Thuế Hưng Phúc · TP.HCM",
+ "title": "Dịch vụ kế toán trọn gói tại TP.HCM, từ 900.000đ/quý",
+ "summary": "Giao sổ sách và thuế cho Hưng Phúc. Có kế toán phụ trách, quản lý kiểm tra hồ sơ trước khi nộp, báo giá trong ngày theo số hóa đơn của bạn.",
+ "chips": [
+  "Từ 900.000đ/quý",
+  "Báo giá trong ngày",
+  "Tư vấn miễn phí",
+  "Bảo mật số liệu"
+ ],
+ "hero_stats": [
+  {
+   "big": "900.000đ",
+   "small": "Mức phí thấp nhất mỗi quý"
+  },
+  {
+   "big": "1 + 1",
+   "small": "Một kế toán và một quản lý phụ trách"
+  },
+  {
+   "big": "Trong ngày",
+   "small": "Báo giá sau khi nhận thông tin"
+  }
+ ],
+ "hero_steps": [
+  "Nhắn Zalo hoặc gọi",
+  "Nhận báo giá",
+  "Bàn giao hồ sơ",
+  "Hưng Phúc kê khai"
+ ],
+ "illustration": "office",
+ "hero_image": {
+  "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/d%E1%BB%8Bch-v%E1%BB%A5-k%E1%BA%BF-to%C3%A1n-h%C6%B0ng-ph%C3%BAc-1-1024x750.jpg",
+  "alt": "Văn phòng kế toán Hưng Phúc với tủ hồ sơ và nhân viên đang làm việc",
+  "w": 1024,
+  "h": 750
+ },
+ "image_alt": "Dịch vụ kế toán trọn gói tại TP.HCM do Đại Lý Thuế Hưng Phúc thực hiện",
+ "quick_title": "Dịch vụ kế toán trọn gói: 4 điều cần biết",
+ "note": "Thông tin cập nhật ngày 09/12/2026. Phí thực tế theo số hóa đơn mỗi quý và lĩnh vực hoạt động.",
+ "quick": [
+  {
+   "q": "Phí bao nhiêu?",
+   "a": "Thấp nhất 900.000đ/quý khi quý không phát sinh hóa đơn. Phí tăng theo số hóa đơn, bảng giá đầy đủ ngay bên dưới."
+  },
+  {
+   "q": "Gồm những việc gì?",
+   "a": "Ghi sổ, kê khai thuế hàng tháng hoặc quý, báo cáo thuế, báo cáo tài chính và quyết toán thuế cuối năm."
+  },
+  {
+   "q": "Ai phụ trách hồ sơ của tôi?",
+   "a": "Một kế toán phụ trách sổ sách và một quản lý kiểm tra hồ sơ trước khi nộp."
+  },
+  {
+   "q": "Làm sai thì sao?",
+   "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi."
+  }
+ ],
+ "sections": [
+  {
+   "id": "bang-gia",
+   "eyebrow": "Bảng giá",
+   "title": "Bảng giá dịch vụ kế toán trọn gói theo quý",
+   "intro": "Chọn cột đúng lĩnh vực của bạn, rồi tìm dòng khớp số hóa đơn dự kiến mỗi quý. Đơn vị: đồng mỗi quý.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Số hóa đơn mỗi quý",
+      "Thương mại, dịch vụ, nhà hàng, khách sạn",
+      "Sản xuất, xây dựng, công trình, lắp đặt"
+     ],
+     "rows": [
+      [
+       "Không phát sinh hóa đơn",
+       "900.000đ",
+       "900.000đ"
+      ],
+      [
+       "1 – 5 hóa đơn",
+       "1.000.000đ",
+       "1.200.000đ"
+      ],
+      [
+       "6 – 12 hóa đơn",
+       "1.500.000đ",
+       "1.800.000đ"
+      ],
+      [
+       "13 – 25 hóa đơn",
+       "2.000.000đ",
+       "2.400.000đ"
+      ],
+      [
+       "26 – 38 hóa đơn",
+       "2.500.000đ",
+       "3.000.000đ"
+      ],
+      [
+       "39 – 50 hóa đơn",
+       "3.000.000đ",
+       "3.600.000đ"
+      ],
+      [
+       "51 – 63 hóa đơn",
+       "3.500.000đ",
+       "4.200.000đ"
+      ],
+      [
+       "64 – 75 hóa đơn",
+       "4.000.000đ",
+       "4.800.000đ"
+      ],
+      [
+       "76 – 87 hóa đơn",
+       "4.500.000đ",
+       "5.400.000đ"
+      ],
+      [
+       "88 – 100 hóa đơn",
+       "5.000.000đ",
+       "6.000.000đ"
+      ],
+      [
+       "101 – 125 hóa đơn",
+       "5.500.000đ",
+       "6.600.000đ"
+      ],
+      [
+       "126 – 153 hóa đơn",
+       "6.000.000đ",
+       "7.200.000đ"
+      ],
+      [
+       "154 – 185 hóa đơn",
+       "6.500.000đ",
+       "7.800.000đ"
+      ],
+      [
+       "Từ 186 hóa đơn trở lên",
+       "Phí thỏa thuận, gọi để báo giá",
+       "Phí thỏa thuận, gọi để báo giá"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Muốn biết chính xác?",
+     "text": "Nhắn Zalo hoặc gọi, cho biết lĩnh vực và số hóa đơn dự kiến. Hưng Phúc báo giá cụ thể trong ngày."
+    },
+    {
+     "type": "text",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:12px;margin-top:18px\"><a class=\"h4-btn h4-btn-amber\" href=\"tel:0986883137\" style=\"background:#F5A400;color:#1A1200\">Gọi 098.688.3137</a><a class=\"h4-btn\" href=\"https://zalo.me/0986883137\" target=\"_blank\" rel=\"noopener\" style=\"background:#0068FF;color:#fff;border:2px solid #0068FF\">Nhắn Zalo nhận báo giá</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "gom-gi",
+   "eyebrow": "Phạm vi công việc",
+   "title": "Hưng Phúc làm gì cho bạn?",
+   "intro": "Bạn gửi hóa đơn và chứng từ, phần còn lại do kế toán phụ trách và quản lý của Hưng Phúc thực hiện.",
+   "blocks": [
+    {
+     "type": "cards",
+     "min": 250,
+     "items": [
+      {
+       "icon": "file",
+       "title": "Kê khai thuế",
+       "text": "Hàng tháng hoặc hàng quý, nộp đúng hạn qua cổng thuế điện tử."
+      },
+      {
+       "icon": "book",
+       "title": "Sổ sách, chứng từ",
+       "text": "Ghi chép, phân loại và lưu trữ hóa đơn, chứng từ."
+      },
+      {
+       "icon": "calendar",
+       "title": "Báo cáo thuế, báo cáo tài chính",
+       "text": "Nộp báo cáo thuế theo quý và báo cáo tài chính cuối năm."
+      },
+      {
+       "icon": "bank",
+       "title": "Quyết toán thuế cuối năm",
+       "text": "Lập hồ sơ quyết toán thuế cuối năm cho doanh nghiệp."
+      },
+      {
+       "icon": "shield",
+       "title": "Làm việc với cơ quan thuế",
+       "text": "Hưng Phúc làm việc với cơ quan thuế thay doanh nghiệp khi có yêu cầu."
+      },
+      {
+       "icon": "users",
+       "title": "Một kế toán và một quản lý",
+       "text": "Kế toán phụ trách, quản lý theo dõi và kiểm tra hồ sơ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vi-sao",
+   "eyebrow": "Lợi ích",
+   "title": "Vì sao giao kế toán cho Hưng Phúc?",
+   "intro": "Điều bạn nhận được không chỉ là bộ sổ sách đúng, mà là thời gian và sự yên tâm.",
+   "blocks": [
+    {
+     "type": "split",
+     "kind": "secure",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Nhân viên tư vấn Hưng Phúc tiếp nhận cuộc gọi của khách hàng",
+      "w": 600,
+      "h": 523
+     },
+     "alt": "Nhân viên tư vấn Hưng Phúc tiếp nhận cuộc gọi của khách hàng",
+     "side": "left",
+     "title": "Bạn tập trung kinh doanh, hồ sơ thuế để Hưng Phúc lo",
+     "items": [
+      "Báo giá cụ thể trong ngày, phí tính theo số hóa đơn",
+      "Tư vấn miễn phí trước khi bạn quyết định",
+      "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế",
+      "Bảo mật số liệu của doanh nghiệp",
+      "Không cần tuyển và quản lý kế toán nội bộ"
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:12px;margin-top:18px\"><a class=\"h4-btn h4-btn-amber\" href=\"tel:0986883137\" style=\"background:#F5A400;color:#1A1200\">Gọi 098.688.3137</a><a class=\"h4-btn\" href=\"https://zalo.me/0986883137\" target=\"_blank\" rel=\"noopener\" style=\"background:#0068FF;color:#fff;border:2px solid #0068FF\">Nhắn Zalo nhận báo giá</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "quy-trinh",
+   "eyebrow": "Cách làm việc",
+   "title": "Bắt đầu trong 4 bước",
+   "intro": "Bạn chỉ cần liên hệ và gửi hồ sơ.",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "icon": "user",
+       "title": "Nhắn Zalo hoặc gọi",
+       "text": "Nêu lĩnh vực và số hóa đơn dự kiến mỗi quý."
+      },
+      {
+       "icon": "coin",
+       "title": "Nhận báo giá trong ngày",
+       "text": "Hưng Phúc báo giá cụ thể, tư vấn miễn phí."
+      },
+      {
+       "icon": "file",
+       "title": "Bàn giao hồ sơ",
+       "text": "Gửi hóa đơn, chứng từ và thông tin cần thiết."
+      },
+      {
+       "icon": "send",
+       "title": "Hưng Phúc kê khai và nộp",
+       "text": "Quản lý kiểm tra hồ sơ kỹ trước khi nộp cho cơ quan thuế."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Nhận báo giá dịch vụ kế toán trọn gói trong ngày",
+  "text": "Nhắn Zalo hoặc gọi Hưng Phúc. Tư vấn miễn phí, báo giá theo số hóa đơn của bạn."
+ },
+ "faq": [
+  {
+   "q": "Phí dịch vụ kế toán trọn gói là bao nhiêu?",
+   "a": "Thấp nhất 900.000đ/quý khi quý không phát sinh hóa đơn. Phí tăng theo số hóa đơn mỗi quý và lĩnh vực hoạt động. Từ 186 hóa đơn trở lên là phí thỏa thuận."
+  },
+  {
+   "q": "Dịch vụ gồm những việc gì?",
+   "a": "Ghi sổ, kê khai thuế hàng tháng hoặc quý, báo cáo thuế, báo cáo tài chính và quyết toán thuế cuối năm."
+  },
+  {
+   "q": "Công ty mới thành lập dùng được không?",
+   "a": "Được. Dịch vụ phù hợp công ty mới thành lập và doanh nghiệp nhỏ chưa muốn tuyển kế toán nội bộ."
+  },
+  {
+   "q": "Nếu kế toán làm sai và bị phạt thuế thì ai chịu?",
+   "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi với Hưng Phúc."
+  },
+  {
+   "q": "Làm sao nhận báo giá?",
+   "a": "Nhắn Zalo hoặc gọi 098.688.3137, cho biết lĩnh vực và số hóa đơn dự kiến mỗi quý. Hưng Phúc báo giá trong ngày."
+  }
+ ],
+ "conclusion": "Giao sổ sách và thuế cho Hưng Phúc: có kế toán phụ trách, quản lý kiểm tra hồ sơ, phí từ 900.000đ/quý. Nhắn Zalo hoặc gọi để nhận báo giá trong ngày.",
+ "seo": {
+  "focus_keyword": "dịch vụ kế toán trọn gói",
+  "secondary_keywords": [
+   "dịch vụ kế toán tphcm",
+   "bảng giá dịch vụ kế toán"
+  ],
+  "title": "Dịch Vụ Kế Toán Trọn Gói TPHCM Từ 900.000đ/Quý | Hưng Phúc",
+  "description": "Dịch vụ kế toán trọn gói tại TPHCM từ 900.000đ/quý. Một kế toán phụ trách, quản lý kiểm tra hồ sơ. Báo giá trong ngày, tư vấn miễn phí.",
+  "slug": "dich-vu-ke-toan-tron-goi-tphcm"
+ },
+ "links": []
+}
