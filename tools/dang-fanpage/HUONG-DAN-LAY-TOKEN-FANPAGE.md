@@ -1,6 +1,6 @@
 # Lấy token đăng fanpage (làm một lần)
 
-Fanpage: https://www.facebook.com/profile.php?id=100063908236574 (ID trang: 100063908236574)
+Fanpage: https://www.facebook.com/profile.php?id=100063908236574 (ID trang đăng bài: Hưng Phúc 106287300871462, Group Kế Toán HCM 378290912976923)
 
 Bạn phải là **quản trị viên có toàn quyền** của trang. Làm trên máy tính, đăng nhập đúng tài khoản quản trị trang.
 
