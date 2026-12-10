@@ -1,0 +1,342 @@
+{
+ "template": "cam-nang",
+ "hero_h1": false,
+ "sticky": false,
+ "keyword": "dịch vụ kế toán cho công ty mới thành lập tại tphcm",
+ "lead": "Dịch vụ kế toán cho công ty mới thành lập tại TPHCM giúp bạn mở sổ sách, kê khai thuế ban đầu và nộp báo cáo đúng kỳ ngay từ những tháng đầu, kể cả khi công ty chưa có doanh thu. Bài này nêu các việc kế toán phải làm, hồ sơ cần chuẩn bị, 5 bước làm việc và chi phí từ 900.000đ/quý tại Đại Lý Thuế Hưng Phúc.",
+ "kicker": "Hướng dẫn · Công ty mới thành lập",
+ "title": "Dịch vụ kế toán cho công ty mới thành lập tại TPHCM",
+ "summary": "Việc kế toán cần làm, hồ sơ chuẩn bị, 5 bước làm việc và chi phí từ 900.000đ/quý khi thuê dịch vụ kế toán cho công ty mới thành lập tại TPHCM.",
+ "chips": [
+  "Từ 900.000đ/quý",
+  "Tư vấn miễn phí",
+  "Báo giá trong ngày"
+ ],
+ "hero_image": {
+  "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/d%E1%BB%8Bch-v%E1%BB%A5-k%E1%BA%BF-to%C3%A1n-h%C6%B0ng-ph%C3%BAc-1-1024x750.jpg",
+  "alt": "Văn phòng kế toán với tủ hồ sơ và nhân viên đang làm việc, dịch vụ kế toán trọn gói Hưng Phúc",
+  "w": 1024,
+  "h": 750
+ },
+ "image_alt": "Dịch vụ kế toán cho công ty mới thành lập tại TPHCM: văn phòng kế toán Hưng Phúc",
+ "quick_title": "Tóm tắt trong 4 ý",
+ "note": "Thông tin cập nhật ngày 10/12/2026. Danh sách việc cần làm và hồ sơ mang tính tham khảo, Hưng Phúc hướng dẫn cụ thể theo quy định hiện hành và từng công ty.",
+ "quick": [
+  {
+   "q": "Công ty mới thành lập có cần kế toán không?",
+   "a": "Có. Công ty vẫn phải ghi sổ, kê khai thuế và nộp báo cáo theo kỳ, kể cả khi chưa phát sinh doanh thu. Bạn có thể tự làm, tuyển kế toán nội bộ hoặc thuê dịch vụ kế toán."
+  },
+  {
+   "q": "Chi phí là bao nhiêu?",
+   "a": "Từ 900.000đ/quý, tăng theo số hóa đơn mỗi quý. Hưng Phúc tư vấn miễn phí và báo giá cụ thể trong ngày."
+  },
+  {
+   "q": "Ai phụ trách hồ sơ của công ty?",
+   "a": "Một kế toán phụ trách và một quản lý kiểm tra hồ sơ trước khi nộp cho cơ quan thuế."
+  },
+  {
+   "q": "Bắt đầu như thế nào?",
+   "a": "Nhắn Zalo hoặc gọi Hưng Phúc, nêu loại hình và nhu cầu. Phần hồ sơ còn thiếu sẽ được hướng dẫn bổ sung từng bước."
+  }
+ ],
+ "sections": [
+  {
+   "id": "viec-can-lam",
+   "eyebrow": "Việc cần làm",
+   "title": "Công ty mới thành lập cần làm những việc kế toán nào?",
+   "intro": "Sau khi có giấy chứng nhận đăng ký doanh nghiệp, công ty phát sinh nhiều việc kế toán và thuế. Dịch vụ kế toán cho công ty mới thành lập tại TPHCM thường đảm nhận các việc sau.",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      "Kê khai thuế ban đầu với cơ quan thuế",
+      "Đăng ký và sử dụng hóa đơn điện tử",
+      "Mở sổ sách và chọn chế độ kế toán phù hợp",
+      "Đăng ký chữ ký số và tài khoản khai thuế điện tử",
+      "Ghi nhận hóa đơn, chứng từ phát sinh hằng ngày",
+      "Theo dõi sao kê ngân hàng và công nợ",
+      "Nộp tờ khai thuế theo kỳ quy định",
+      "Lập báo cáo tài chính và quyết toán thuế cuối năm"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warn",
+     "title": "Lưu ý:",
+     "text": "Quy định thuế thay đổi thường xuyên. Danh sách trên mang tính tham khảo, Hưng Phúc hướng dẫn theo quy định hiện hành khi tư vấn."
+    }
+   ]
+  },
+  {
+   "id": "ho-so",
+   "eyebrow": "Hồ sơ",
+   "title": "Hồ sơ cần chuẩn bị khi thuê dịch vụ kế toán cho công ty mới",
+   "intro": "Chuẩn bị sẵn các giấy tờ dưới đây giúp kế toán phụ trách bắt đầu nhanh hơn.",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      "Giấy chứng nhận đăng ký doanh nghiệp",
+      "Thông tin người đại diện theo pháp luật",
+      "Thông tin thuế, tài khoản khai thuế điện tử và chữ ký số (nếu đã có)",
+      "Thông tin tài khoản ngân hàng của công ty",
+      "Hóa đơn, chứng từ đã phát sinh (nếu có)",
+      "Thông tin người liên hệ phía công ty"
+     ]
+    },
+    {
+     "type": "split",
+     "kind": "tax",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Nhân viên tư vấn dịch vụ kế toán cho công ty mới thành lập tại Hưng Phúc",
+      "w": 600,
+      "h": 523
+     },
+     "alt": "Nhân viên tư vấn dịch vụ kế toán cho công ty mới thành lập tại Hưng Phúc",
+     "side": "right",
+     "title": "Chưa đủ hồ sơ cũng không sao",
+     "text": "Công ty mới thường chưa có đủ giấy tờ. Hưng Phúc hướng dẫn bổ sung từng bước để bạn không bị rối và không bỏ sót việc."
+    }
+   ]
+  },
+  {
+   "id": "quy-trinh",
+   "eyebrow": "Quy trình",
+   "title": "5 bước làm việc với Hưng Phúc",
+   "intro": "Từ lần liên hệ đầu tiên đến khi kế toán phụ trách bắt đầu làm việc cho công ty mới của bạn.",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "icon": "user",
+       "title": "Liên hệ và tư vấn miễn phí",
+       "text": "Nhắn Zalo hoặc gọi Hưng Phúc, cho biết loại hình và nhu cầu."
+      },
+      {
+       "icon": "file",
+       "title": "Gửi thông tin công ty",
+       "text": "Cung cấp giấy chứng nhận đăng ký doanh nghiệp và hồ sơ hiện có."
+      },
+      {
+       "icon": "coin",
+       "title": "Nhận báo giá trong ngày",
+       "text": "Phí từ 900.000đ/quý, báo giá cụ thể theo số hóa đơn."
+      },
+      {
+       "icon": "edit",
+       "title": "Bàn giao hồ sơ",
+       "text": "Kế toán phụ trách tiếp nhận hóa đơn, chứng từ và bắt đầu ghi sổ."
+      },
+      {
+       "icon": "send",
+       "title": "Kê khai và nộp báo cáo",
+       "text": "Quản lý kiểm tra hồ sơ kỹ trước khi nộp cho cơ quan thuế."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chi-phi",
+   "eyebrow": "Chi phí",
+   "title": "Chi phí dịch vụ kế toán cho công ty mới thành lập",
+   "intro": "Phí dịch vụ phụ thuộc số hóa đơn mỗi quý và loại hình hoạt động. Công ty mới thường có ít hóa đơn nên mức phí thấp ở những quý đầu.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Số hóa đơn mỗi quý",
+      "Thương mại, dịch vụ, nhà hàng, khách sạn",
+      "Sản xuất, xây dựng, công trình, lắp đặt"
+     ],
+     "rows": [
+      [
+       "Không phát sinh hóa đơn",
+       "900.000đ",
+       "900.000đ"
+      ],
+      [
+       "1 – 5 hóa đơn",
+       "1.000.000đ",
+       "1.200.000đ"
+      ],
+      [
+       "6 – 12 hóa đơn",
+       "1.500.000đ",
+       "1.800.000đ"
+      ],
+      [
+       "13 – 25 hóa đơn",
+       "2.000.000đ",
+       "2.400.000đ"
+      ],
+      [
+       "26 – 38 hóa đơn",
+       "2.500.000đ",
+       "3.000.000đ"
+      ],
+      [
+       "39 – 50 hóa đơn",
+       "3.000.000đ",
+       "3.600.000đ"
+      ],
+      [
+       "51 – 63 hóa đơn",
+       "3.500.000đ",
+       "4.200.000đ"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Lưu ý:",
+     "text": "Bảng trên là một phần bảng giá. Hưng Phúc báo giá cụ thể trong ngày theo số hóa đơn thực tế của công ty bạn."
+    },
+    {
+     "type": "text",
+     "html": "<p style=\"margin:14px 0 0\">Xem đầy đủ các bậc phí tại <a href=\"https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/\">bảng giá dịch vụ kế toán trọn gói</a> hoặc nhắn Zalo để được báo giá nhanh.</p>"
+    }
+   ]
+  },
+  {
+   "id": "so-sanh",
+   "eyebrow": "So sánh",
+   "title": "Thuê dịch vụ kế toán hay tuyển kế toán nội bộ?",
+   "intro": "Công ty mới thường cân nhắc hai cách. Bảng dưới giúp bạn so sánh nhanh.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Tiêu chí",
+      "Tự tuyển kế toán nội bộ",
+      "Dịch vụ kế toán trọn gói"
+     ],
+     "rows": [
+      [
+       "Chi phí",
+       "Lương và bảo hiểm cố định hàng tháng",
+       "Tính theo số hóa đơn, từ 900.000đ/quý"
+      ],
+      [
+       "Nhân sự",
+       "Tự tuyển, quản lý, tìm người thay khi nghỉ việc",
+       "Có một kế toán phụ trách và một quản lý theo dõi"
+      ],
+      [
+       "Làm việc với cơ quan thuế",
+       "Do nhân sự nội bộ thực hiện",
+       "Hưng Phúc làm việc với cơ quan thuế"
+      ],
+      [
+       "Trách nhiệm khi sai sót",
+       "Doanh nghiệp tự chịu rủi ro",
+       "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "loi-ich",
+   "eyebrow": "Lợi ích",
+   "title": "Lợi ích khi giao kế toán công ty mới cho Hưng Phúc",
+   "intro": "Những điều công ty bạn nhận được ngay từ tháng đầu.",
+   "blocks": [
+    {
+     "type": "cards",
+     "min": 250,
+     "items": [
+      {
+       "icon": "clock",
+       "title": "Tiết kiệm thời gian",
+       "text": "Bạn tập trung kinh doanh, không phải theo dõi sổ sách và hạn nộp thuế."
+      },
+      {
+       "icon": "check",
+       "title": "Hồ sơ rõ ràng",
+       "text": "Sổ sách và chứng từ được ghi chép, lưu trữ có hệ thống từ đầu."
+      },
+      {
+       "icon": "shield",
+       "title": "Bảo mật số liệu",
+       "text": "Số liệu và hồ sơ của công ty được giữ bí mật."
+      },
+      {
+       "icon": "users",
+       "title": "Có trách nhiệm",
+       "text": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Cần dịch vụ kế toán cho công ty mới thành lập?",
+  "text": "Nhắn Zalo hoặc gọi Hưng Phúc. Tư vấn miễn phí, báo giá trong ngày. Phí từ 900.000đ/quý."
+ },
+ "faq": [
+  {
+   "q": "Công ty mới thành lập có bắt buộc thuê dịch vụ kế toán không?",
+   "a": "Không bắt buộc. Công ty có thể tự làm kế toán, tuyển kế toán nội bộ hoặc thuê dịch vụ kế toán. Dù chọn cách nào, công ty vẫn phải ghi sổ, kê khai thuế và nộp báo cáo theo quy định."
+  },
+  {
+   "q": "Dịch vụ kế toán cho công ty mới thành lập tại TPHCM giá bao nhiêu?",
+   "a": "Từ 900.000đ/quý, tăng theo số hóa đơn mỗi quý. Hưng Phúc tư vấn miễn phí và báo giá cụ thể trong ngày."
+  },
+  {
+   "q": "Công ty chưa có doanh thu có cần thuê kế toán không?",
+   "a": "Công ty chưa có doanh thu vẫn phải thực hiện các nghĩa vụ ghi sổ và nộp tờ khai theo kỳ. Mức phí thấp nhất của Hưng Phúc áp dụng cho quý không phát sinh hóa đơn."
+  },
+  {
+   "q": "Hưng Phúc có hướng dẫn bổ sung hồ sơ còn thiếu không?",
+   "a": "Có. Hưng Phúc hướng dẫn bổ sung từng bước để công ty mới không bị bỏ sót việc."
+  },
+  {
+   "q": "Ai chịu trách nhiệm nếu kế toán làm sai?",
+   "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi."
+  }
+ ],
+ "conclusion": "Công ty mới thành lập nên có người lo kế toán ngay từ đầu để tránh sai sót và chậm nộp. Với phí từ 900.000đ/quý, một kế toán phụ trách và một quản lý kiểm tra hồ sơ, Hưng Phúc giúp bạn yên tâm kinh doanh. Nhắn Zalo hoặc gọi để được tư vấn miễn phí.",
+ "seo": {
+  "focus_keyword": "dịch vụ kế toán cho công ty mới thành lập tại tphcm",
+  "secondary_keywords": [
+   "kế toán cho công ty mới thành lập",
+   "thuê dịch vụ kế toán công ty mới",
+   "chi phí dịch vụ kế toán"
+  ],
+  "title": "Dịch Vụ Kế Toán Cho Công Ty Mới Thành Lập Tại TPHCM",
+  "description": "Dịch vụ kế toán cho công ty mới thành lập tại TPHCM: việc cần làm, hồ sơ, 5 bước làm việc, phí từ 900.000đ/quý. Tư vấn miễn phí, báo giá trong ngày.",
+  "slug": "dich-vu-ke-toan-cong-ty-moi-thanh-lap-tphcm"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói tại TP.HCM",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Bảng giá dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"
+  },
+  {
+   "text": "Dịch vụ kế toán cho công ty có vốn nước ngoài",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan-cho-cong-ty-co-von-nuoc-ngoai/"
+  },
+  {
+   "text": "Giảm 30% thuế thu nhập doanh nghiệp nhỏ",
+   "href": "https://dailythuehungphuc.com/giam-30-thue-thu-nhap-doanh-nghiep-nho-ap/"
+  },
+  {
+   "text": "Mức phạt chậm nộp tờ khai thuế",
+   "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-to-khai-thue/"
+  },
+  {
+   "text": "Cổng Dịch vụ công của Tổng cục Thuế",
+   "href": "https://dichvucong.gdt.gov.vn/",
+   "ext": true
+  }
+ ]
+}
