@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Kế toán công ty có vốn nước ngoài</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#fdfae7}
+#root{position:relative;width:100%;height:100%;overflow:hidden;background:#fdfae7;font-family:Inter,system-ui,sans-serif;color:#111}
+.clip{position:absolute;inset:0}
+.wrap{position:absolute;left:80px;right:80px;top:230px;bottom:380px;display:flex;flex-direction:column;justify-content:center;gap:36px}
+.pill{align-self:flex-start;background:rgba(30,43,250,.08);color:#1e2bfa;border-radius:100px;padding:16px 34px;font-size:32px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.h1{font-size:124px;font-weight:800;line-height:1.06;letter-spacing:-.02em}
+.h2{font-size:104px;font-weight:800;line-height:1.08;letter-spacing:-.02em}
+.sub{font-size:46px;font-weight:500;line-height:1.4;color:#6b6b6b}
+.blue{color:#1e2bfa}
+.card{background:rgba(30,43,250,.04);border:2px solid rgba(30,43,250,.2);border-radius:28px;padding:44px 48px}
+.big{font-size:200px;font-weight:800;line-height:1;color:#1e2bfa;letter-spacing:-.03em}
+.line{width:96px;height:8px;border-radius:4px;background:#1e2bfa}
+.track{height:44px;border-radius:22px;background:rgba(30,43,250,.08);position:relative;overflow:visible}
+.fill{display:block;height:100%;border-radius:22px;background:#1e2bfa;width:0}
+.lbl{font-size:36px;font-weight:600;color:#6b6b6b}
+.rings{position:absolute;right:-260px;top:-200px;width:900px;height:900px}
+#bar{position:absolute;left:0;bottom:0;height:8px;width:0;background:#1e2bfa;z-index:5}
+.btn{align-self:flex-start;background:#1e2bfa;color:#fdfae7;border-radius:100px;padding:34px 64px;font-size:68px;font-weight:800;letter-spacing:.01em}
+.tiny{font-size:28px;color:#6b6b6b;line-height:1.4}
+.row{display:flex;align-items:center;gap:28px;font-size:46px;font-weight:600;padding:20px 0;border-bottom:2px solid rgba(30,43,250,.12)}
+.row:last-child{border-bottom:0}
+.chk{flex:none;width:60px;height:60px;border-radius:50%;background:#1e2bfa;color:#fdfae7;display:grid;place-items:center;font-size:36px;font-weight:800}
+.chip{border:2px solid rgba(30,43,250,.2);background:rgba(30,43,250,.04);border-radius:100px;padding:22px 36px;font-size:40px;font-weight:700;align-self:flex-start}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1080" data-height="1920">
+
+
+<section id="s1" class="clip" data-start="0" data-duration="5" data-track-index="0"><svg class="rings" viewBox="0 0 900 900" fill="none" stroke="#1e2bfa"><circle cx="450" cy="450" r="150" stroke-opacity=".18" stroke-width="3"/><circle cx="450" cy="450" r="260" stroke-opacity=".12" stroke-width="3"/><circle cx="450" cy="450" r="370" stroke-opacity=".08" stroke-width="3"/></svg>
+  <div class="wrap" id="w1"><div class="line a1"></div><div class="pill a1">Công ty có vốn nước ngoài</div>
+  <div class="h1 a1">Thuê kế toán: <span class="blue">cần chuẩn bị gì?</span></div><div class="sub a1">Hồ sơ, 5 bước làm việc và mức phí</div></div></section>
+
+<section id="s2" class="clip" data-start="5" data-duration="5" data-track-index="0">
+  <div class="wrap" id="w2"><div class="pill a2">Hồ sơ cần chuẩn bị</div>
+  <div class="h2 a2" style="font-size:84px">5 thứ <span class="blue">bạn cần có</span></div>
+  <div class="card a2" style="padding:20px 40px"><div class="row r2"><div class="chk">✓</div><div>Thông tin đăng ký của công ty</div></div><div class="row r2"><div class="chk">✓</div><div>Thông tin thuế, tài khoản khai thuế điện tử</div></div><div class="row r2"><div class="chk">✓</div><div>Hóa đơn, chứng từ đã phát sinh</div></div><div class="row r2"><div class="chk">✓</div><div>Sao kê ngân hàng</div></div><div class="row r2"><div class="chk">✓</div><div>Thông tin người liên hệ</div></div></div></div></section>
+
+<section id="s3" class="clip" data-start="10" data-duration="5" data-track-index="0">
+  <div class="wrap" id="w3"><div class="pill a3">Chưa đủ hồ sơ?</div>
+  <div class="h2 a3">Cũng <span class="blue">không sao</span></div>
+  <div class="card a3"><div class="lbl">Hưng Phúc hướng dẫn</div><div style="font-size:60px;font-weight:800;margin-top:8px">bổ sung từng bước</div></div>
+  <div class="sub a3">Công ty mới thành lập vẫn thuê được.</div></div></section>
+
+<section id="s4" class="clip" data-start="15" data-duration="5" data-track-index="0">
+  <div class="wrap" id="w4"><div class="pill a4">Quy trình</div>
+  <div class="h2 a4" style="font-size:84px">5 bước <span class="blue">làm việc</span></div>
+  <div class="card a4" style="padding:20px 40px"><div class="row r4"><div class="chk">1</div><div>Liên hệ, tư vấn miễn phí</div></div><div class="row r4"><div class="chk">2</div><div>Gửi thông tin công ty</div></div><div class="row r4"><div class="chk">3</div><div>Nhận báo giá trong ngày</div></div><div class="row r4"><div class="chk">4</div><div>Bàn giao hồ sơ</div></div><div class="row r4"><div class="chk">5</div><div>Kê khai, nộp báo cáo</div></div></div></div></section>
+
+<section id="s5" class="clip" data-start="20" data-duration="5" data-track-index="0">
+  <div class="wrap" id="w5"><div class="pill a5">Phí dịch vụ</div>
+  <div class="lbl a5" style="font-size:44px">Chỉ từ</div>
+  <div class="big a5" style="font-size:150px;margin-top:-20px">3.000.000đ</div>
+  <div class="sub a5" style="margin-top:-10px">/quý, báo giá cụ thể theo hồ sơ</div>
+  <div class="chip a5">1 kế toán phụ trách + 1 quản lý kiểm tra</div>
+  <div class="chip a5">Chịu trách nhiệm nếu làm sai dẫn đến phạt thuế</div></div></section>
+
+<section id="s6" class="clip" data-start="25" data-duration="5" data-track-index="0"><svg class="rings" viewBox="0 0 900 900" fill="none" stroke="#1e2bfa"><circle cx="450" cy="450" r="150" stroke-opacity=".18" stroke-width="3"/><circle cx="450" cy="450" r="260" stroke-opacity=".12" stroke-width="3"/><circle cx="450" cy="450" r="370" stroke-opacity=".08" stroke-width="3"/></svg>
+  <div class="wrap" id="w6" style="top:200px;bottom:300px"><div class="line a6"></div>
+  <div class="h2 a6" style="font-size:84px">Cần dịch vụ kế toán cho công ty có vốn nước ngoài?</div>
+  <div class="sub a6">Tư vấn miễn phí, báo giá trong ngày</div>
+  <div class="btn a6">098.688.3137</div>
+  <div class="a6" style="margin-top:12px"><div style="font-size:52px;font-weight:800">Đại Lý Thuế Hưng Phúc</div><div style="font-size:40px;font-weight:500;color:#1e2bfa;margin-top:6px">dailythuehungphuc.com</div></div>
+  <div class="tiny a6">Danh sách hồ sơ mang tính tham khảo.</div></div></section>
+
+<audio id="bgm" src="assets/music.wav" data-start="0" data-duration="30" data-track-index="5" data-volume="1"></audio>
+<div id="bar" class="clip" data-start="0" data-duration="30" data-track-index="9"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+[0,5,10,15,20,25].forEach((t,i)=>{
+  const n=i+1;
+  tl.fromTo('.a'+n,{y:50,opacity:0},{y:0,opacity:1,duration:.7,ease:'power3.out',stagger:.18},t+.15);
+  if(n<6) tl.to('#w'+n,{opacity:0,duration:.35,ease:'power2.in'},t+4.6);
+});
+tl.fromTo('.r2',{x:-40,opacity:0},{x:0,opacity:1,duration:.5,ease:'power2.out',stagger:.45},5+.9);
+tl.fromTo('.r4',{x:-40,opacity:0},{x:0,opacity:1,duration:.5,ease:'power2.out',stagger:.4},15+.9);
+tl.to('#bar',{width:'100%',duration:30,ease:'none'},0);
+window.__timelines['main']=tl;
+</script>
+</body>
+</html>
