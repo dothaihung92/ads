@@ -6,9 +6,9 @@ stt,nhom,tu_khoa,y_dinh,trang_dich,trang_thai
 5,Giá,giá dịch vụ kế toán trọn gói cho công ty nhỏ tại tphcm,so sánh giá,/bang-gia-ke-toan-tron-goi/,chua-viet
 6,Giá,dịch vụ kế toán thuê ngoài giá bao nhiêu một tháng,so sánh giá,/bang-gia-ke-toan-tron-goi/,chua-viet
 7,Giá,thuê kế toán thuê ngoài hay tuyển kế toán nội bộ cái nào rẻ hơn,so sánh,/dich-vu-ke-toan/,chua-viet
-8,Địa phương,dịch vụ kế toán công ty tại quận gò vấp,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
-9,Địa phương,dịch vụ kế toán công ty tại quận bình thạnh,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
-10,Địa phương,dịch vụ kế toán công ty tại quận tân bình,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+8,Địa phương,dịch vụ kế toán công ty tại quận gò vấp,thuê dịch vụ,/dich-vu-ke-toan/,khong-viet-rieng-gop-vao-trang-dich-vu
+9,Địa phương,dịch vụ kế toán công ty tại quận bình thạnh,thuê dịch vụ,/dich-vu-ke-toan/,khong-viet-rieng-gop-vao-trang-dich-vu
+10,Địa phương,dịch vụ kế toán công ty tại quận tân bình,thuê dịch vụ,/dich-vu-ke-toan/,khong-viet-rieng-gop-vao-trang-dich-vu
 11,Báo cáo thuế,dịch vụ làm báo cáo thuế hàng quý cho doanh nghiệp nhỏ,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
 12,Báo cáo thuế,nộp tờ khai thuế gtgt chậm bị phạt bao nhiêu,thông tin,/dich-vu-ke-toan/,chua-viet
 13,Báo cáo thuế,công ty không phát sinh doanh thu có phải nộp tờ khai thuế không,thông tin,/dich-vu-ke-toan/,chua-viet
