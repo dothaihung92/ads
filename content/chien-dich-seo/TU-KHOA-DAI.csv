@@ -1,0 +1,34 @@
+stt,nhom,tu_khoa,y_dinh,trang_dich,trang_thai
+1,Công ty mới,dịch vụ kế toán cho công ty mới thành lập tại tphcm,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+2,Công ty mới,công ty mới thành lập có cần thuê kế toán không,thông tin,/dich-vu-ke-toan/,chua-viet
+3,Công ty mới,kê khai thuế ban đầu cho công ty mới thành lập gồm những gì,thông tin,/ke-khai-thue-ban-dau/,chua-viet
+4,Công ty mới,dịch vụ kê khai thuế ban đầu trọn gói tại tphcm,thuê dịch vụ,/ke-khai-thue-ban-dau/,chua-viet
+5,Giá,giá dịch vụ kế toán trọn gói cho công ty nhỏ tại tphcm,so sánh giá,/bang-gia-ke-toan-tron-goi/,chua-viet
+6,Giá,dịch vụ kế toán thuê ngoài giá bao nhiêu một tháng,so sánh giá,/bang-gia-ke-toan-tron-goi/,chua-viet
+7,Giá,thuê kế toán thuê ngoài hay tuyển kế toán nội bộ cái nào rẻ hơn,so sánh,/dich-vu-ke-toan/,chua-viet
+8,Địa phương,dịch vụ kế toán công ty tại quận gò vấp,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+9,Địa phương,dịch vụ kế toán công ty tại quận bình thạnh,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+10,Địa phương,dịch vụ kế toán công ty tại quận tân bình,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+11,Báo cáo thuế,dịch vụ làm báo cáo thuế hàng quý cho doanh nghiệp nhỏ,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+12,Báo cáo thuế,nộp tờ khai thuế gtgt chậm bị phạt bao nhiêu,thông tin,/dich-vu-ke-toan/,chua-viet
+13,Báo cáo thuế,công ty không phát sinh doanh thu có phải nộp tờ khai thuế không,thông tin,/dich-vu-ke-toan/,chua-viet
+14,Quyết toán,dịch vụ lập báo cáo tài chính và quyết toán thuế cuối năm cho công ty,thuê dịch vụ,/quyet-toan-thue-bao-cao-tai-chinh/,chua-viet
+15,Quyết toán,hồ sơ quyết toán thuế tndn công ty tnhh gồm những gì,thông tin,/quyet-toan-thue-bao-cao-tai-chinh/,chua-viet
+16,Quyết toán,công ty quên quyết toán thuế nhiều năm xử lý thế nào,thông tin,/quyet-toan-thue-bao-cao-tai-chinh/,chua-viet
+17,Sổ sách tồn đọng,dịch vụ xử lý sổ sách kế toán tồn đọng cho công ty,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+18,Hoàn thuế,dịch vụ hoàn thuế gtgt cho công ty xuất khẩu tại tphcm,thuê dịch vụ,/hoan-thue-gtgt/,chua-viet
+19,Hoàn thuế,điều kiện hoàn thuế gtgt cho doanh nghiệp mới thành lập,thông tin,/hoan-thue-gtgt/,chua-viet
+20,Hoàn thuế,hồ sơ hoàn thuế gtgt gồm những gì và mất bao lâu,thông tin,/hoan-thue-gtgt/,chua-viet
+21,FDI,dịch vụ kế toán cho công ty có vốn nước ngoài tại tphcm,thuê dịch vụ,/dich-vu-ke-toan-fdi/,da-viet
+22,FDI,kế toán fdi khác kế toán doanh nghiệp trong nước thế nào,thông tin,/dich-vu-ke-toan-fdi/,da-viet
+23,FDI,công ty fdi báo cáo thuế như thế nào hàng quý,thông tin,/dich-vu-ke-toan-fdi/,chua-viet
+24,Kế toán trưởng,dịch vụ kế toán trưởng thuê ngoài cho doanh nghiệp vừa và nhỏ,thuê dịch vụ,/ke-toan-truong/,chua-viet
+25,Ngành nghề,dịch vụ kế toán cho công ty thương mại điện tử bán hàng online,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+26,Ngành nghề,dịch vụ kế toán cho công ty xây dựng,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+27,Ngành nghề,dịch vụ kế toán cho nhà hàng quán cà phê,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+28,Ngành nghề,dịch vụ kế toán cho công ty vận tải,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+29,Hóa đơn,dịch vụ hóa đơn điện tử và kế toán trọn gói cho công ty nhỏ,thuê dịch vụ,/dich-vu-ke-toan/,chua-viet
+30,Hóa đơn,công ty có bị phạt khi sử dụng hóa đơn không đúng quy định không,thông tin,/dich-vu-ke-toan/,chua-viet
+31,Hộ kinh doanh (ưu tiên thấp),thuế hộ kinh doanh 2027,thông tin,/thue-ho-kinh-doanh-2027/,da-viet
+32,Hộ kinh doanh (ưu tiên thấp),cá nhân cho thuê bất động sản có phải xuất hóa đơn không năm 2026,thông tin,/ca-nhan-cho-thue-bds-co-phai-xuat-hoa-don-khong-nam-2026/,da-viet
+33,Chính sách mới,giảm 30% thuế thu nhập doanh nghiệp nhỏ áp dụng từ 2026 đến 2027,thông tin,/giam-30-thue-thu-nhap-doanh-nghiep-nho-ap/,da-viet
