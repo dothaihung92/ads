@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Giảm 30% thuế TNDN, TNCN</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#fdfae7}
+#root{position:relative;width:100%;height:100%;overflow:hidden;background:#fdfae7;font-family:Inter,system-ui,sans-serif;color:#111}
+.clip{position:absolute;inset:0}
+.wrap{position:absolute;left:80px;right:80px;top:230px;bottom:380px;display:flex;flex-direction:column;justify-content:center;gap:36px}
+.pill{align-self:flex-start;background:rgba(30,43,250,.08);color:#1e2bfa;border-radius:100px;padding:16px 34px;font-size:32px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.h1{font-size:124px;font-weight:800;line-height:1.06;letter-spacing:-.02em}
+.h2{font-size:104px;font-weight:800;line-height:1.08;letter-spacing:-.02em}
+.sub{font-size:46px;font-weight:500;line-height:1.4;color:#6b6b6b}
+.blue{color:#1e2bfa}
+.card{background:rgba(30,43,250,.04);border:2px solid rgba(30,43,250,.2);border-radius:28px;padding:44px 48px}
+.big{font-size:200px;font-weight:800;line-height:1;color:#1e2bfa;letter-spacing:-.03em}
+.line{width:96px;height:8px;border-radius:4px;background:#1e2bfa}
+.track{height:44px;border-radius:22px;background:rgba(30,43,250,.08);position:relative;overflow:visible}
+.fill{display:block;height:100%;border-radius:22px;background:#1e2bfa;width:0}
+.lbl{font-size:36px;font-weight:600;color:#6b6b6b}
+.rings{position:absolute;right:-260px;top:-200px;width:900px;height:900px}
+#bar{position:absolute;left:0;bottom:0;height:8px;width:0;background:#1e2bfa;z-index:5}
+.btn{align-self:flex-start;background:#1e2bfa;color:#fdfae7;border-radius:100px;padding:34px 64px;font-size:68px;font-weight:800;letter-spacing:.01em}
+.tiny{font-size:28px;color:#6b6b6b;line-height:1.4}
+.row{display:flex;align-items:center;gap:28px;font-size:46px;font-weight:600;padding:20px 0;border-bottom:2px solid rgba(30,43,250,.12)}
+.row:last-child{border-bottom:0}
+.chk{flex:none;width:60px;height:60px;border-radius:50%;background:#1e2bfa;color:#fdfae7;display:grid;place-items:center;font-size:36px;font-weight:800}
+.chip{border:2px solid rgba(30,43,250,.2);background:rgba(30,43,250,.04);border-radius:100px;padding:22px 36px;font-size:40px;font-weight:700;align-self:flex-start}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="45" data-width="1080" data-height="1920">
+
+
+<section id="s1" class="clip" data-start="0" data-duration="5" data-track-index="0"><svg class="rings" viewBox="0 0 900 900" fill="none" stroke="#1e2bfa"><circle cx="450" cy="450" r="150" stroke-opacity=".18" stroke-width="3"/><circle cx="450" cy="450" r="260" stroke-opacity=".12" stroke-width="3"/><circle cx="450" cy="450" r="370" stroke-opacity=".08" stroke-width="3"/></svg><div class="wrap" id="w1"><div class="line a1"></div><div class="pill a1">Doanh nghiệp nhỏ · Hộ kinh doanh</div><div class="h1 a1">Giảm <span class="blue">30%</span> thuế TNDN, TNCN</div><div class="sub a1">Áp dụng cho kỳ tính thuế 2026 và 2027</div></div></section>
+<section id="s2" class="clip" data-start="5" data-duration="5" data-track-index="0"><div class="wrap" id="w2"><div class="pill a2">Căn cứ pháp lý</div><div class="h2 a2" style="font-size:84px">Nghị định<br><span class="blue">398/2026/NĐ-CP</span></div><div class="card a2"><div class="lbl">Có hiệu lực từ</div><div style="font-size:72px;font-weight:800">29/10/2026</div></div><div class="sub a2">Giảm 30% số thuế TNDN và TNCN phải nộp</div></div></section>
+<section id="s3" class="clip" data-start="10" data-duration="5" data-track-index="0"><div class="wrap" id="w3"><div class="pill a3">Ai được giảm?</div><div class="card a3" style="padding:20px 40px"><div class="row r3"><div class="chk">✓</div><div><b>Doanh nghiệp</b>, hợp tác xã, đơn vị sự nghiệp, tổ chức khác: giảm thuế TNDN</div></div><div class="row r3"><div class="chk">✓</div><div><b>Hộ kinh doanh</b>, cá nhân kinh doanh: giảm thuế TNCN</div></div></div><div class="sub a3">Hộ kinh doanh áp dụng cho mọi phương pháp tính thuế</div></div></section>
+<section id="s4" class="clip" data-start="15" data-duration="5" data-track-index="0"><div class="wrap" id="w4"><div class="pill a4">Điều kiện</div><div class="h2 a4">Doanh thu năm<br><span class="blue">không quá</span></div><div class="big a4" style="font-size:230px">10 tỷ</div><div class="card a4"><div class="track"><span class="fill" id="f4"></span></div></div></div></section>
+<section id="s5" class="clip" data-start="20" data-duration="5" data-track-index="0"><div class="wrap" id="w5"><div class="pill a5">Tính doanh thu thế nào?</div><div class="h2 a5" style="font-size:80px">Cộng <span class="blue">tất cả</span> các khoản</div><div class="card a5" style="padding:20px 40px"><div class="row r5"><div class="chk">✓</div><div>Doanh thu bán hàng</div></div><div class="row r5"><div class="chk">✓</div><div>Doanh thu cung cấp dịch vụ</div></div><div class="row r5"><div class="chk">✓</div><div>Doanh thu hoạt động tài chính</div></div><div class="row r5"><div class="chk">✓</div><div>Thu nhập khác</div></div></div><div class="sub a5">Có chi nhánh: cộng dồn doanh thu tất cả đơn vị</div></div></section>
+<section id="s6" class="clip" data-start="25" data-duration="5" data-track-index="0"><div class="wrap" id="w6"><div class="pill a6">Cách nhận ưu đãi</div><div class="h2 a6" style="font-size:84px">Khi dự kiến <span class="blue">đủ điều kiện</span></div><div class="card a6"><div class="lbl">Hộ kinh doanh</div><div style="font-size:48px;font-weight:700;margin-top:6px">Kê khai giảm thuế theo <span class="blue">Mẫu số 01</span>, nộp cùng hồ sơ khai thuế</div></div><div class="card a6"><div class="lbl">Doanh nghiệp</div><div style="font-size:48px;font-weight:700;margin-top:6px">Tự xác định số thuế được giảm khi <span class="blue">tạm nộp TNDN hàng quý</span></div></div></div></section>
+<section id="s7" class="clip" data-start="30" data-duration="5" data-track-index="0"><div class="wrap" id="w7"><div class="pill a7">Nếu vượt 10 tỷ</div><div class="h2 a7" style="font-size:84px">Không còn được giảm</div><div class="card a7"><div class="lbl">Hộ kinh doanh</div><div style="font-size:46px;font-weight:700;margin-top:6px">Nộp bổ sung theo <span class="blue">Mẫu số 03</span>, chưa tính chậm nộp đến hạn nộp hồ sơ kỳ vượt ngưỡng</div></div><div class="card a7"><div class="lbl">Doanh nghiệp</div><div style="font-size:46px;font-weight:700;margin-top:6px">Nộp đủ số thuế còn thiếu, tính chậm nộp theo quy định</div></div></div></section>
+<section id="s8" class="clip" data-start="35" data-duration="5" data-track-index="0"><div class="wrap" id="w8"><div class="pill a8">Lưu ý quan trọng</div><div class="card a8"><div class="lbl">Chia, tách doanh nghiệp sau khi nghị định có hiệu lực</div><div style="font-size:50px;font-weight:700;margin-top:8px">Tổng doanh thu sau chia, tách vượt 10 tỷ: <span class="blue">không được giảm</span></div></div><div class="card a8"><div class="lbl">Đang hưởng ưu đãi TNDN khác</div><div style="font-size:50px;font-weight:700;margin-top:8px">Vẫn giảm thêm <span class="blue">30%</span> trên số thuế còn phải nộp</div></div></div></section>
+<section id="s9" class="clip" data-start="40" data-duration="5" data-track-index="0"><svg class="rings" viewBox="0 0 900 900" fill="none" stroke="#1e2bfa"><circle cx="450" cy="450" r="150" stroke-opacity=".18" stroke-width="3"/><circle cx="450" cy="450" r="260" stroke-opacity=".12" stroke-width="3"/><circle cx="450" cy="450" r="370" stroke-opacity=".08" stroke-width="3"/></svg><div class="wrap" id="w9" style="top:200px;bottom:300px"><div class="line a9"></div><div class="h2 a9" style="font-size:84px">Cần tư vấn kê khai giảm 30% thuế?</div><div class="sub a9">Tư vấn miễn phí</div><div class="btn a9">098.688.3137</div><div class="a9" style="margin-top:12px"><div style="font-size:52px;font-weight:800">Đại Lý Thuế Hưng Phúc</div><div style="font-size:40px;font-weight:500;color:#1e2bfa;margin-top:6px">dailythuehungphuc.com</div></div><div class="tiny a9">Thông tin theo bài viết, vui lòng đối chiếu NĐ 398/2026/NĐ-CP.</div></div></section>
+<audio id="bgm" src="assets/music.wav" data-start="0" data-duration="45" data-track-index="5" data-volume="1"></audio>
+<div id="bar" class="clip" data-start="0" data-duration="45" data-track-index="9"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+for(let i=0;i<9;i++){const t=i*5,n=i+1;
+  tl.fromTo('.a'+n,{y:50,opacity:0},{y:0,opacity:1,duration:.7,ease:'power3.out',stagger:.2},t+.15);
+  if(n<9) tl.to('#w'+n,{opacity:0,duration:.35,ease:'power2.in'},t+4.6);}
+[3,5].forEach(n=>tl.fromTo('.r'+n,{x:-40,opacity:0},{x:0,opacity:1,duration:.5,ease:'power2.out',stagger:.45},(n-1)*5+.9));
+tl.to('#f4',{width:'100%',duration:1.2,ease:'power2.out'},15+1.2);
+tl.to('#bar',{width:'100%',duration:45,ease:'none'},0);
+window.__timelines['main']=tl;
+</script>
+</body>
+</html>
