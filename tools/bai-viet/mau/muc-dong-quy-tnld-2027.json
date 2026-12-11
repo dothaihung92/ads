@@ -1,0 +1,116 @@
+{
+ "bo_cuc": "so-lieu",
+ "keyword": "mức đóng quỹ tai nạn lao động 2027",
+ "lead": "Mức đóng quỹ tai nạn lao động 2027: theo Nghị định 424/2026/NĐ-CP, doanh nghiệp đóng 0,3% quỹ tiền lương làm căn cứ đóng BHXH từ ngày 01/02/2027 đến hết 31/12/2027, rồi 0,5% từ 01/01/2028. Cập nhật ngày 11/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+ "kicker": "Tin BHXH mới",
+ "title": "Mức đóng quỹ tai nạn lao động 2027: 0,3% rồi 0,5% từ 2028",
+ "summary": "Nghị định 424/2026/NĐ-CP: mốc hiệu lực, hai mức đóng, ví dụ tính số tiền và việc doanh nghiệp cần làm.",
+ "chips": ["Nghị định 424/2026/NĐ-CP", "Ký 27/11/2026", "Hiệu lực 01/02/2027", "0,3% rồi 0,5%"],
+ "hero_stats": [
+  {"big": "0,3%", "small": "Từ 01/02/2027 đến hết 31/12/2027, tính trên quỹ tiền lương làm căn cứ đóng BHXH"},
+  {"big": "0,5%", "small": "Từ 01/01/2028, tính trên cùng căn cứ"},
+  {"big": "01/02/2027", "small": "Ngày Nghị định 424/2026/NĐ-CP có hiệu lực"}
+ ],
+ "hero_steps": ["Biết mốc 01/02/2027", "Tính quỹ tiền lương đóng BHXH", "Cập nhật dự toán 2027 và 2028", "Kiểm tra bảng lương, tờ khai"],
+ "image_alt": "Mức đóng quỹ tai nạn lao động 2027: nhân viên Hưng Phúc tư vấn kê khai BHXH cho doanh nghiệp",
+ "quick_title": "3 điều cần biết về mức đóng quỹ tai nạn lao động 2027",
+ "note": "Thông tin tổng hợp từ các nguồn báo chí và trang pháp luật nêu ở cuối bài, đã được chủ sở hữu Hưng Phúc xác nhận, cập nhật ngày 11/12/2026. Chúng tôi chưa đối chiếu toàn văn văn bản gốc nên hãy kiểm tra lại văn bản trên cổng thông tin của Chính phủ trước khi áp dụng. Liên hệ Hưng Phúc để rà soát trường hợp cụ thể.",
+ "quick": [
+  {"q": "Nghị định nào, hiệu lực khi nào?", "a": "Nghị định 424/2026/NĐ-CP, ký ngày 27/11/2026, có hiệu lực từ ngày 01/02/2027."},
+  {"q": "Mức đóng là bao nhiêu?", "a": "0,3% quỹ tiền lương làm căn cứ đóng BHXH, áp dụng từ ngày Nghị định có hiệu lực đến hết 31/12/2027. Từ 01/01/2028 là 0,5%."},
+  {"q": "Doanh nghiệp cần làm gì?", "a": "Tính lại chi phí BHXH cho năm 2027 và 2028, cập nhật bảng lương, kiểm tra kỳ đóng có vắt qua ngày 01/02/2027."}
+ ],
+ "sections": [
+  {
+   "id": "muc-dong",
+   "eyebrow": "Số liệu chính",
+   "title": "Mức đóng quỹ tai nạn lao động 2027 theo Nghị định 424/2026/NĐ-CP",
+   "intro": "Nghị định quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp, tính trên quỹ tiền lương làm căn cứ đóng BHXH của đơn vị.",
+   "blocks": [
+    {"type": "table", "head": ["Giai đoạn", "Mức đóng", "Căn cứ tính"], "rows": [
+      ["Từ 01/02/2027 đến hết 31/12/2027", "0,3%", "Quỹ tiền lương làm căn cứ đóng BHXH"],
+      ["Từ 01/01/2028", "0,5%", "Quỹ tiền lương làm căn cứ đóng BHXH"]
+    ]},
+    {"type": "timeline", "items": [
+      {"when": "27/11/2026", "title": "Nghị định 424/2026/NĐ-CP được ký", "text": "Văn bản quy định mức đóng BHXH bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp."},
+      {"when": "01/02/2027", "title": "Nghị định có hiệu lực", "text": "Bắt đầu áp dụng mức 0,3%."},
+      {"when": "31/12/2027", "title": "Hết thời gian áp dụng mức 0,3%", "text": "Mức đóng 0,3% áp dụng đến hết ngày này."},
+      {"when": "01/01/2028", "title": "Điều chỉnh lên 0,5%", "text": "Mức đóng tăng lên 0,5% quỹ tiền lương làm căn cứ đóng BHXH."}
+    ]},
+    {"type": "callout", "kind": "info", "title": "Lưu ý:", "text": "Quỹ tiền lương làm căn cứ đóng BHXH là tổng tiền lương làm căn cứ đóng BHXH bắt buộc của những người lao động trong đơn vị, không phải toàn bộ chi phí lương của doanh nghiệp."}
+   ]
+  },
+  {
+   "id": "vi-du",
+   "eyebrow": "Ví dụ minh họa",
+   "title": "Ví dụ minh họa: đóng bao nhiêu tiền mỗi tháng?",
+   "intro": "Các số dưới đây là ví dụ minh họa tự tính, không phải số liệu của khách hàng nào. Mỗi tháng đóng bằng quỹ tiền lương nhân với tỷ lệ.",
+   "blocks": [
+    {"type": "table", "head": ["Quỹ tiền lương đóng BHXH mỗi tháng", "Đóng theo 0,3%", "Đóng theo 0,5%", "Chênh lệch mỗi tháng"], "rows": [
+      ["300.000.000 đồng", "900.000 đồng", "1.500.000 đồng", "600.000 đồng"],
+      ["1.000.000.000 đồng", "3.000.000 đồng", "5.000.000 đồng", "2.000.000 đồng"]
+    ]},
+    {"type": "stats", "items": [
+      {"big": "9.900.000", "small": "đồng: 11 tháng từ 02/2027 đến 12/2027 ở mức 0,3%, quỹ tiền lương 300 triệu đồng mỗi tháng không đổi"},
+      {"big": "18.000.000", "small": "đồng: 12 tháng năm 2028 ở mức 0,5%, cùng quỹ tiền lương 300 triệu đồng mỗi tháng"}
+    ]},
+    {"type": "callout", "kind": "info", "title": "Cách đọc:", "text": "Cùng một quỹ tiền lương, chi phí vào quỹ này năm 2028 cao hơn mức 0,3% của năm 2027. Doanh nghiệp nên đưa chênh lệch vào dự toán chi phí nhân sự ngay từ bây giờ. Chúng tôi không nêu số tiền cho tháng 01/2027 vì Nghị định chỉ có hiệu lực từ 01/02/2027."}
+   ]
+  },
+  {
+   "id": "viec-can-lam",
+   "eyebrow": "Việc cần làm",
+   "title": "Doanh nghiệp cần chuẩn bị gì trước ngày 01/02/2027?",
+   "intro": "Thay đổi nhỏ về tỷ lệ nhưng chạm vào bảng lương, dự toán và tờ khai hằng tháng.",
+   "blocks": [
+    {"type": "checklist", "items": [
+      "Xác định quỹ tiền lương làm căn cứ đóng BHXH hiện tại của từng đơn vị, đối chiếu với danh sách người lao động đang tham gia BHXH bắt buộc",
+      "Cập nhật tỷ lệ 0,3% từ 01/02/2027 trong phần mềm tiền lương và bảng tính chi phí BHXH",
+      "Lập dự toán năm 2028 với tỷ lệ 0,5% để không bị hụt chi phí nhân sự",
+      "Rà các kỳ đóng theo quý hoặc nửa năm có thời gian nằm cả trước và sau ngày 01/02/2027, hỏi cơ quan BHXH hoặc kế toán cách xác định cho từng khoảng thời gian",
+      "Lưu bản Nghị định 424/2026/NĐ-CP và ghi mốc 01/02/2027, 01/01/2028 vào lịch nhắc của kế toán"
+    ]},
+    {"type": "photo", "photo": {"src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg", "alt": "Mức đóng quỹ tai nạn lao động 2027: nhân viên Hưng Phúc tư vấn kê khai BHXH cho doanh nghiệp", "w": 600, "h": 523}, "caption": "Kế toán Hưng Phúc rà soát bảng lương và kê khai BHXH cho doanh nghiệp."}
+   ]
+  },
+  {
+   "id": "ai-anh-huong",
+   "eyebrow": "Đối tượng",
+   "title": "Ai bị ảnh hưởng bởi thay đổi này?",
+   "intro": "Mọi đơn vị đóng BHXH bắt buộc cho người lao động đều phải để ý đến mức đóng vào quỹ.",
+   "blocks": [
+    {"type": "cards", "items": [
+      {"icon": "building", "title": "Công ty có người lao động", "text": "Chi phí BHXH hằng tháng được tính lại theo tỷ lệ mới từ 01/02/2027, rồi tăng từ 01/01/2028."},
+      {"icon": "users", "title": "Bộ phận nhân sự và tiền lương", "text": "Cần chỉnh cấu hình tỷ lệ trong phần mềm và kiểm tra tờ khai, bảng thanh toán."},
+      {"icon": "chart", "title": "Kế toán và quản lý tài chính", "text": "Cần đưa chênh lệch giữa hai mức vào dự toán chi phí hai năm 2027 và 2028."}
+    ]}
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Cần rà soát chi phí BHXH và bảng lương?",
+  "text": "Hưng Phúc kiểm tra quỹ tiền lương đóng BHXH, cập nhật tỷ lệ và hỗ trợ dự toán chi phí nhân sự. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí."
+ },
+ "faq": [
+  {"q": "Nghị định 424/2026/NĐ-CP có hiệu lực từ ngày nào?", "a": "Từ ngày 01/02/2027. Nghị định được ký ngày 27/11/2026."},
+  {"q": "Mức đóng quỹ tai nạn lao động 2027 là bao nhiêu?", "a": "0,3% quỹ tiền lương làm căn cứ đóng BHXH, từ ngày Nghị định có hiệu lực đến hết 31/12/2027."},
+  {"q": "Từ năm 2028 mức đóng thay đổi thế nào?", "a": "Từ 01/01/2028, mức đóng điều chỉnh lên 0,5% quỹ tiền lương làm căn cứ đóng BHXH."},
+  {"q": "Người lao động có phải đóng thêm khoản này không?", "a": "Bài này chỉ nêu mức đóng tính trên quỹ tiền lương làm căn cứ đóng BHXH theo các nguồn đã đọc, chưa phân tích bên nào chịu khoản đóng. Anh chị hãy hỏi kế toán hoặc cơ quan BHXH để biết chính xác với trường hợp của mình."}
+ ],
+ "conclusion": "Nghị định 424/2026/NĐ-CP đặt hai mốc cần nhớ: 01/02/2027 (0,3%) và 01/01/2028 (0,5%). Đưa cả hai mốc vào dự toán và bảng lương sớm sẽ tránh sai sót khi kê khai.",
+ "seo": {
+  "focus_keyword": "mức đóng quỹ tai nạn lao động 2027",
+  "secondary_keywords": ["Nghị định 424/2026/NĐ-CP", "quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp", "đóng BHXH bắt buộc", "quỹ tiền lương đóng BHXH"],
+  "title": "Mức Đóng Quỹ Tai Nạn Lao Động 2027: 0,3% Rồi 0,5% Từ 2028",
+  "description": "Mức đóng quỹ tai nạn lao động 2027 theo Nghị định 424/2026/NĐ-CP: 0,3% từ 01/02/2027, 0,5% từ 2028, ví dụ tính tiền. Cập nhật 11/12/2026, gọi Hưng Phúc.",
+  "slug": "muc-dong-quy-tai-nan-lao-dong-2027"
+ },
+ "links": [
+  {"text": "Cập nhật mức đóng BHXH tháng 7/2026", "href": "https://dailythuehungphuc.com/cap-nhat-muc-dong-bhxh-thang-7-2026/"},
+  {"text": "Hướng dẫn kê khai BHXH qua mạng", "href": "https://dailythuehungphuc.com/ke-khai-bhxh-qua-mang/"},
+  {"text": "Hồ sơ nộp BHXH", "href": "https://dailythuehungphuc.com/nop-ho-so-bhxh/"},
+  {"text": "Dịch vụ kế toán trọn gói", "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"},
+  {"text": "Nghị định 424/2026/NĐ-CP trên Luật Việt Nam", "href": "https://luatvietnam.vn/lao-dong/nghi-dinh-424-2026-nd-cp-quy-dinh-muc-dong-bao-hiem-xa-hoi-vao-quy-tai-nan-lao-dong-458390-d1.html", "ext": true},
+  {"text": "Quy định mới về mức đóng BHXH vào Quỹ tai nạn lao động (Báo Lào Cai)", "href": "https://baolaocai.vn/quy-dinh-moi-ve-muc-dong-bhxh-bat-buoc-vao-quy-bao-hiem-tai-nan-lao-dong-benh-nghe-nghiep-post915713.html", "ext": true}
+ ]
+}
