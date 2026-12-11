@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Kiểm tra chuẩn SEO của một bài mới TRƯỚC khi đăng.
-Dùng: python3 kiem_tra_seo.py mau/ten-bai.json ../../content/.../ten-bai.html
+Dùng: python3 kiem_tra_seo.py mau/ten-bai.json ../../content/.../ten-bai.html [tin|huong-dan]
+Loại 'tin' (bài tin chính sách): từ ≥ 800, FAQ ≥ 3. Mặc định 'huong-dan': từ ≥ 1.200, FAQ ≥ 4.
 Trả về mã thoát 1 nếu có mục KHÔNG ĐẠT. Chuẩn lấy từ Lệnh 110 (bản 3)."""
 import json, re, sys, html, unicodedata
 
@@ -8,7 +9,8 @@ def khong_dau(s):
     s = unicodedata.normalize("NFD", s.replace("đ", "d").replace("Đ", "D"))
     return "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
 
-def main(spec_path, html_path):
+def main(spec_path, html_path, loai="huong-dan"):
+    tin = loai == "tin"; min_words = 800 if tin else 1200; min_faq = 3 if tin else 4
     sp = json.load(open(spec_path, encoding="utf-8")); seo = sp["seo"]
     page = open(html_path, encoding="utf-8").read()
     body = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", "", page)
@@ -30,7 +32,7 @@ def main(spec_path, html_path):
      kt(len(title) <= 60 and kw.split()[0] in title.lower(), "Title SEO ≤ 60 ký tự, có từ khóa", f"{len(title)} ký tự"),
      kt(140 <= len(desc) <= 160 and kw in desc.lower(), "Mô tả meta 140-160 ký tự, có từ khóa", f"{len(desc)} ký tự"),
      kt(re.fullmatch(r"[a-z0-9\-]{10,75}", slug) is not None and all(w in slug for w in khong_dau(kw).split()[:3]), "Slug không dấu, có từ khóa", slug),
-     kt(n >= 1200, "Từ ≥ 1.200", f"{n} từ"),
+     kt(n >= min_words, f"Từ ≥ {min_words:,}".replace(",", "."), f"{n} từ"),
      kt(kw in first100, "Từ khóa trong 100 từ đầu", ""),
      kt(any(kw.split()[0] in h and kw.split()[-1] in h for h in h2s) or any(kw in h for h in h2s), "Có H2 chứa từ khóa", f"{len(h2s)} H2"),
      kt("<h1" not in page.lower() or bool(sp.get("hero_h1")), "Không có H1 trong nội dung (tiêu đề WP là H1)", ""),
@@ -39,7 +41,7 @@ def main(spec_path, html_path):
      kt(alt_kw or not imgs, "Có alt chứa từ khóa", ""),
      kt(len(internal) >= 3, "≥ 3 liên kết nội bộ", f"{len(internal)}"),
      kt(len(external) >= 1, "≥ 1 liên kết ngoài nguồn chính thống", f"{len(external)}"),
-     kt(faq >= 4 and "FAQPage" in page, "FAQ ≥ 4 câu có schema", f"{faq} câu"),
+     kt(faq >= min_faq and "FAQPage" in page, f"FAQ ≥ {min_faq} câu có schema", f"{faq} câu"),
      kt("cập nhật ngày" in text.lower(), "Có ngày cập nhật", ""),
      kt("098.688.3137" in text or "0986883137" in page, "Có lời kêu gọi và hotline", ""),
      kt(len(seo.get("secondary_keywords", [])) >= 3, "≥ 3 từ khóa phụ", f"{len(seo.get('secondary_keywords', []))}"),
@@ -52,4 +54,4 @@ def main(spec_path, html_path):
     return 1 if bad else 0
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1], sys.argv[2]))
+    sys.exit(main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "huong-dan"))

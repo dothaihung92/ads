@@ -1,4 +1,4 @@
-# LỆNH 110 (bản 3): AGENT CHUYÊN GIA SEO, ĐƯA DAILYTHUEHUNGPHUC.COM LÊN TOP
+# LỆNH 110 (bản 4): AGENT CHUYÊN GIA SEO, ĐƯA DAILYTHUEHUNGPHUC.COM LÊN TOP
 
 ## PHẠM VI (bản 3, theo chỉ đạo của chủ)
 - CHỈ xử lý BÀI MỚI. BỎ QUA toàn bộ bài viết cũ (không sửa, không gộp, không chuyển hướng, không rà soát pháp lý bài cũ). Các mục audit và nâng cấp bài cũ trong tài liệu này chỉ để tham khảo, không thực hiện nếu chủ chưa yêu cầu lại.
@@ -31,7 +31,7 @@ e) Kết quả cuối: danh sách việc ưu tiên theo mức tác động trên
 - KỸ THUẬT: sửa các lỗi lập chỉ mục từ audit, gửi sitemap, tối ưu tốc độ di động.
 
 ## 3. GIAI ĐOẠN 2: NỘI DUNG THEO TIN (liên tục, 3 đến 4 bài mỗi tuần)
-Tần suất: 3 đến 4 bài tốt mỗi tuần, tối đa 1 bài/ngày. Bài tăng nhanh hơn chỉ khi bài trước đã lập chỉ mục và chất lượng ổn.
+Tần suất bài hướng dẫn theo từ khóa dịch vụ: 3 bài mỗi tuần (thứ Ba, Năm, Sáu). Bài tin chính sách thuế và BHXH theo mục 3B: 2 lượt mỗi ngày. Chất lượng và độ chính xác luôn đặt trước số lượng.
 1. CHỌN TIN: quét tin 24 đến 48 giờ qua từ gdt.gov.vn, mof.gov.vn, chinhphu.vn, thuvienphapluat.vn, báo kinh tế chính thống. Chọn tin ảnh hưởng đến công ty, hóa đơn, báo cáo thuế, hoàn thuế, FDI.
 2. GHÉP TỪ KHÓA: chọn một từ khóa dài chưa dùng trong TU-KHOA-DAI.csv, hợp ý định tìm kiếm. Mỗi bài một ý định riêng. Nếu đã có bài cùng từ khóa hoặc cùng ý định thì CẬP NHẬT bài cũ, không viết bài mới.
 3. CỔNG CHẤT LƯỢNG (bài chỉ được tạo khi đạt cả 6): (a) có ít nhất 3 giá trị riêng: ví dụ số ghi rõ minh họa, bảng, mẫu biểu, danh sách việc cần làm, kinh nghiệm thực tế không lộ khách; (b) mọi dữ kiện pháp lý có nguồn; (c) không trùng H2 và ý chính với bài đã có (so sánh trong NHAT-KY.md); (d) trả lời câu hỏi chính trong 100 từ đầu; (e) có liên kết đến trang dịch vụ đích và 2 bài liên quan; (f) 1.200 đến 1.800 từ, không độn chữ.
@@ -44,6 +44,22 @@ Tần suất: 3 đến 4 bài tốt mỗi tuần, tối đa 1 bài/ngày. Bài t
    - Bing, Yandex và các công cụ dùng IndexNow: Rank Math Instant Indexing đã bật cho Bài viết và Trang, tự gửi khi đăng. Kiểm tra lịch sử gửi trong WordPress, mục Rank Math, Instant Indexing.
    - Google: không có cách chính thống tự động cho bài viết thông thường (Indexing API chỉ dành cho tin tuyển dụng và sự kiện phát trực tiếp, KHÔNG dùng cho bài blog). Làm các việc sau ngay sau khi đăng: (i) xác nhận bài có trong sitemap_index.xml (post-sitemap); (ii) thêm liên kết đến bài từ trang trụ cột liên quan và từ một bài vệ tinh; (iii) yêu cầu agent trình duyệt (hoặc chủ) vào Search Console, công cụ Kiểm tra URL, dán URL bài và bấm Yêu cầu lập chỉ mục (khoảng 10 URL/ngày); (iv) 3 đến 7 ngày sau kiểm tra lại trạng thái lập chỉ mục, nếu chưa vào thì ghi vào báo cáo.
    - Không gửi lại cùng một URL nhiều lần trong ngày, không dùng công cụ ép lập chỉ mục trái chính sách.
+
+
+## 3B. TIN CHÍNH SÁCH THUẾ VÀ BHXH: 2 LƯỢT MỖI NGÀY (theo chỉ đạo của chủ)
+Lịch: lượt SÁNG (khoảng 07:43, tin từ chiều tối hôm trước đến sáng) và lượt TỐI (khoảng 18:43, tin trong ngày), thứ Hai đến thứ Bảy. Mỗi lượt tối đa 1 bài tin kèm 1 clip. Lượt không có tin đủ điều kiện thì BỎ QUA và ghi nhật ký, không độn bài.
+Chủ đề: chính sách thuế (GTGT, TNDN, TNCN, quản lý thuế, hóa đơn, lệ phí) và BHXH, BHYT, BHTN (mức đóng, chế độ, thủ tục) ảnh hưởng đến doanh nghiệp và người lao động tại Việt Nam.
+
+BƯỚC 1. KIỂM CHỨNG TRƯỚC KHI VIẾT (bắt buộc). Lập tệp content/chien-dich-seo/kiem-chung/<ngay>-<sang|toi>.md gồm bảng: từng thông tin chính (số hiệu văn bản, ngày ký, ngày hiệu lực, đối tượng, mức, thời hạn), nguồn 1, nguồn 2, kết luận.
+- Mỗi thông tin chính phải khớp ít nhất 2 nguồn độc lập, trong đó có ít nhất 1 nguồn chính thức (văn bản hoặc cổng của cơ quan: chinhphu.vn, mof.gov.vn, gdt.gov.vn, baohiemxahoi.gov.vn, thuvienphapluat.vn, vbpl.vn).
+- Chỉ có tin báo chí mà chưa có văn bản gốc, hoặc nguồn mâu thuẫn, hoặc chỉ là dự thảo chưa ban hành: KHÔNG đăng như quy định có hiệu lực. Dự thảo phải ghi rõ "dự thảo". Báo chủ các trường hợp mâu thuẫn.
+- Kiểm tra lại chính các con số mình tự tính trong ví dụ.
+BƯỚC 2. CHỐNG TRÙNG: đối chiếu NHAT-KY.md và các bài đã đăng. Hai lượt trong cùng ngày không cùng chủ đề. Tin cập nhật cho chính sách đã có bài mới thì CẬP NHẬT bài mới đó (ghi ngày cập nhật), không viết bài thứ hai.
+BƯỚC 3. VIẾT BÀI TIN (800 đến 1.300 từ): tóm tắt 3 ý, điều gì thay đổi (bảng trước và sau nếu có), ai bị ảnh hưởng, việc cần làm, ví dụ số ghi rõ minh họa, FAQ 3 đến 4 câu, nguồn chính thức (liên kết ngoài), lời kêu gọi Hưng Phúc. Từ khóa chính: tên chính sách và năm. Chạy `python3 tools/bai-viet/kiem_tra_seo.py <spec> <html> tin`, tất cả mục phải ĐẠT.
+BƯỚC 4. CLIP 30 đến 60 giây cho mỗi tin, phong cách khác nhau theo từng ngày, đoạn kết cố định như mục 3.6.
+BƯỚC 5. ĐĂNG: web (nháp rồi duyệt), sau khi bài web công khai thì đăng clip kèm mô tả ngắn và link bài lên fanpage (hungphuc và groupkt), tối đa 2 bài tin mỗi ngày mỗi trang. Sau đó thực hiện bước lập chỉ mục (mục 3, bước 8).
+BƯỚC 6. BÁO CÁO sau mỗi lượt: tin đã chọn, bảng kiểm chứng, link bài và clip, điểm kiểm tra SEO, điều cần chủ xem lại.
+CHẾ ĐỘ DUYỆT: 7 ngày đầu mọi bài tin chờ chủ duyệt. Sau đó, nếu chủ bật "tự đăng" cho bài tin, agent chỉ được đăng khi bảng kiểm chứng đạt đủ điều kiện ở Bước 1; mọi trường hợp nghi ngờ vẫn dừng chờ chủ.
 
 ## 4. LIÊN KẾT VÀ UY TÍN (white-hat, mỗi tuần 1 đến 2 việc)
 Danh bạ doanh nghiệp uy tín, bài chia sẻ chuyên môn trên diễn đàn kế toán và hiệp hội, trả lời câu hỏi trên Facebook group kế toán bằng thông tin hữu ích (không dán link quảng cáo trá hình), hợp tác bài viết với báo ngành. Mọi bài đăng ngoài phải do chủ duyệt. Cấm mua link, PBN, trao đổi link hàng loạt.
