@@ -1,9 +1,9 @@
 {
  "bo_cuc": "so-lieu",
  "keyword": "mức đóng quỹ tai nạn lao động 2027",
- "lead": "Mức đóng quỹ tai nạn lao động 2027 theo Nghị định 424/2026/NĐ-CP: từ 01/02/2027 đến hết năm 2027, cứ 100 đồng lương dùng để đóng BHXH thì đóng 0,3 đồng vào quỹ này. Sang năm 2028 tăng lên 0,5 đồng. Cập nhật ngày 11/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+ "lead": "Mức đóng quỹ tai nạn lao động 2027 theo Nghị định 424/2026/NĐ-CP: từ 01/02/2027 đến hết năm 2027, cứ 100 đồng lương dùng để đóng BHXH thì đóng 0,3 đồng vào quỹ này. Từ năm 2028 là 0,5 đồng. Cập nhật ngày 11/12/2026 từ Đại Lý Thuế Hưng Phúc.",
  "kicker": "Tin BHXH mới",
- "title": "Mức đóng quỹ tai nạn lao động 2027: đóng 0,3%, năm 2028 tăng lên 0,5%",
+ "title": "Mức đóng quỹ tai nạn lao động 2027: 0,3% từ 01/02/2027, sang 2028 là 0,5%",
  "summary": "Giải thích dễ hiểu Nghị định 424/2026/NĐ-CP: quỹ tai nạn lao động là gì, đóng bao nhiêu, ví dụ tính tiền và việc cần làm.",
  "chips": [
   "Nghị định 424/2026/NĐ-CP",
@@ -17,7 +17,7 @@
   },
   {
    "big": "0,5%",
-   "small": "Năm 2028: cứ 1 triệu đồng lương đóng BHXH thì đóng 5.000 đồng"
+   "small": "Từ 2028: cứ 1 triệu đồng lương đóng BHXH thì đóng 5.000 đồng"
   },
   {
    "big": "01/02/2027",
@@ -40,7 +40,7 @@
   },
   {
    "q": "Đóng bao nhiêu?",
-   "a": "Năm 2027 là 0,3%, tức 3.000 đồng trên mỗi 1 triệu đồng lương dùng để đóng BHXH. Từ 01/01/2028 là 0,5%, tức 5.000 đồng."
+   "a": "Năm 2027 là 0,3%, tức 3.000 đồng trên mỗi 1 triệu đồng lương dùng để đóng BHXH. Từ 01/01/2028 mức đóng là 0,5%, tức 5.000 đồng."
   },
   {
    "q": "Cần làm gì?",
@@ -86,7 +86,7 @@
    "id": "muc-dong",
    "eyebrow": "Mức đóng",
    "title": "Mức đóng quỹ tai nạn lao động 2027 và 2028 khác nhau thế nào?",
-   "intro": "Có hai mức, đổi vào đầu năm 2028. Bảng dưới đây cho thấy mỗi mức tương đương bao nhiêu tiền trên mỗi 1 triệu đồng lương dùng để đóng BHXH.",
+   "intro": "Có hai mức, đổi mức vào đầu năm 2028. Bảng dưới đây cho thấy mỗi mức tương đương bao nhiêu tiền trên mỗi 1 triệu đồng lương dùng để đóng BHXH.",
    "blocks": [
     {
      "type": "table",
@@ -128,7 +128,7 @@
       },
       {
        "when": "01/01/2028",
-       "title": "Tăng lên 0,5%",
+       "title": "Chuyển sang mức 0,5%",
        "text": "Từ đầu năm 2028 đóng theo mức 0,5%."
       }
      ]
@@ -154,7 +154,7 @@
       "Tổng lương đóng BHXH mỗi tháng",
       "Đóng theo 0,3% (năm 2027)",
       "Đóng theo 0,5% (năm 2028)",
-      "Tăng thêm mỗi tháng"
+      "Chênh lệch mỗi tháng"
      ],
      "rows": [
       [
@@ -197,7 +197,7 @@
      "type": "callout",
      "kind": "info",
      "title": "Cách đọc:",
-     "text": "Nếu lương không đổi, năm 2028 khoản này tăng gần gấp đôi so với tính theo năm 2027. Doanh nghiệp nên đưa vào dự toán chi phí nhân sự từ bây giờ. Chúng tôi không tính tháng 01/2027 vì Nghị định có hiệu lực từ 01/02/2027."
+     "text": "Nếu lương không đổi, số tiền đóng năm 2028 (mức 0,5%) sẽ nhiều hơn năm 2027 (mức 0,3%). Doanh nghiệp nên tính cả hai mức vào dự toán chi phí nhân sự. Chúng tôi không tính tháng 01/2027 vì Nghị định có hiệu lực từ 01/02/2027."
     },
     {
      "type": "photo",
@@ -273,7 +273,7 @@
   },
   {
    "q": "Từ năm 2028 mức đóng thay đổi thế nào?",
-   "a": "Từ ngày 01/01/2028, mức đóng tăng lên 0,5%, tức 5.000 đồng trên mỗi 1 triệu đồng lương đóng BHXH."
+   "a": "Từ ngày 01/01/2028, mức đóng là 0,5%, tức 5.000 đồng trên mỗi 1 triệu đồng lương đóng BHXH."
   },
   {
    "q": "Công ty 30 nhân viên, mỗi người 10 triệu đồng, đóng bao nhiêu mỗi tháng?",
@@ -293,8 +293,8 @@
    "đóng BHXH bắt buộc",
    "lương đóng BHXH"
   ],
-  "title": "Mức Đóng Quỹ Tai Nạn Lao Động 2027: 0,3%, 2028 Lên 0,5%",
-  "description": "Mức đóng quỹ tai nạn lao động 2027 theo Nghị định 424/2026: 0,3% từ 01/02/2027, 0,5% từ 2028. Giải thích dễ hiểu, ví dụ tính tiền. Gọi Hưng Phúc.",
+  "title": "Mức Đóng Quỹ Tai Nạn Lao Động 2027: 0,3% Từ 01/02/2027",
+  "description": "Mức đóng quỹ tai nạn lao động 2027 theo Nghị định 424/2026: 0,3% từ 01/02/2027, từ 2028 là 0,5%. Giải thích dễ hiểu, ví dụ tính tiền. Gọi Hưng Phúc.",
   "slug": "muc-dong-quy-tai-nan-lao-dong-2027"
  },
  "links": [
