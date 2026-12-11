@@ -1,0 +1,263 @@
+{
+ "template": "so-sanh",
+ "keyword": "giảm thuế GTGT năm 2026",
+ "lead": "Giảm thuế GTGT năm 2026: thuế suất 10% được giảm còn 8% đến hết ngày 31/12/2026 theo Nghị quyết 204/2025/QH15 và Nghị định 174/2025/NĐ-CP. Từ 01/01/2027 quay về 10% nếu chưa có văn bản gia hạn. Cập nhật ngày 11/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+ "kicker": "Chính sách đang áp dụng",
+ "title": "Giảm thuế GTGT năm 2026: còn 20 ngày, doanh nghiệp cần làm gì",
+ "summary": "Mức giảm, đối tượng, nhóm không được giảm, cách ghi hóa đơn và việc cần làm trước mốc 31/12/2026, trích từ văn bản gốc.",
+ "chips": [
+  "8% thay vì 10%",
+  "Đến hết 31/12/2026",
+  "Ghi 8% trên hóa đơn",
+  "Mẫu 01 Phụ lục III"
+ ],
+ "hero_stats": [
+  {
+   "big": "8%",
+   "small": "Thuế suất áp dụng thay cho 10% với hàng hóa, dịch vụ được giảm"
+  },
+  {
+   "big": "31/12/2026",
+   "small": "Ngày cuối cùng của chính sách giảm thuế"
+  },
+  {
+   "big": "2%",
+   "small": "Mức giảm thuế suất, cơ sở tính theo phương pháp khấu trừ"
+  }
+ ],
+ "hero_steps": [
+  "Rà danh mục hàng hóa",
+  "Ghi đúng 8% trên hóa đơn",
+  "Kê khai Mẫu 01",
+  "Chuẩn bị mốc 01/01/2027"
+ ],
+ "illustration": "invoice",
+ "image_alt": "Giảm thuế GTGT năm 2026: hóa đơn ghi thuế suất 8% và mốc hết hạn 31/12/2026",
+ "quick_title": "3 điều cần biết về giảm thuế GTGT năm 2026",
+ "note": "Thông tin tham khảo theo toàn văn Nghị quyết 204/2025/QH15 và Nghị định 174/2025/NĐ-CP (đọc từ văn bản gốc trên cổng Chính phủ), cập nhật ngày 11/12/2026. Chính sách có thể thay đổi nếu có văn bản mới. Liên hệ Hưng Phúc để kiểm tra trường hợp cụ thể của doanh nghiệp.",
+ "quick": [
+  {
+   "q": "Giảm bao nhiêu và đến khi nào?",
+   "a": "Giảm 2% thuế suất, từ 10% còn 8%. Nghị quyết và Nghị định có hiệu lực từ 01/07/2025 đến hết ngày 31/12/2026."
+  },
+  {
+   "q": "Nhóm nào không được giảm?",
+   "a": "Viễn thông, tài chính, ngân hàng, chứng khoán, bảo hiểm, bất động sản, sản phẩm kim loại, khai khoáng (trừ than), hàng chịu thuế tiêu thụ đặc biệt (trừ xăng)."
+  },
+  {
+   "q": "Sau 31/12/2026 thì sao?",
+   "a": "Hết thời hạn của Nghị quyết, hàng hóa, dịch vụ trở lại mức 10% nếu chưa có văn bản gia hạn. Đến ngày viết bài, các nguồn chúng tôi kiểm tra chưa có văn bản gia hạn."
+  }
+ ],
+ "sections": [
+  {
+   "id": "van-ban-goc",
+   "eyebrow": "Căn cứ pháp lý",
+   "title": "Văn bản gốc quy định gì về giảm thuế GTGT năm 2026?",
+   "intro": "Quốc hội đặt mức giảm, Chính phủ hướng dẫn chi tiết.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Nội dung",
+      "Nghị quyết 204/2025/QH15",
+      "Nghị định 174/2025/NĐ-CP"
+     ],
+     "rows": [
+      [
+       "Cơ quan, ngày ban hành",
+       "Quốc hội, thông qua ngày 17/06/2025",
+       "Chính phủ, ký ngày 30/06/2025"
+      ],
+      [
+       "Mức giảm",
+       "Giảm 2% thuế suất, còn 8%",
+       "Thuế suất 8% cho hàng hóa, dịch vụ đang áp dụng 10%"
+      ],
+      [
+       "Hiệu lực",
+       "01/07/2025 đến hết 31/12/2026",
+       "01/07/2025 đến hết 31/12/2026"
+      ],
+      [
+       "Nhóm ngoại lệ",
+       "Viễn thông, tài chính, ngân hàng, chứng khoán, bảo hiểm, bất động sản, kim loại, khai khoáng (trừ than), thuế tiêu thụ đặc biệt",
+       "Chi tiết tại Phụ lục I và Phụ lục II"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Lưu ý quan trọng:",
+     "text": "Phụ lục I của Nghị định là danh mục hàng hóa, dịch vụ KHÔNG được giảm thuế, không phải danh mục được giảm. Hàng hóa, dịch vụ thuộc diện không chịu thuế hoặc chịu thuế suất 5% cũng không được giảm thêm."
+    }
+   ]
+  },
+  {
+   "id": "hoa-don",
+   "eyebrow": "Thực hành",
+   "title": "Cách ghi hóa đơn khi giảm thuế GTGT năm 2026",
+   "intro": "Điều 1 khoản 3, 4 của Nghị định nêu cách lập hóa đơn.",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "icon": "file",
+       "title": "Lập hóa đơn GTGT",
+       "text": "Tại dòng thuế suất ghi \"8%\", ghi tiền thuế GTGT và tổng số tiền người mua phải thanh toán."
+      },
+      {
+       "icon": "tag",
+       "title": "Hóa đơn có nhiều mức thuế",
+       "text": "Phải ghi rõ thuế suất của từng hàng hóa, dịch vụ, không áp 8% cho cả hóa đơn."
+      },
+      {
+       "icon": "edit",
+       "title": "Kê khai thuế",
+       "text": "Kê khai các hàng hóa, dịch vụ được giảm theo Mẫu số 01 Phụ lục III cùng với tờ khai thuế GTGT."
+      },
+      {
+       "icon": "alert",
+       "title": "Hóa đơn đã lập sai mức",
+       "text": "Nếu đã lập và kê khai ở mức chưa giảm, người bán và người mua xử lý hóa đơn theo quy định về hóa đơn, chứng từ, rồi kê khai điều chỉnh thuế đầu ra, đầu vào."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Cơ sở tính thuế theo tỷ lệ % trên doanh thu:",
+     "text": "Nghị định quy định giảm 20% mức tỷ lệ % tính thuế GTGT khi xuất hóa đơn, ghi đủ tiền hàng trước giảm và ghi chú số tiền đã giảm theo Nghị quyết 204/2025/QH15."
+    }
+   ]
+  },
+  {
+   "id": "vi-du",
+   "eyebrow": "Ví dụ minh họa",
+   "title": "Ví dụ minh họa: hóa đơn 8% khác 10% bao nhiêu?",
+   "intro": "Số liệu là ví dụ minh họa tự tính, không phải của khách hàng nào.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Chỉ tiêu (ví dụ minh họa)",
+      "Thuế suất 10%",
+      "Thuế suất 8%"
+     ],
+     "rows": [
+      [
+       "Giá chưa thuế một lô hàng",
+       "1.000.000.000 đồng",
+       "1.000.000.000 đồng"
+      ],
+      [
+       "Thuế GTGT đầu ra",
+       "100.000.000 đồng",
+       "80.000.000 đồng"
+      ],
+      [
+       "Tổng người mua thanh toán",
+       "1.100.000.000 đồng",
+       "1.080.000.000 đồng"
+      ],
+      [
+       "Chênh lệch",
+       "-",
+       "20.000.000 đồng (2% của 1 tỷ)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Ý nghĩa:",
+     "text": "Người mua khấu trừ đúng số thuế ghi trên hóa đơn, nên hợp đồng giá đã gồm thuế cần nói rõ mức thuế suất tại thời điểm xuất hóa đơn."
+    }
+   ]
+  },
+  {
+   "id": "viec-can-lam",
+   "eyebrow": "Việc cần làm",
+   "title": "Giảm thuế GTGT năm 2026: cần làm gì trước ngày 31/12?",
+   "intro": "Mốc hết hạn trùng lúc chốt sổ cuối năm.",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      "Rà soát danh mục hàng hóa, dịch vụ đang bán, đối chiếu Phụ lục I và Phụ lục II của Nghị định 174/2025/NĐ-CP",
+      "Kiểm tra phần mềm hóa đơn điện tử: mã thuế suất 8% và 10% có sẵn, dòng thuế suất khớp từng mặt hàng",
+      "Rà các hợp đồng, báo giá ghi giá đã gồm thuế để có điều khoản về thuế suất từ 01/01/2027",
+      "Lưu Mẫu số 01 Phụ lục III cùng tờ khai thuế GTGT của các kỳ có hàng hóa được giảm"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Điều cần lưu ý khi sắp hết hiệu lực:",
+     "text": "Nghị quyết chỉ có hiệu lực đến hết ngày 31/12/2026. Chưa có văn bản gia hạn thì từ 01/01/2027 áp dụng lại mức 10%. Hãy theo dõi cổng thông tin chính thức trước khi chốt giá năm sau."
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Cần rà soát hóa đơn và kê khai GTGT?",
+  "text": "Hưng Phúc kiểm tra thuế suất từng mặt hàng, hỗ trợ kê khai Mẫu 01 và chuẩn bị mốc 01/01/2027. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí."
+ },
+ "faq": [
+  {
+   "q": "Giảm thuế GTGT 8% có áp dụng cho mọi hàng hóa, dịch vụ không?",
+   "a": "Không. Nghị quyết 204/2025/QH15 loại trừ viễn thông, tài chính, ngân hàng, chứng khoán, bảo hiểm, bất động sản, sản phẩm kim loại, khai khoáng (trừ than) và hàng chịu thuế tiêu thụ đặc biệt (trừ xăng). Chi tiết ở Phụ lục I, II của Nghị định 174/2025/NĐ-CP."
+  },
+  {
+   "q": "Hóa đơn đã xuất 10% trong kỳ được giảm thì xử lý thế nào?",
+   "a": "Người bán và người mua xử lý hóa đơn theo quy định về hóa đơn, chứng từ, rồi người bán kê khai điều chỉnh thuế đầu ra, người mua điều chỉnh thuế đầu vào nếu có."
+  },
+  {
+   "q": "Giảm thuế GTGT năm 2026 áp dụng đến ngày nào?",
+   "a": "Từ ngày 01/07/2025 đến hết ngày 31/12/2026. Từ 01/01/2027 trở đi, nếu chưa có văn bản gia hạn thì quay về mức thuế suất 10%."
+  },
+  {
+   "q": "Có phải làm thêm biểu mẫu khi kê khai không?",
+   "a": "Có. Cơ sở kinh doanh kê khai hàng hóa, dịch vụ được giảm thuế theo Mẫu số 01 Phụ lục III kèm Nghị định 174/2025/NĐ-CP, cùng với tờ khai thuế GTGT."
+  }
+ ],
+ "conclusion": "Còn 20 ngày đến hết thời hạn giảm thuế GTGT năm 2026. Hãy rà danh mục hàng hóa, hóa đơn điện tử và hợp đồng sang năm 2027. Cần hỗ trợ, hãy liên hệ Hưng Phúc.",
+ "seo": {
+  "focus_keyword": "giảm thuế GTGT năm 2026",
+  "secondary_keywords": [
+   "Nghị định 174/2025/NĐ-CP",
+   "Nghị quyết 204/2025/QH15",
+   "hóa đơn thuế suất 8%",
+   "hết hạn giảm thuế GTGT"
+  ],
+  "title": "Giảm Thuế GTGT Năm 2026: Mức 8% Hết Hạn 31/12, Làm Gì",
+  "description": "Giảm thuế GTGT năm 2026 xuống 8%: đối tượng, nhóm ngoại lệ, cách ghi hóa đơn và việc cần làm trước 31/12/2026. Cập nhật 11/12/2026, Hưng Phúc tư vấn.",
+  "slug": "giam-thue-gtgt-8-nam-2026"
+ },
+ "links": [
+  {
+   "text": "Hóa đơn điều chỉnh GTGT",
+   "href": "https://dailythuehungphuc.com/hoa-don-dieu-chinh-gtgt/"
+  },
+  {
+   "text": "Kê khai điều chỉnh thuế GTGT",
+   "href": "https://dailythuehungphuc.com/ke-khai-dieu-chinh-gtgt/"
+  },
+  {
+   "text": "Dịch vụ hoàn thuế GTGT",
+   "href": "https://dailythuehungphuc.com/dich-vu-hoan-thue-vat/"
+  },
+  {
+   "text": "Nghị định 174/2025/NĐ-CP trên Cổng thông tin Chính phủ",
+   "href": "https://vanban.chinhphu.vn/?pageid=27160&docid=214310",
+   "ext": true
+  },
+  {
+   "text": "Nghị quyết 204/2025/QH15 trên Cổng thông tin Chính phủ",
+   "href": "https://vanban.chinhphu.vn/?pageid=27160&docid=214209",
+   "ext": true
+  }
+ ]
+}
