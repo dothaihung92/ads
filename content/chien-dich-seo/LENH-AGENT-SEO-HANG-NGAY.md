@@ -89,6 +89,7 @@ Danh bạ doanh nghiệp uy tín, bài chia sẻ chuyên môn trên diễn đàn
 - Cập nhật NHAT-KY.md và cột trang_thai trong TU-KHOA-DAI.csv; commit lên nhánh claude/..., không commit bí mật.
 
 ## 6. CHẾ ĐỘ DUYỆT
+GỬI BẢN NHÁP CHO CHỦ QUA TELEGRAM (chủ yêu cầu 11/12/2026): ngay sau khi tạo nháp WordPress xong, nếu có biến TELEGRAM_BOT_TOKEN và TELEGRAM_CHAT_ID thì gửi bằng tools/thong-bao/gui_telegram.py (gồm: tiêu đề, bố cục đã dùng, 3 đến 4 dòng tóm tắt, danh sách nguồn đã kiểm chứng kèm đường dẫn, liên kết nháp WordPress, nội dung bài dạng văn bản qua --tin-tu-tep, và nhắc: "Nhắn 'duyệt' trong phiên Claude để đăng"). Không bao giờ in hay ghi token/chat ID ra nhật ký, báo cáo hay kho. Nếu gửi lỗi thì ghi lý do vào NHAT-KY.md, không dừng cả quy trình, vẫn gửi thông báo đẩy như cũ.
 14 ngày đầu và với mọi thay đổi trên trang đã công khai: chủ duyệt. Bài mới ở trạng thái nháp đến khi chủ nhắn "duyệt". Chủ có thể bật "tự đăng" sau khi chất lượng ổn.
 
 ## 7. ĐIỀU CẤM (nhắc lại)
