@@ -45,6 +45,12 @@ Tần suất bài hướng dẫn theo từ khóa dịch vụ: 3 bài mỗi tuầ
 8. LẬP CHỈ MỤC SAU KHI ĐĂNG (tự động tối đa trong khả năng cho phép):
    - Bing, Yandex và các công cụ dùng IndexNow: Rank Math Instant Indexing đã bật cho Bài viết và Trang, tự gửi khi đăng. Kiểm tra lịch sử gửi trong WordPress, mục Rank Math, Instant Indexing.
    - Google: không có cách chính thống tự động cho bài viết thông thường (Indexing API chỉ dành cho tin tuyển dụng và sự kiện phát trực tiếp, KHÔNG dùng cho bài blog). Làm các việc sau ngay sau khi đăng: (i) xác nhận bài có trong sitemap_index.xml (post-sitemap); (ii) thêm liên kết đến bài từ trang trụ cột liên quan và từ một bài vệ tinh; (iii) yêu cầu agent trình duyệt (hoặc chủ) vào Search Console, công cụ Kiểm tra URL, dán URL bài và bấm Yêu cầu lập chỉ mục (khoảng 10 URL/ngày); (iv) 3 đến 7 ngày sau kiểm tra lại trạng thái lập chỉ mục, nếu chưa vào thì ghi vào báo cáo.
+   - TỰ ĐỘNG HÓA (chủ yêu cầu 11/12/2026), thực hiện ngay sau khi một bài được công khai, không chờ nhắc:
+     a) Kiểm tra URL trả HTTP 200, thẻ index, canonical đúng, có trong post-sitemap (nếu chưa có do cache, ghi lại và kiểm tra lại ở lượt chạy sau).
+     b) Bing/Yandex: Rank Math Instant Indexing đã tự gửi IndexNow khi đăng. Nếu đăng qua REST mà nghi không kích hoạt, mở bài trong WP rồi bấm cập nhật một lần, không gửi lặp.
+     c) Google: thêm liên kết nội bộ từ trang trụ cột và 1 đến 2 bài liên quan tới bài mới, rồi ghi URL vào hàng đợi content/chien-dich-seo/CHO-LAP-CHI-MUC.md (cột: ngày đăng, URL, trạng thái = chờ gửi / đã gửi / đã vào chỉ mục, ngày gửi).
+     d) Gửi yêu cầu lập chỉ mục trong Search Console: chỉ làm được qua trình duyệt đã đăng nhập của chủ (agent trên máy chủ, không dùng được trong phiên lịch đám mây). Dùng lệnh content/chien-dich-seo/LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md, tối đa 10 URL/ngày, lấy từ hàng đợi theo thứ tự cũ trước. Phiên lịch chỉ cập nhật hàng đợi và nhắc chủ trong tin đẩy: "N URL chờ gửi lập chỉ mục".
+     e) 3 đến 7 ngày sau: kiểm tra từng URL đã gửi, cập nhật trạng thái trong hàng đợi.
    - Không gửi lại cùng một URL nhiều lần trong ngày, không dùng công cụ ép lập chỉ mục trái chính sách.
 
 
