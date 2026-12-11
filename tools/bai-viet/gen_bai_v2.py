@@ -7,6 +7,7 @@ khối mới: timeline, compare, chart, quote, flow, photo, bignum."""
 import re, json, os, sys, argparse, html as _h
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_article import ICONS
+ICONS.setdefault("download", '<path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 21h14"/>')
 
 def svg(n, s=24): return '<svg width="%d" height="%d" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>' % (s, s, ICONS.get(n, ICONS["check"]))
 GF = "https://fonts.googleapis.com/css2?family=%s&display=swap"
@@ -83,6 +84,9 @@ def render(spec, bo_cuc=None):
         if t == "chart":
             mx = max(x["value"] for x in b["items"]); bars = "".join('<div style="display:flex;align-items:center;gap:12px;margin:0 0 12px"><div style="flex:0 0 120px;font-size:15px;color:var(--ink);font-weight:600">%s</div><div style="flex:1;background:var(--ti);border-radius:99px;height:30px"><div style="width:%d%%;background:%s;height:30px;border-radius:99px;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;color:#fff;font-size:14px;font-weight:700;min-width:60px">%s</div></div></div>' % (x["label"], max(8, round(x["value"] / mx * 100)), "var(--a2)" if i % 2 else "var(--a)", x.get("show", x["value"])) for i, x in enumerate(b["items"]))
             return '<div class="card">%s<p class="mu" style="margin:6px 0 0;font-size:14px">%s</p></div>' % (bars, b.get("note", ""))
+        if t == "download":
+            meta = " · ".join(x for x in [b.get("format", ""), b.get("size", ""), b.get("ban", "")] if x)
+            return '<div class="card" style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;border:2px solid var(--a)"><div style="flex:1 1 260px;min-width:0"><div style="font-family:%s;font-size:20px;font-weight:700;color:var(--ink);line-height:1.3">%s</div><p class="mu" style="margin:6px 0 0;font-size:14px">%s</p></div><a href="%s" download rel="noopener" style="flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;background:var(--a);color:#fff;font-weight:700;font-size:17px;padding:14px 24px;border-radius:var(--r);text-decoration:none">%s Tải mẫu về</a></div>' % (P["head"], b["title"], meta, b["url"], svg("download", 22))
         if t == "quote": return '<blockquote style="margin:10px 0 0;padding:6px 0 6px 22px;border-left:6px solid var(--a);font-family:%s;font-size:clamp(22px,3vw,32px);line-height:1.3;color:var(--ink)">%s</blockquote>' % (P["head"], b["text"])
         if t == "flow": return '<div style="display:flex;flex-wrap:wrap;align-items:stretch;gap:10px">%s</div>' % '<span style="align-self:center;color:var(--a);font-size:24px">&#8594;</span>'.join('<div class="card" style="flex:1 1 150px;text-align:center;padding:16px"><b style="color:var(--ink)">%s</b><div class="mu" style="font-size:14.5px;margin-top:4px">%s</div></div>' % (x["title"], x.get("text", "")) for x in b["items"])
         if t == "bignum": return '<div class="card" style="text-align:center;padding:30px"><div style="font-family:%s;font-size:clamp(56px,9vw,110px);font-weight:800;color:var(--a);line-height:1">%s</div><div style="font-size:20px;color:var(--ink);font-weight:700">%s</div><p class="mu" style="margin:6px 0 0">%s</p></div>' % (P["head"], b["big"], b["label"], b.get("text", ""))

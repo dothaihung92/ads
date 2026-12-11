@@ -60,10 +60,19 @@ def nhac_index(url):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    ap.add_argument("lenh", choices=["tao", "duyet", "kiem-tra"]); ap.add_argument("--spec"); ap.add_argument("--blocks")
+    ap.add_argument("lenh", choices=["tao", "duyet", "kiem-tra", "tai-tep"]); ap.add_argument("--tep"); ap.add_argument("--spec"); ap.add_argument("--blocks")
     ap.add_argument("--anh-dai-dien", type=int); ap.add_argument("--chuyen-muc", type=int, default=3); ap.add_argument("--id", type=int)
     ap.add_argument("--xuat-ban", action="store_true", help="đăng công khai ngay (chỉ khi chủ đã duyệt)")
     a = ap.parse_args(); auth()
+    if a.lenh == "tai-tep":
+        ext = os.path.splitext(a.tep)[1].lower()
+        if ext not in (".docx", ".doc", ".pdf", ".xlsx", ".xls", ".rtf"): sys.exit("Chỉ tải lên .docx .doc .pdf .xlsx .xls .rtf (không tệp có macro).")
+        data = open(a.tep, "rb").read()
+        if len(data) > 15 * 1024 * 1024: sys.exit("Tệp quá 15MB.")
+        h = dict(HDR); h["Content-Disposition"] = 'attachment; filename="%s"' % os.path.basename(a.tep); h["Content-Type"] = "application/octet-stream"
+        try: r = json.load(op.open(urllib.request.Request(B + "/wp-json/wp/v2/media", data=data, headers=h, method="POST"), timeout=180))
+        except urllib.error.HTTPError as e: sys.exit(f"LỖI {e.code}: {e.read().decode()[:400]}")
+        ghi({"lenh": "tai-tep", "id": r["id"], "url": r["source_url"]}); print(json.dumps({"id": r["id"], "url": r["source_url"]}, ensure_ascii=False)); return
     if a.lenh == "tao":
         sp = json.load(open(a.spec, encoding="utf-8")); seo = sp["seo"]
         r = api("POST", "wp/v2/posts", {"title": sp["title"], "slug": seo["slug"], "status": "publish" if a.xuat_ban else "draft",
