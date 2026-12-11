@@ -27,6 +27,19 @@ CÁC BƯỚC:
    - Thường bỏ qua: khớp rộng hàng loạt, tự động tạo tài sản/quảng cáo bằng AI thay nội dung đã duyệt, bật mạng hiển thị hoặc đối tác tìm kiếm khi đang chạy tìm kiếm thuần, mở rộng đối tượng/địa điểm ngoài vùng phục vụ, các đề xuất chỉ để tăng điểm tối ưu hóa.
    - Không bao giờ bấm "Áp dụng tất cả" và không bật tự động áp dụng đề xuất. Mọi đề xuất áp dụng đều CẦN DUYỆT của chủ, áp dụng từng cái, một lần một thay đổi, ghi lại để theo dõi tác động sau 7 đến 14 ngày.
    - Đề xuất nào làm thay đổi nội dung quảng cáo phải giữ đúng sự thật đã xác nhận ở phần bối cảnh.
+8.
+8. KIỂM TRA ĐIỂM CHẤT LƯỢNG TỪNG TỪ KHÓA:
+- Dữ liệu: bảng Từ khóa, bật các cột Điểm chất lượng (QS), CTR dự kiến, Mức độ liên quan của quảng cáo, Trải nghiệm trang đích, kèm chi phí, nhấp, chuyển đổi. Bật cột lịch sử điểm chất lượng nếu có.
+- Phân loại: QS 8 đến 10 tốt, giữ; 6 đến 7 trung bình, theo dõi; 5 trở xuống THẤP, phải xem; không hiện điểm (chưa đủ dữ liệu) thì ghi "chưa đủ dữ liệu", không kết luận.
+- Ưu tiên xử lý theo thứ tự: QS thấp VÀ chi phí cao VÀ ít hoặc không có chuyển đổi trước; QS thấp nhưng đang ra chuyển đổi tốt thì sửa nhẹ, không tắt vội.
+- Với mỗi từ khóa QS thấp, xác định thành phần nào "Dưới mức trung bình" rồi chọn hướng sửa:
+  a) CTR dự kiến thấp: viết lại tiêu đề, đưa từ khóa và lợi ích thật (giá từ 900.000đ/quý, báo giá trong ngày, tư vấn miễn phí) vào tiêu đề; thêm tiện ích; kiểm tra từ khóa có quá chung chung không, đổi sang khớp cụm hoặc khớp chính xác.
+  b) Mức độ liên quan của quảng cáo thấp: tách từ khóa sang nhóm quảng cáo riêng (mỗi nhóm một chủ đề, ví dụ kế toán công ty, hoàn thuế VAT, FDI), tiêu đề chứa đúng từ khóa của nhóm.
+  c) Trải nghiệm trang đích thấp: đối chiếu trang đích với từ khóa (trang có nói đúng dịch vụ không), tốc độ di động, nội dung, nút gọi/Zalo thấy ngay; đề xuất trang đích khác sát hơn, nhưng không đổi trang đích khi chưa được chủ duyệt.
+  d) Từ khóa không đúng ý định (người tìm việc, học kế toán, mẫu miễn phí): đề xuất tạm dừng hoặc thêm làm từ khóa phủ định, không cố nâng điểm.
+- Đầu ra: bảng "Từ khóa | Nhóm | QS | Thành phần yếu | Chi phí | Chuyển đổi | Hướng xử lý | Mức ưu tiên | CẦN DUYỆT". Nêu 10 từ khóa cần xử lý trước.
+- Theo dõi: ghi QS từng từ khóa vào content/quang-cao/bao-cao/qs-AAAA-MM-DD.csv, so với lần trước. Sau mỗi điều chỉnh đợi 7 đến 14 ngày rồi so lại, không sửa lặp lại liên tục.
+- Chỉ đọc và đề xuất, không tự sửa tài khoản.
 
 ĐẦU RA (tiếng Việt, ngắn gọn, dễ đọc):
 - Kết luận 3 dòng: hôm nay tốt hay xấu, vấn đề lớn nhất, việc cần làm trước.
