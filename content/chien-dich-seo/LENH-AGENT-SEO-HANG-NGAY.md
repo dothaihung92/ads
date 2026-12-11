@@ -62,6 +62,16 @@ BƯỚC 5. ĐĂNG: web (nháp rồi duyệt), sau khi bài web công khai thì �
 BƯỚC 6. BÁO CÁO sau mỗi lượt: tin đã chọn, bảng kiểm chứng, link bài và clip, điểm kiểm tra SEO, điều cần chủ xem lại.
 CHẾ ĐỘ DUYỆT: 7 ngày đầu mọi bài tin chờ chủ duyệt. Sau đó, nếu chủ bật "tự đăng" cho bài tin, agent chỉ được đăng khi bảng kiểm chứng đạt đủ điều kiện ở Bước 1; mọi trường hợp nghi ngờ vẫn dừng chờ chủ.
 
+
+## 3C. BÀI GIẢI THÍCH CHÍNH SÁCH ĐANG ÁP DỤNG (phương án B, chủ chọn 11/12/2026)
+Dùng khi lượt tin mục 3B KHÔNG có chính sách thuế hoặc BHXH mới đủ điều kiện. Thay vì bỏ trống, viết MỘT bài giải thích một chính sách đang có hiệu lực mà chính sách đó đọc được TOÀN VĂN văn bản gốc (vanban.chinhphu.vn, datafiles.chinhphu.vn, chinhphu.vn, gdt.gov.vn, mof.gov.vn, baohiemxahoi.gov.vn).
+Điều kiện BẮT BUỘC (không đủ một điều kiện thì BỎ QUA lượt, ghi nhật ký, không độn bài):
+1. Đọc được nội dung văn bản gốc (hiệu lực, đối tượng, mức, thời hạn, ngoại lệ). Chỉ có trang thông tin hoặc báo tư vấn là chưa đủ.
+2. Chủ đề chưa có bài (đối chiếu NHAT-KY.md và các bài đã đăng trên web). Mỗi chính sách chỉ viết một lần, sau đó chỉ cập nhật.
+3. Chính sách còn hiệu lực hoặc sắp có thay đổi quan trọng với doanh nghiệp (ví dụ sắp hết hạn, sắp đến mốc nộp). Nêu rõ ngày cập nhật và ngày hiệu lực.
+Cách viết như bài tin mục 3B (800 đến 1.300 từ, loại `tin` khi chạy kiem_tra_seo.py), thêm phần "việc doanh nghiệp cần làm" và "điều cần lưu ý khi sắp hết hiệu lực" nếu có. Tối đa 1 bài giải thích mỗi ngày. Quy tắc duyệt, clip, đăng giống mục 3B.
+Thứ tự ưu tiên mỗi lượt: (1) tin chính sách mới kiểm chứng được; (2) bài giải thích theo mục 3C; (3) bỏ qua. Không có chính sách nào đủ điều kiện thì bỏ qua.
+
 ## 4. LIÊN KẾT VÀ UY TÍN (white-hat, mỗi tuần 1 đến 2 việc)
 Danh bạ doanh nghiệp uy tín, bài chia sẻ chuyên môn trên diễn đàn kế toán và hiệp hội, trả lời câu hỏi trên Facebook group kế toán bằng thông tin hữu ích (không dán link quảng cáo trá hình), hợp tác bài viết với báo ngành. Mọi bài đăng ngoài phải do chủ duyệt. Cấm mua link, PBN, trao đổi link hàng loạt.
 
