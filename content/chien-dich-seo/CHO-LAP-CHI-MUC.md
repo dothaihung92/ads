@@ -1,5 +1,9 @@
 # Hàng đợi lập chỉ mục Google
 
-| Ngày đăng | URL | Trạng thái | Ngày gửi |
-|---|---|---|---|
-| 2026-12-11 | https://dailythuehungphuc.com/giam-thue-gtgt-8-nam-2026/ | chờ gửi | |
+Trạng thái: ⏳ chờ gửi · 📤 đã gửi (chưa index) · ✅ đã index
+Agent soạn bài thêm link mới vào cuối bảng với trạng thái ⏳ ngay sau khi bài được công khai.
+Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình duyệt gửi yêu cầu và dò lại.
+
+| Ngày đăng | URL | Trạng thái | Ngày gửi | Lần gửi | Kiểm tra gần nhất |
+|---|---|---|---|---|---|
+| 2026-12-11 | https://dailythuehungphuc.com/giam-thue-gtgt-8-nam-2026/ | ⏳ chờ gửi | | 0 | |

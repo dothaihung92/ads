@@ -48,7 +48,7 @@ Tần suất bài hướng dẫn theo từ khóa dịch vụ: 3 bài mỗi tuầ
    - TỰ ĐỘNG HÓA (chủ yêu cầu 11/12/2026), thực hiện ngay sau khi một bài được công khai, không chờ nhắc:
      a) Kiểm tra URL trả HTTP 200, thẻ index, canonical đúng, có trong post-sitemap (nếu chưa có do cache, ghi lại và kiểm tra lại ở lượt chạy sau).
      b) Bing/Yandex: Rank Math Instant Indexing đã tự gửi IndexNow khi đăng. Nếu đăng qua REST mà nghi không kích hoạt, mở bài trong WP rồi bấm cập nhật một lần, không gửi lặp.
-     c) Google: thêm liên kết nội bộ từ trang trụ cột và 1 đến 2 bài liên quan tới bài mới, rồi ghi URL vào hàng đợi content/chien-dich-seo/CHO-LAP-CHI-MUC.md (cột: ngày đăng, URL, trạng thái = chờ gửi / đã gửi / đã vào chỉ mục, ngày gửi).
+     c) Google: thêm liên kết nội bộ từ trang trụ cột và 1 đến 2 bài liên quan tới bài mới, rồi ghi URL vào hàng đợi content/chien-dich-seo/CHO-LAP-CHI-MUC.md (thêm một dòng cuối bảng đúng định dạng trong file: ngày đăng, URL, trạng thái ⏳ chờ gửi, ngày gửi để trống, lần gửi 0, kiểm tra gần nhất để trống; không đổi trạng thái các dòng khác, việc gửi và dò do agent trình duyệt làm khi chủ dán lệnh).
      d) Gửi yêu cầu lập chỉ mục trong Search Console: chỉ làm được qua trình duyệt đã đăng nhập của chủ (agent trên máy chủ, không dùng được trong phiên lịch đám mây). Dùng lệnh content/chien-dich-seo/LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md, tối đa 10 URL/ngày, lấy từ hàng đợi theo thứ tự cũ trước. Phiên lịch chỉ cập nhật hàng đợi và nhắc chủ trong tin đẩy: "N URL chờ gửi lập chỉ mục".
      e) 3 đến 7 ngày sau: kiểm tra từng URL đã gửi, cập nhật trạng thái trong hàng đợi.
    - Không gửi lại cùng một URL nhiều lần trong ngày, không dùng công cụ ép lập chỉ mục trái chính sách.
