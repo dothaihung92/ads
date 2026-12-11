@@ -33,7 +33,7 @@
  ],
  "image_alt": "Mức đóng quỹ tai nạn lao động 2027: nhân viên Hưng Phúc tư vấn kê khai BHXH cho doanh nghiệp",
  "quick_title": "Hiểu nhanh trong 30 giây",
- "note": "Bài này dựa trên Nghị định 424/2026/NĐ-CP, được tổng hợp từ các nguồn: Báo Tuổi Trẻ, LuatVietnam, Thư Viện Pháp Luật (đều đăng ngày 30/11/2026) và đã được Hưng Phúc xác nhận ngày 11/12/2026. Chúng tôi chưa đối chiếu toàn văn nghị định, nên anh chị hãy xem lại văn bản trên cổng thông tin của Chính phủ trước khi áp dụng. Cần rà soát trường hợp cụ thể, liên hệ Hưng Phúc.",
+ "note": "Bài này viết dựa trên Nghị định 424/2026/NĐ-CP, tổng hợp từ các nguồn nêu cuối bài (Thư Viện Pháp Luật, LuatVietnam, Báo Lào Cai) và Báo Tuổi Trẻ, cập nhật ngày 11/12/2026. Chúng tôi chưa đối chiếu toàn văn nghị định, nên anh chị hãy xem lại văn bản trên cổng thông tin của Chính phủ trước khi áp dụng. Cần rà soát trường hợp cụ thể, liên hệ Hưng Phúc.",
  "quick": [
   {
    "q": "Tổng mức đóng BHXH 2027 là bao nhiêu?",
@@ -53,7 +53,7 @@
    "id": "thay-doi",
    "eyebrow": "Chuyện gì thay đổi",
    "title": "Mức đóng BHXH 2027 thay đổi thế nào so với tháng 01/2027?",
-   "intro": "Bạn là chủ doanh nghiệp hoặc kế toán, chỉ cần nhớ một ý: từ 01/02/2027, doanh nghiệp đóng BHXH ít hơn một chút vì một quỹ thành phần giảm tỷ lệ. Người lao động thì không đổi.",
+   "intro": "Bạn là chủ doanh nghiệp hoặc kế toán, chỉ cần nhớ một ý: từ 01/02/2027, doanh nghiệp đóng BHXH ít hơn một chút vì một khoản đóng (quỹ tai nạn lao động) giảm tỷ lệ. Người lao động thì không đổi.",
    "blocks": [
     {
      "type": "callout",
@@ -87,7 +87,7 @@
    "id": "bang-ty-le",
    "eyebrow": "Bảng tỷ lệ",
    "title": "Bảng tỷ lệ đóng BHXH bắt buộc 2027 của từng bên",
-   "intro": "Bảng dưới đây là tỷ lệ đóng thông thường tính trên mức lương dùng để đóng bảo hiểm. Chỉ có dòng cuối của cột doanh nghiệp thay đổi.",
+   "intro": "Bảng dưới đây là tỷ lệ đóng áp dụng cho người lao động làm theo hợp đồng lao động, tính trên mức lương dùng để đóng bảo hiểm. Chỉ dòng quỹ tai nạn lao động đổi tỷ lệ (0,5% xuống 0,3%); hai dòng cộng của doanh nghiệp và dòng tổng hai bên đổi theo.",
    "blocks": [
     {
      "type": "table",
@@ -140,7 +140,7 @@
      "type": "callout",
      "kind": "info",
      "title": "Lưu ý:",
-     "text": "Đây là mức đóng thông thường cho người lao động Việt Nam làm theo hợp đồng lao động. Mức lương tối đa dùng để tính đóng và các trường hợp đặc biệt có quy định riêng, nên hãy hỏi kế toán hoặc cơ quan BHXH khi cần số chính xác."
+     "text": "Mức lương tối đa dùng để tính đóng BHXH có quy định riêng, bài này chưa nêu. Nếu lương của bạn cao hoặc bạn thuộc nhóm khác (xem mục trường hợp đặc biệt bên dưới), hãy hỏi kế toán hoặc cơ quan BHXH để có số chính xác."
     }
    ]
   },
@@ -156,12 +156,12 @@
       {
        "when": "Tháng 01/2027",
        "title": "Vẫn đóng 0,5%",
-       "text": "Mức hiện hành, nghị định chưa có hiệu lực."
+       "text": "Vẫn là mức hiện hành 0,5%, vì nghị định chưa có hiệu lực."
       },
       {
        "when": "01/02/2027",
        "title": "Giảm xuống 0,3%",
-       "text": "Nghị định 424/2026/NĐ-CP có hiệu lực, doanh nghiệp đóng 0,3%."
+       "text": "Nghị định 424/2026/NĐ-CP có hiệu lực từ ngày này, doanh nghiệp đóng 0,3%."
       },
       {
        "when": "31/12/2027",
@@ -181,7 +181,7 @@
    "id": "vi-du",
    "eyebrow": "Ví dụ bằng tiền",
    "title": "Tính ví dụ: doanh nghiệp tiết kiệm bao nhiêu mỗi tháng?",
-   "intro": "Ví dụ tự tính cho dễ hình dung, không phải số liệu của khách hàng nào. Giả định lương đóng BHXH 10 triệu đồng mỗi người nằm dưới mức tối đa và người lao động thuộc diện đóng đủ các khoản.",
+   "intro": "Ví dụ tự tính cho dễ hình dung, không phải số liệu của khách hàng nào. Giả định mức lương đóng BHXH 10 triệu đồng mỗi người chưa vượt mức lương tối đa dùng để tính đóng, và người lao động tham gia đủ BHXH, BHYT, BHTN.",
    "blocks": [
     {
      "type": "table",
@@ -249,22 +249,22 @@
       {
        "icon": "building",
        "title": "Doanh nghiệp mới chuyển đổi từ hộ kinh doanh hoặc hợp tác xã",
-       "text": "Trong giai đoạn 01/02/2027 đến 31/12/2030, đơn vị có từ 01 đến 10 lao động tham gia BHXH bắt buộc được đóng 0% vào quỹ tai nạn lao động trong 12 tháng đầu. Nếu vượt 10 lao động, từ tháng phát sinh áp dụng mức đóng thông thường."
+       "text": "Đây là chính sách riêng, khác với mức 0,3% chung. Với doanh nghiệp chuyển đổi trong giai đoạn 01/02/2027 đến 31/12/2030, nếu có từ 01 đến 10 lao động tham gia BHXH bắt buộc thì đóng 0% vào quỹ tai nạn lao động trong 12 tháng đầu. Nếu vượt 10 lao động, từ tháng phát sinh áp dụng mức đóng thông thường. Cách tính mốc 12 tháng đầu chưa được đối chiếu, hãy hỏi cơ quan BHXH."
       },
       {
        "icon": "users",
        "title": "Người giúp việc gia đình",
-       "text": "Mức 0,3% nói trên không áp dụng cho người giúp việc gia đình."
+       "text": "Mức 0,3% nói trên không áp dụng cho người giúp việc gia đình. Bài này chưa có thông tin về mức đóng riêng của nhóm này, hãy hỏi cơ quan BHXH."
       },
       {
        "icon": "chart",
-       "title": "Đang áp dụng mức 0,3% theo quy định cũ",
-       "text": "Doanh nghiệp đang được áp dụng mức 0,3% theo quyết định trước đây tiếp tục áp dụng đến hết thời hạn. Hồ sơ xin giảm mức đóng chưa giải quyết xong trước 01/02/2027 sẽ dừng xem xét."
+       "title": "Đã được giảm xuống 0,3% từ trước",
+       "text": "Nếu doanh nghiệp đã được giảm xuống 0,3% từ trước theo quy định đã có, thì tiếp tục áp dụng đến hết thời hạn được giảm. Hồ sơ xin giảm mức đóng chưa giải quyết xong trước 01/02/2027 sẽ dừng xem xét, tức là không được giải quyết tiếp. Trường hợp này hãy hỏi cơ quan BHXH để biết cần làm gì."
       },
       {
        "icon": "building",
-       "title": "Kỳ đóng vắt qua 01/02/2027",
-       "text": "Với doanh nghiệp đóng 3 hoặc 6 tháng một lần mà kỳ đóng nằm cả trước và sau 01/02/2027, mức đóng được tính theo từng giai đoạn tương ứng."
+       "title": "Kỳ đóng kéo dài qua 01/02/2027",
+       "text": "Với doanh nghiệp đóng 3 hoặc 6 tháng một lần mà kỳ đóng nằm cả trước và sau 01/02/2027, mức đóng được tính theo từng giai đoạn tương ứng. Hãy hỏi cơ quan BHXH cách chia kỳ cụ thể."
       }
      ]
     }
@@ -280,10 +280,11 @@
      "type": "checklist",
      "items": [
       "Tháng 01/2027: vẫn đóng quỹ tai nạn lao động 0,5%, tổng 32%",
+      "Hỏi cơ quan BHXH tỷ lệ 0,3% tính theo tháng phát sinh lương hay tháng nộp tiền, để kê khai đúng ở tháng 01/2027 và tháng 02/2027",
       "Từ 01/02/2027: đổi quỹ tai nạn lao động sang 0,3% trong phần mềm tiền lương và tờ khai, tổng còn 31,8%",
       "Giữ nguyên phần người lao động đóng 10,5%, không đổi bảng lương của người lao động",
       "Nếu đóng theo quý hoặc nửa năm, tách kỳ đóng thành hai giai đoạn trước và sau 01/02/2027",
-      "Kiểm tra đơn vị có thuộc trường hợp đặc biệt không (mới chuyển đổi từ hộ kinh doanh, đang hưởng mức 0,3% cũ)",
+      "Kiểm tra đơn vị có thuộc trường hợp đặc biệt không (mới chuyển đổi từ hộ kinh doanh hoặc hợp tác xã, đã được giảm xuống 0,3% từ trước)",
       "Đặt nhắc việc ngày 01/01/2028 để đổi lại 0,5%, và không đưa khoản tiết kiệm của năm 2027 vào dự toán năm 2028"
      ]
     }
