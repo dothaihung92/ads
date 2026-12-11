@@ -60,7 +60,7 @@ def nhac_index(url):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    ap.add_argument("lenh", choices=["tao", "duyet", "kiem-tra", "tai-tep"]); ap.add_argument("--tep"); ap.add_argument("--spec"); ap.add_argument("--blocks")
+    ap.add_argument("lenh", choices=["tao", "duyet", "kiem-tra", "tai-tep", "cap-nhat"]); ap.add_argument("--tep"); ap.add_argument("--spec"); ap.add_argument("--blocks")
     ap.add_argument("--anh-dai-dien", type=int); ap.add_argument("--chuyen-muc", type=int, default=3); ap.add_argument("--id", type=int)
     ap.add_argument("--xuat-ban", action="store_true", help="đăng công khai ngay (chỉ khi chủ đã duyệt)")
     a = ap.parse_args(); auth()
@@ -73,6 +73,13 @@ def main():
         try: r = json.load(op.open(urllib.request.Request(B + "/wp-json/wp/v2/media", data=data, headers=h, method="POST"), timeout=180))
         except urllib.error.HTTPError as e: sys.exit(f"LỖI {e.code}: {e.read().decode()[:400]}")
         ghi({"lenh": "tai-tep", "id": r["id"], "url": r["source_url"]}); print(json.dumps({"id": r["id"], "url": r["source_url"]}, ensure_ascii=False)); return
+    if a.lenh == "cap-nhat":
+        sp = json.load(open(a.spec, encoding="utf-8")); seo = sp["seo"]
+        cur = api("GET", f"wp/v2/posts/{a.id}?context=edit")
+        if cur["status"] != "draft" and not a.xuat_ban: sys.exit("Chỉ cập nhật bài đang ở trạng thái nháp (bài đã công khai cần --xuat-ban).")
+        r = api("POST", f"wp/v2/posts/{a.id}", {"title": sp["title"], "content": open(a.blocks, encoding="utf-8").read(), "excerpt": seo["description"]})
+        api("POST", "rankmath/v1/updateMeta", {"objectID": a.id, "objectType": "post", "meta": {"rank_math_title": seo["title"], "rank_math_description": seo["description"], "rank_math_focus_keyword": ",".join([seo["focus_keyword"]] + seo.get("secondary_keywords", []))}})
+        ghi({"lenh": "cap-nhat", "id": a.id, "trang_thai": r["status"]}); print(json.dumps(kiem_tra(a.id), ensure_ascii=False, indent=1)); return
     if a.lenh == "tao":
         sp = json.load(open(a.spec, encoding="utf-8")); seo = sp["seo"]
         r = api("POST", "wp/v2/posts", {"title": sp["title"], "slug": seo["slug"], "status": "publish" if a.xuat_ban else "draft",
