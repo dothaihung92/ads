@@ -2,7 +2,7 @@
 """Làm mượt giọng đọc từ các đoạn t1..tN.wav (mỗi cảnh một đoạn):
  - rút ngắn các quãng lặng dài bên trong (giữ ~0,26 giây, nối mờ 25ms), cắt lặng đầu/cuối
  - lọc tiếng ù thấp, nén nhẹ, chuẩn hóa âm lượng đều nhau (-16 LUFS)
- - làm mờ nhẹ đầu/cuối để không bị 'tách'
+ - làm mờ đuôi 150ms và đầu 40ms (không bị tiếng tách khi cắt) + tiếng nền phòng cực nhỏ (không có im lặng tuyệt đối)
  - ghép với khoảng nghỉ tự nhiên giữa các cảnh (mặc định 0,30 giây)
 Dùng: chuan_hoa_giong.py <thư mục assets> <số đoạn> [khoang_nghi=0.30]
 Ghi: assets/pN.wav, assets/voice.wav, assets/timings.json (thời điểm bắt đầu và độ dài từng đoạn trong voice.wav)."""
@@ -28,10 +28,13 @@ def dur(p): return float(subprocess.check_output(["ffprobe", "-v", "error", "-sh
 F = ("silenceremove=start_periods=1:start_silence=0.03:start_threshold=-45dB:detection=peak,"
      "areverse,silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB:detection=peak,areverse,"
      "highpass=f=70,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=120,"
-     "loudnorm=I=-16:TP=-1.5:LRA=6,aresample=48000,afade=t=in:d=0.02,areverse,afade=t=in:d=0.05,areverse")
+     "loudnorm=I=-16:TP=-1.5:LRA=6,aresample=48000")
 parts, timings, t = [], [], 0.0
 for i in range(1, n + 1):
     out = f"{d}/p{i}.wav"; compact(f"{d}/t{i}.wav", f"{d}/_c{i}.wav"); run("ffmpeg", "-y", "-i", f"{d}/_c{i}.wav", "-af", F, "-ac", "1", out)
+    L = dur(out)
+    fo = f"{d}/_f{i}.wav"   # làm mờ đuôi 150ms (cong sin) và đầu 40ms để không bị tiếng tách khi cắt
+    run("ffmpeg", "-y", "-i", out, "-af", f"afade=t=in:d=0.04:curve=qsin,afade=t=out:st={L-0.15:.3f}:d=0.15:curve=qsin", fo); os.replace(fo, out)
     L = dur(out); timings.append({"i": i, "start": round(t, 3), "len": round(L, 3)}); t += L + (gap if i < n else 0)
     parts.append(out)
 sil = f"{d}/_gap.wav"; run("ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", str(gap), sil)
@@ -40,6 +43,10 @@ with open(lst, "w") as f:
     for i, p in enumerate(parts):
         f.write(f"file '{os.path.abspath(p)}'\n")
         if i < n - 1: f.write(f"file '{os.path.abspath(sil)}'\n")
-run("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-ar", "48000", "-ac", "1", f"{d}/voice.wav")
+raw = f"{d}/_raw.wav"
+run("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-ar", "48000", "-ac", "1", raw)
+# tiếng nền phòng cực nhỏ (~-62 dB) phủ suốt đoạn, để không bao giờ có im lặng số tuyệt đối (tránh tiếng rẹt khi bật/tắt tiếng)
+run("ffmpeg", "-y", "-i", raw, "-f", "lavfi", "-i", "anoisesrc=color=brown:amplitude=0.0012:sample_rate=48000", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89", "-ar", "48000", "-ac", "1", f"{d}/voice.wav")
+os.remove(raw)
 json.dump({"gap": gap, "tong": round(dur(f"{d}/voice.wav"), 3), "doan": timings}, open(f"{d}/timings.json", "w"), indent=1)
 print(json.dumps({"tong": round(dur(f"{d}/voice.wav"), 2), "doan": timings}))
