@@ -14,6 +14,7 @@ Mỗi lần chủ sửa, chê hoặc chỉnh một bài (web, clip, Facebook, qu
 | 11/12/2026 | Cần agent đọc thử như người xem rồi sửa chỗ khó hiểu | Chạy vòng người đọc thử (mục 0D) trước khi gửi nháp. | Mọi bài và kịch bản clip |
 | 12/12/2026 | Cần hình minh họa cho dễ hiểu | Mỗi bài có ít nhất 2 hình (mục 0E), số liệu trong hình khớp bài, có alt. | Mọi bài |
 | 12/12/2026 | Không có tin mới thì xem lại chính sách vừa ban hành và viết bài hướng dẫn dễ hiểu | Theo mục 3C, không bỏ trống lượt khi còn chính sách chưa có bài. | Lượt tin chính sách |
+| 12/12/2026 | Biểu đồ thanh xếp chồng: phần màu vàng quá mỏng, không phân biệt được là gì | Mọi phần của biểu đồ phải đọc được ngay: phần nhỏ (mỏng) phải có đường chỉ và nhãn ghi rõ tên cùng số, hiện số tổng ở cuối thanh, chú thích dưới hình giải thích từng màu. Bộ dựng gen_bai_v2.py đã tự gắn nhãn cho phần mỏng (cần truyền "name" cho segment). Không dùng hình mà người đọc phải đoán màu nghĩa là gì. | Hình minh họa |
 | (cũ) | Clip đọc sai số điện thoại | Đọc "không chín tám sáu, tám tám ba, một ba bảy"; trên màn hình ghi 098.688.3137. | Clip |
 | (cũ) | Bỏ câu "Thông tin theo bài viết, vui lòng đối chiếu văn bản gốc" khỏi clip | Không đưa câu đó vào clip. Đoạn kết cố định: gọi hoặc nhắn Zalo, tư vấn miễn phí, Like và Follow. | Clip |
 | (cũ) | Ảnh lấy từ bài viết của chủ, không lấy từ Google Images | Chỉ dùng ảnh của Hưng Phúc, ảnh tự vẽ hoặc ảnh kho cho phép dùng thương mại. | Clip, bài |

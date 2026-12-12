@@ -24,13 +24,17 @@ def svg_block(t, b):
     alt = _esc(b.get("alt", b.get("title", "Hình minh họa")))
     cap = '<figcaption class="mu" style="font-size:14px;margin-top:6px">%s</figcaption>' % _esc(b["caption"]) if b.get("caption") else ""
     if t == "svg_stack":
-        rows = b["rows"]; mx = max(sum(sg["value"] for sg in r["segments"]) for r in rows); W = 720; L = 150; bw = W - L - 90; rh = 58; H = 24 + rh * len(rows) + 26 * (1 if b.get("legend") else 0)
+        rows = b["rows"]; mx = max(sum(sg["value"] for sg in r["segments"]) for r in rows); W = 720; L = 150; bw = W - L - 90; rh = 92; H = 24 + rh * len(rows) + 26 * (1 if b.get("legend") else 0)
         g = ""
         for i, r in enumerate(rows):
             y = 14 + i * rh; x = L; g += '<text x="%d" y="%d" text-anchor="end" style="fill:var(--ink);font-size:15px;font-weight:700">%s</text>' % (L - 12, y + 26, _esc(r["label"]))
             for sg in r["segments"]:
                 w = max(6, bw * sg["value"] / mx); g += '<rect x="%.1f" y="%d" width="%.1f" height="38" rx="5" style="fill:%s"/>' % (x, y + 4, w, _COL.get(sg.get("c", "a"), "var(--a)"))
                 if w > 56: g += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:#fff;font-size:14px;font-weight:700">%s</text>' % (x + w / 2, y + 28, _esc(sg.get("show", sg["value"])))
+                else:
+                    cx = x + w / 2; lab = (sg.get("name", "") + " " + str(sg.get("show", sg["value"]))).strip()
+                    g += '<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" style="stroke:%s;stroke-width:2"/><circle cx="%.1f" cy="%d" r="3" style="fill:%s"/>' % (cx, y + 42, cx, y + 58, _COL.get(sg.get("c", "a"), "var(--a)"), cx, y + 42, _COL.get(sg.get("c", "a"), "var(--a)"))
+                    g += '<text x="%.1f" y="%d" text-anchor="end" style="fill:var(--ink);font-size:14px;font-weight:700">%s</text>' % (min(cx + 40, W - 10), y + 74, _esc(lab))
                 x += w
             if r.get("total"): g += '<text x="%.1f" y="%d" style="fill:var(--ink);font-size:16px;font-weight:800">%s</text>' % (x + 8, y + 29, _esc(r["total"]))
         if b.get("legend"):
