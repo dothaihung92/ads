@@ -22,3 +22,5 @@
 | 12/12/2026 | Luật 33/2026/QH16 (WP 2199) | slug luat-33-2026-qh16-thue-tndn-2027 | ĐÃ ĐĂNG 12/12/2026 (chủ duyệt bài trong phiên chính, biết bài còn 4 điểm chưa xác nhận). Sau đăng: HTTP 200, index, canonical đúng, FAQ schema có, 2 thẻ H1 do giao diện | xem kiem-chung/2026-12-12-luat-33-2026-qh16.md | 16/16 | chờ làm | chưa đăng |
 
 | 12/12/2026 | Facebook cho bài Luật 33/2026/QH16 (WP 2199) | clip-luat-33-2026-qh16 (64,7 giây, bản làm lại) | ĐÃ ĐĂNG sau khi chủ gõ 'duyệt clip' | - | - | clip-luat-33-2026-qh16 | Hưng Phúc: video 2874913769548930; Group Kế Toán HCM: video 937449969358269 |
+
+| 12/12/2026 | Sửa nền kỹ thuật Phần A + B3 | 36 tiêu đề SEO + trang chủ, 23 alt thư viện, 2 widget chân trang | ĐÃ LÀM, kiểm tra đạt; giữ nguyên AggregateRating/schema | xem ky-thuat/BAO-CAO-PHAN-A.md | - | - | - |
