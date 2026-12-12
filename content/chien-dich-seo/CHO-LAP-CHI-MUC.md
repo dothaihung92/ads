@@ -8,3 +8,4 @@ Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình
 |---|---|---|---|---|---|
 | 2026-12-11 | https://dailythuehungphuc.com/giam-thue-gtgt-8-nam-2026/ | 📤 đã gửi | 2026-12-11 | 1 | 2026-12-11: URL chưa có trên Google (Google không xác định được URL; chưa thấy trong sơ đồ trang web) |
 | 2026-12-12 | https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/ | ⏳ chờ gửi | | 0 | |
+| 2026-12-12 | https://dailythuehungphuc.com/luat-33-2026-qh16-thue-tndn-2027/ | ⏳ chờ gửi | | 0 | |
