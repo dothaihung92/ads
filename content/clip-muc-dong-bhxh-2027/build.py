@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Dựng index.html (nền sổ kế toán/bảng tính sáng) từ độ dài các t*.wav. Chạy: python3 build.py"""
-import wave
-D=[]
-for i in range(1,8):
-    w=wave.open(f"assets/t{i}.wav"); D.append(w.getnframes()/w.getframerate())
-PAD=.5
-dur=[d+PAD for d in D]; S=[sum(dur[:i]) for i in range(7)]; T=sum(dur)
+import json
+TM=json.load(open("assets/timings.json"))["doan"]
+LEAD=.28; OVER=.45; TAIL=.9          # hình xuất hiện sớm hơn tiếng LEAD giây; hai cảnh chồng nhau OVER giây
+SP=[x["start"] for x in TM]; LN=[x["len"] for x in TM]
+VS=[0.0]+[SP[i]-LEAD for i in range(1,7)]                      # thời điểm bắt đầu hình của từng cảnh
+T=SP[-1]+LN[-1]+TAIL
+dur=[(VS[i+1]+OVER if i<6 else T)-VS[i] for i in range(7)]; S=VS
 G="#1f6b45"; INK="#17301f"; RED="#c0392b"; GOLD="#e3a008"
-def sc(n,body): return f'<section id="s{n}" class="clip" data-start="{S[n-1]:.2f}" data-duration="{dur[n-1]:.2f}" data-track-index="0"><div class="cnt">{n:02d} / 07</div>{body}</section>'
+def sc(n,body): return f'<section id="s{n}" class="clip" data-start="{S[n-1]:.2f}" data-duration="{dur[n-1]:.2f}" data-track-index="{n%2}"><div class="cnt">{n:02d} / 07</div>{body}</section>'
 def tag(t): return f'<div class="tag a{{n}}">{t}</div>'
 sections=[]
 # 1
@@ -98,25 +99,28 @@ background-color:#f6f2e4;background-image:linear-gradient(#d3dccb 2px,transparen
 .cta{{font-size:44px;font-weight:800;background:{GOLD};padding:24px 28px;line-height:1.3}}
 #bar{{position:absolute;left:0;bottom:0;height:12px;width:0;background:{RED};z-index:5}}
 .wipe{{position:absolute;inset:0;background:{G};z-index:6}}'''
-wipes="".join(f'<div id="wipe{i}" class="wipe clip" data-start="0" data-duration="{T:.2f}" data-track-index="{10+i}"></div>' for i in range(1,7))
+wipes=""
 html=f'''<!doctype html>
 <html lang="vi"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <title>Mức đóng BHXH 2027</title><script src="assets/gsap.min.js"></script><style>{css}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{T:.2f}" data-width="1080" data-height="1920">
 {body}
 {wipes}
-<audio id="voice" src="assets/voice.wav" data-start="0" data-duration="{T:.2f}" data-track-index="4" data-volume="1"></audio>
+<audio id="voice" src="assets/voice.wav" data-start="0" data-duration="{json.load(open("assets/timings.json"))["tong"]:.2f}" data-track-index="4" data-volume="1"></audio>
 <div id="bar" class="clip" data-start="0" data-duration="{T:.2f}" data-track-index="9"></div>
 </div>
 <script>
 const tl=gsap.timeline({{paused:true}});
-const S={[round(x,2) for x in S]},D={[round(x,2) for x in dur]};
-for(let i=0;i<7;i++){{const n=i+1,els=document.querySelectorAll('.r'+n);
- els.forEach((e,k)=>tl.fromTo(e,{{y:50,opacity:0}},{{y:0,opacity:1,duration:.6,ease:'power3.out'}},S[i]+.3+k*.5));}}
-for(let i=1;i<7;i++){{const b=S[i],w='#wipe'+i;tl.fromTo(w,{{xPercent:-101}},{{xPercent:0,duration:.25,ease:'power3.in'}},b-.25).to(w,{{xPercent:101,duration:.25,ease:'power3.out'}},b);}}
-tl.fromTo('#b1',{{attr:{{height:0,y:470}}}},{{attr:{{height:250,y:220}},duration:.9,ease:'power2.out'}},S[2]+.8);
-tl.fromTo('#b2',{{attr:{{height:0,y:470}}}},{{attr:{{height:150,y:320}},duration:.9,ease:'power2.out'}},S[2]+2.6);
-tl.fromTo('#l1',{{opacity:0}},{{opacity:1,duration:.3}},S[2]+1.6);tl.fromTo('#l2',{{opacity:0}},{{opacity:1,duration:.3}},S[2]+3.5);
+const S={[round(x,2) for x in S]},SP={[round(x,2) for x in SP]},OVER={OVER};
+for(let i=0;i<7;i++){{const n=i+1,els=document.querySelectorAll('.r'+n),sec=document.getElementById('s'+n);
+ // vào: từng phần tử trượt lên nhẹ và hiện dần, nhịp theo lời đọc
+ els.forEach((e,k)=>tl.fromTo(e,{{y:36,opacity:0}},{{y:0,opacity:1,duration:.55,ease:'power2.out'}},S[i]+(i>0?.22:.12)+k*.38));
+ // ra: cả cảnh mờ dần và trôi lên nhẹ, chồng lên lúc cảnh sau hiện
+ if(i<6) tl.to(sec,{{opacity:0,y:-18,duration:.3,ease:'power1.in'}},S[i+1]-.12);
+ if(i>0) tl.fromTo(sec,{{opacity:0}},{{opacity:1,duration:.2,ease:'power1.out'}},S[i]);}}
+tl.fromTo('#b1',{{attr:{{height:0,y:470}}}},{{attr:{{height:250,y:220}},duration:.9,ease:'power2.out'}},SP[2]+.9);
+tl.fromTo('#b2',{{attr:{{height:0,y:470}}}},{{attr:{{height:150,y:320}},duration:.9,ease:'power2.out'}},SP[2]+3.1);
+tl.fromTo('#l1',{{opacity:0}},{{opacity:1,duration:.3}},SP[2]+1.7);tl.fromTo('#l2',{{opacity:0}},{{opacity:1,duration:.3}},SP[2]+3.9);
 tl.to('#bar',{{width:'100%',duration:{T:.2f},ease:'none'}},0);
 window.__timelines['main']=tl;
 </script></body></html>'''

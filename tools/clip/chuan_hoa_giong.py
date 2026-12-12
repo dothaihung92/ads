@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""Làm mượt giọng đọc từ các đoạn t1..tN.wav (mỗi cảnh một đoạn):
+ - rút ngắn các quãng lặng dài bên trong (giữ ~0,26 giây, nối mờ 25ms), cắt lặng đầu/cuối
+ - lọc tiếng ù thấp, nén nhẹ, chuẩn hóa âm lượng đều nhau (-16 LUFS)
+ - làm mờ nhẹ đầu/cuối để không bị 'tách'
+ - ghép với khoảng nghỉ tự nhiên giữa các cảnh (mặc định 0,30 giây)
+Dùng: chuan_hoa_giong.py <thư mục assets> <số đoạn> [khoang_nghi=0.30]
+Ghi: assets/pN.wav, assets/voice.wav, assets/timings.json (thời điểm bắt đầu và độ dài từng đoạn trong voice.wav)."""
+import sys, subprocess, json, os
+d, n = sys.argv[1], int(sys.argv[2]); gap = float(sys.argv[3]) if len(sys.argv) > 3 else 0.30
+def run(*a): subprocess.run(a, check=True, stderr=subprocess.DEVNULL)
+import re
+KEEP = 0.26  # giây: độ dài tối đa của mỗi quãng nghỉ bên trong một đoạn
+def compact(src, dst):
+    """Cắt bỏ phần giữa của các quãng lặng dài hơn KEEP, giữ KEEP giây, nối lại có làm mờ 25ms."""
+    o = subprocess.run(["ffmpeg", "-hide_banner", "-i", src, "-af", "silencedetect=noise=-42dB:d=0.30", "-f", "null", "-"], capture_output=True, text=True).stderr
+    st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", o)]; en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", o)]
+    total = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]).decode())
+    cuts = [(a + KEEP / 2, b - KEEP / 2) for a, b in zip(st, en) if b - a > KEEP + 0.04 and a > 0.2 and b < total - 0.2]
+    if not cuts: subprocess.run(["ffmpeg", "-y", "-i", src, "-c", "copy", dst], check=True, stderr=subprocess.DEVNULL); return
+    keep, pos = [], 0.0
+    for a, b in cuts: keep.append((pos, a)); pos = b
+    keep.append((pos, total))
+    fc = "".join(f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.025,afade=t=out:st={max(0,b-a-0.025):.3f}:d=0.025[k{i}];" for i, (a, b) in enumerate(keep))
+    fc += "".join(f"[k{i}]" for i in range(len(keep))) + f"concat=n={len(keep)}:v=0:a=1[o]"
+    subprocess.run(["ffmpeg", "-y", "-i", src, "-filter_complex", fc, "-map", "[o]", dst], check=True, stderr=subprocess.DEVNULL)
+def dur(p): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]).decode())
+F = ("silenceremove=start_periods=1:start_silence=0.03:start_threshold=-45dB:detection=peak,"
+     "areverse,silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB:detection=peak,areverse,"
+     "highpass=f=70,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=120,"
+     "loudnorm=I=-16:TP=-1.5:LRA=6,aresample=48000,afade=t=in:d=0.02,areverse,afade=t=in:d=0.05,areverse")
+parts, timings, t = [], [], 0.0
+for i in range(1, n + 1):
+    out = f"{d}/p{i}.wav"; compact(f"{d}/t{i}.wav", f"{d}/_c{i}.wav"); run("ffmpeg", "-y", "-i", f"{d}/_c{i}.wav", "-af", F, "-ac", "1", out)
+    L = dur(out); timings.append({"i": i, "start": round(t, 3), "len": round(L, 3)}); t += L + (gap if i < n else 0)
+    parts.append(out)
+sil = f"{d}/_gap.wav"; run("ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", str(gap), sil)
+lst = f"{d}/_list.txt"
+with open(lst, "w") as f:
+    for i, p in enumerate(parts):
+        f.write(f"file '{os.path.abspath(p)}'\n")
+        if i < n - 1: f.write(f"file '{os.path.abspath(sil)}'\n")
+run("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-ar", "48000", "-ac", "1", f"{d}/voice.wav")
+json.dump({"gap": gap, "tong": round(dur(f"{d}/voice.wav"), 3), "doan": timings}, open(f"{d}/timings.json", "w"), indent=1)
+print(json.dumps({"tong": round(dur(f"{d}/voice.wav"), 2), "doan": timings}))
