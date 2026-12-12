@@ -3,8 +3,8 @@
  "keyword": "Luật 33/2026/QH16",
  "title": "Luật 33/2026/QH16: miễn thuế TNDN 3 năm cho doanh nghiệp nhỏ và vừa, ngưỡng 10 tỷ từ 2027",
  "kicker": "Chính sách thuế mới",
- "lead": "Luật 33/2026/QH16 sửa Luật Thuế thu nhập doanh nghiệp (TNDN), có hiệu lực từ 01/01/2027. Hai điểm doanh nghiệp quan tâm nhất: doanh nghiệp nhỏ và vừa được miễn thuế TNDN 3 năm kể từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu, và doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng được chọn cách tính thuế từ kỳ tính thuế 2027. Một số chi tiết còn chưa xác nhận, bài ghi rõ bên dưới. Cập nhật ngày 12/12/2026 từ Đại Lý Thuế Hưng Phúc.",
- "summary": "Luật 33/2026/QH16 sửa 3 luật thuế, hiệu lực 01/01/2027: miễn thuế TNDN 3 năm cho doanh nghiệp nhỏ và vừa, ngưỡng 10 tỷ được chọn cách tính thuế, ưu đãi lao động khuyết tật. Có điểm chưa xác nhận.",
+ "lead": "Luật 33/2026/QH16 sửa Luật Thuế thu nhập doanh nghiệp (TNDN), có hiệu lực từ 01/01/2027. Hai điểm doanh nghiệp quan tâm nhất: doanh nghiệp nhỏ và vừa được miễn thuế TNDN 3 năm kể từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu, và doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng được chọn một trong hai cách tính thuế TNDN từ kỳ tính thuế 2027. Có 4 điểm bài chưa xác nhận, nêu ở mục \"Điều bài viết chưa xác nhận\" ngay bên dưới. Cập nhật ngày 12/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+ "summary": "Luật 33/2026/QH16 sửa 3 luật thuế, hiệu lực 01/01/2027: miễn thuế TNDN 3 năm cho doanh nghiệp nhỏ và vừa, ngưỡng 10 tỷ được chọn cách tính thuế, ưu đãi lao động khuyết tật và dân tộc thiểu số. Có điểm chưa xác nhận.",
  "chips": [
   "Thông qua 20/11/2026",
   "Hiệu lực 01/01/2027",
@@ -19,7 +19,7 @@
  ],
  "vs": {
   "left": {
-   "label": "Ngưỡng doanh thu được chọn cách tính thuế (một số nguồn ghi mức cũ)",
+   "label": "Ngưỡng cũ theo một số nguồn (chưa xác nhận)",
    "text": "3 tỷ đồng"
   },
   "right": {
@@ -50,7 +50,7 @@
   },
   {
    "q": "Doanh nghiệp được lợi gì?",
-   "a": "Doanh nghiệp nhỏ và vừa được miễn thuế TNDN 3 năm kể từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu. Doanh nghiệp doanh thu tối đa 10 tỷ đồng mỗi năm được chọn cách tính thuế từ kỳ tính thuế 2027."
+   "a": "Doanh nghiệp nhỏ và vừa được miễn thuế TNDN 3 năm kể từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu. Doanh nghiệp có doanh thu năm không quá 10 tỷ đồng được chọn một trong hai cách tính thuế TNDN, từ kỳ tính thuế 2027."
   },
   {
    "q": "Điều gì còn chưa rõ?",
@@ -76,7 +76,7 @@
       {
        "icon": "users",
        "title": "Doanh nghiệp thành lập trước 2027?",
-       "text": "Luật tính 3 năm từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu. Chưa rõ doanh nghiệp đã thành lập từ trước có được hưởng hay không."
+       "text": "Luật tính 3 năm từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu. Chưa rõ doanh nghiệp đã thành lập từ trước có được hưởng hay không, 3 năm tính theo năm dương lịch hay kỳ tính thuế, và có phải nộp hồ sơ để được miễn hay không."
       },
       {
        "icon": "chart",
@@ -86,7 +86,7 @@
       {
        "icon": "building",
        "title": "Ngày thông qua và ngưỡng cũ",
-       "text": "Nhiều nguồn ghi Quốc hội thông qua ngày 20/11/2026 (475/477 đại biểu tán thành). Một nguồn ghi ngày 08/12/2026, có thể là ngày khác của luật. Mức cũ 3 tỷ đồng của ngưỡng doanh thu chỉ có ở một số nguồn."
+       "text": "Nhiều nguồn ghi Quốc hội thông qua ngày 20/11/2026, một nguồn ghi ngày 08/12/2026 (bài dùng ngày 20/11 và chưa kiểm chứng ngày còn lại). Mức cũ 3 tỷ đồng của ngưỡng doanh thu chỉ có ở một số nguồn, và chưa rõ mức cũ đó áp dụng cho việc gì."
       }
      ]
     }
@@ -102,7 +102,7 @@
      "type": "callout",
      "kind": "info",
      "title": "Nói ngắn gọn:",
-     "text": "(1) Doanh nghiệp nhỏ và vừa được miễn thuế thu nhập doanh nghiệp (TNDN) trong 3 năm, kể từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu. (2) Doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng được chọn một trong hai cách tính thuế TNDN: tính theo thu nhập tính thuế, hoặc theo tỷ lệ phần trăm trên doanh thu. Thuế TNDN là thuế đánh trên lợi nhuận của doanh nghiệp."
+     "text": "(1) Doanh nghiệp nhỏ và vừa được miễn thuế thu nhập doanh nghiệp (TNDN) trong 3 năm, kể từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu. (2) Doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng được chọn một trong hai cách tính thuế TNDN: tính theo thu nhập tính thuế, hoặc theo tỷ lệ phần trăm trên doanh thu. Thuế TNDN là thuế đánh trên thu nhập tính thuế của doanh nghiệp, tức phần còn lại sau khi lấy doanh thu trừ các chi phí được trừ và các khoản thu nhập được miễn. Hai cách tính: cách 1 tính trên thu nhập tính thuế; cách 2 tính bằng một tỷ lệ phần trăm trên doanh thu (tỷ lệ do Chính phủ quy định, hiện chưa có)."
     },
     {
      "type": "cards",
@@ -110,17 +110,17 @@
       {
        "icon": "building",
        "title": "Miễn thuế TNDN 3 năm",
-       "text": "Áp dụng cho doanh nghiệp nhỏ và vừa, tính từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu (khoản 14b Điều 4 Luật Thuế TNDN, do luật mới bổ sung)."
+       "text": "Áp dụng cho doanh nghiệp nhỏ và vừa, tính từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu (theo tổng hợp của các nguồn, số khoản và điều chưa đối chiếu toàn văn)."
       },
       {
        "icon": "chart",
        "title": "Ngưỡng 10 tỷ để chọn cách tính thuế",
-       "text": "Doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng được chọn cách tính thuế, áp dụng từ kỳ tính thuế năm 2027. Chính phủ được giao điều chỉnh mức doanh thu này theo từng thời kỳ."
+       "text": "Doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng được chọn cách tính thuế, áp dụng từ kỳ tính thuế năm 2027. Bài chưa nói rõ doanh thu gồm những khoản nào. Chính phủ được giao điều chỉnh mức doanh thu này theo từng thời kỳ nên ngưỡng có thể thay đổi sau này."
       },
       {
        "icon": "users",
        "title": "Ưu đãi lao động khuyết tật, dân tộc thiểu số",
-       "text": "Doanh nghiệp được giảm thuế TNDN bằng số tiền chi thêm cho lao động là người khuyết tật hoặc người dân tộc thiểu số (khoản 2 Điều 15)."
+       "text": "Nếu doanh nghiệp chi thêm cho lao động là người khuyết tật hoặc người dân tộc thiểu số, có thể được giảm thuế TNDN bằng số tiền chi thêm đó. Cách tính chi tiết chưa rõ."
       }
      ]
     }
@@ -154,7 +154,7 @@
       {
        "when": "20/11/2026",
        "title": "Quốc hội thông qua",
-       "text": "Luật số 33/2026/QH16 được thông qua với 475/477 đại biểu tán thành (95,19%)."
+       "text": "Luật số 33/2026/QH16 được thông qua: 475 trên 477 đại biểu tham gia biểu quyết tán thành, chiếm 95,19% tổng số đại biểu Quốc hội (theo báo cáo của các nguồn)."
       },
       {
        "when": "01/01/2027",
@@ -164,7 +164,7 @@
       {
        "when": "Kỳ tính thuế 2027",
        "title": "Ngưỡng 10 tỷ đồng",
-       "text": "Doanh nghiệp doanh thu tối đa 10 tỷ đồng mỗi năm được chọn cách tính thuế."
+       "text": "Doanh nghiệp có doanh thu năm không quá 10 tỷ đồng được chọn một trong hai cách tính thuế."
       },
       {
        "when": "3 năm đầu",
@@ -179,7 +179,7 @@
    "id": "vi-du",
    "eyebrow": "Ví dụ",
    "title": "Ví dụ: miễn thuế TNDN 3 năm tiết kiệm bao nhiêu?",
-   "intro": "Ví dụ tự tính để dễ hình dung, không phải số liệu của khách hàng nào. Giả định công ty nhỏ thuộc diện được miễn, thuế suất TNDN 20%, lợi nhuận tính thuế 400 triệu đồng mỗi năm và không đổi.",
+   "intro": "Ví dụ tự tính để dễ hình dung, không phải số liệu của khách hàng nào. Giả định công ty nhỏ thuộc diện được miễn, và để minh họa dùng thuế suất TNDN 20% (không phải khẳng định đây là mức áp dụng chung), thu nhập tính thuế 400 triệu đồng mỗi năm và không đổi.",
    "blocks": [
     {
      "type": "table",
@@ -189,7 +189,7 @@
      ],
      "rows": [
       [
-       "Lợi nhuận tính thuế mỗi năm",
+       "Thu nhập tính thuế mỗi năm",
        "400.000.000 đồng"
       ],
       [
@@ -201,7 +201,7 @@
        "240.000.000 đồng"
       ],
       [
-       "Số tiền tiết kiệm nếu được miễn 3 năm",
+       "Số tiền tiết kiệm nếu (giả định) được miễn 3 năm",
        "240.000.000 đồng"
       ]
      ]
@@ -228,11 +228,11 @@
    "id": "viec-can-lam",
    "eyebrow": "Việc cần làm",
    "title": "Doanh nghiệp cần làm gì khi áp dụng Luật 33/2026/QH16?",
-   "intro": "Luật mới có hiệu lực sau gần ba tuần nữa. Kế toán nên chuẩn bị ngay các việc dưới đây, trước khi có nghị định hướng dẫn.",
+   "intro": "Luật có hiệu lực sau khoảng ba tuần nữa. Ba việc đầu làm được ngay. Việc tính thử cách 2 phải chờ có tỷ lệ phần trăm trên doanh thu.",
    "blocks": [
     {
      "type": "svg_steps",
-     "alt": "4 bước chuẩn bị khi áp dụng Luật 33/2026/QH16: xác định doanh nghiệp nhỏ và vừa, kiểm tra doanh thu 2027, tính thử hai cách tính thuế, theo dõi nghị định hướng dẫn",
+     "alt": "4 bước chuẩn bị khi áp dụng Luật 33/2026/QH16: xác định doanh nghiệp nhỏ và vừa, kiểm tra doanh thu 2027, chuẩn bị số liệu tính thử hai cách (cách 2 chờ có tỷ lệ), theo dõi nghị định hướng dẫn",
      "items": [
       {
        "title": "Xác định có thuộc doanh nghiệp nhỏ và vừa"
@@ -241,7 +241,7 @@
        "title": "Kiểm tra doanh thu năm 2027 có dưới 10 tỷ"
       },
       {
-       "title": "Tính thử hai cách tính thuế"
+       "title": "Chuẩn bị số liệu tính thử 2 cách"
       },
       {
        "title": "Theo dõi nghị định hướng dẫn"
@@ -253,7 +253,7 @@
      "items": [
       "Xác định ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu của công ty, vì luật tính 3 năm từ ngày này",
       "Rà tổng doanh thu năm 2026 và dự kiến năm 2027 xem có không quá 10 tỷ đồng",
-      "Chuẩn bị số liệu để tính thử thuế TNDN theo hai cách khi có tỷ lệ phần trăm trên doanh thu: theo thu nhập tính thuế và theo doanh thu",
+      "Chuẩn bị số liệu (thu nhập tính thuế và doanh thu) để tính thử thuế TNDN theo hai cách. Cách 2 chỉ tính được khi Chính phủ công bố tỷ lệ phần trăm trên doanh thu",
       "Chưa vội đưa khoản miễn thuế vào dự toán khi chưa rõ tiêu chí doanh nghiệp nhỏ và vừa",
       "Theo dõi nghị định và thông tư hướng dẫn trên cổng thông tin của Chính phủ và Bộ Tài chính, rồi hỏi cơ quan thuế hoặc kế toán về trường hợp của mình"
      ]
@@ -264,7 +264,7 @@
    "id": "khac",
    "eyebrow": "Điểm khác",
    "title": "Các thay đổi khác trong luật",
-   "intro": "Luật còn sửa nhiều điểm ít liên quan trực tiếp đến phần lớn doanh nghiệp. Các điểm dưới đây theo tổng hợp của các nguồn, chưa đối chiếu toàn văn.",
+   "intro": "Luật này còn sửa Luật Thuế thu nhập cá nhân và Luật Thuế sử dụng đất phi nông nghiệp, phần lớn không ảnh hưởng trực tiếp đến thuế TNDN của công ty. Vài điểm khác dưới đây theo tổng hợp của các nguồn, chưa đối chiếu toàn văn nên bài chưa đi vào chi tiết.",
    "blocks": [
     {
      "type": "cards",
@@ -272,17 +272,17 @@
       {
        "icon": "building",
        "title": "Ưu đãi dự án đầu tư mới",
-       "text": "Theo một nguồn, ưu đãi theo diện dự án đầu tư mới không áp dụng với các trường hợp sáp nhập, hợp nhất, chia, tách, chuyển đổi chủ sở hữu hoặc loại hình doanh nghiệp (khoản 1 Điều 18)."
+       "text": "Theo một nguồn, ưu đãi dành cho dự án đầu tư mới không áp dụng khi doanh nghiệp sáp nhập, hợp nhất, chia, tách, đổi chủ sở hữu hoặc đổi loại hình doanh nghiệp."
       },
       {
        "icon": "users",
        "title": "Giáo dục và suất ăn",
-       "text": "Luật bổ sung miễn thuế cho cơ sở giáo dục công lập và cơ sở giáo dục, và theo một số nguồn có miễn thuế với thu nhập từ cung cấp suất ăn cho trường học, bệnh viện từ 01/01/2027."
+       "text": "Theo các nguồn, luật bổ sung miễn thuế cho cơ sở giáo dục công lập, và miễn thuế với thu nhập từ cung cấp suất ăn cho trường học, bệnh viện từ 01/01/2027. Chưa rõ chi tiết ai được hưởng."
       },
       {
        "icon": "chart",
        "title": "Thuế sử dụng đất phi nông nghiệp",
-       "text": "Luật cũng sửa Luật Thuế sử dụng đất phi nông nghiệp (một số tin nêu mức 0,2% với đất bỏ hoang). Bài này chưa đi sâu và chưa xác nhận chi tiết."
+       "text": "Một số tin nêu mức 0,2% với đất bỏ hoang. Bài này chưa xác nhận đất nào áp dụng và chưa đi sâu."
       }
      ]
     }
@@ -300,7 +300,7 @@
   },
   {
    "q": "Doanh thu bao nhiêu thì được chọn cách tính thuế TNDN?",
-   "a": "Doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng được chọn tính thuế theo thu nhập tính thuế hoặc theo tỷ lệ phần trăm trên doanh thu, từ kỳ tính thuế năm 2027. Tỷ lệ phần trăm do Chính phủ quy định, hiện chưa có."
+   "a": "Doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng được chọn tính thuế theo thu nhập tính thuế hoặc theo tỷ lệ phần trăm trên doanh thu, từ kỳ tính thuế năm 2027. Tỷ lệ phần trăm do Chính phủ quy định, hiện chưa có. Mức 10 tỷ đồng có thể được Chính phủ điều chỉnh sau này."
   },
   {
    "q": "Công ty đã thành lập trước năm 2027 có được miễn thuế 3 năm không?",
