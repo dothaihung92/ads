@@ -27,3 +27,4 @@ Mỗi lần chủ sửa, chê hoặc chỉnh một bài (web, clip, Facebook, qu
 | (cũ) | Mỗi clip một phong cách khác nhau | Chọn phong cách mới khác các clip trước. | Clip |
 | (cũ) | Đăng Facebook: clip kèm mô tả ngắn và link bài kêu gọi bấm xem | Đúng định dạng đó. Không tự động đăng lên group Facebook thật. | Facebook |
 | (cũ) | Bài cũ bỏ qua, chỉ xử lý bài mới; hộ kinh doanh ưu tiên thấp nhất | Không sửa bài cũ khi chưa được duyệt; ưu tiên kế toán công ty, hoàn thuế VAT, FDI. | Mọi bài |
+| 12/12/2026 | (Tự rút ra khi người đọc thử clip Luật 33) Chữ "điểm" trong lời đọc bị nghe lẫn nghĩa; không thể "tính thử" cách chưa có số liệu | Lời đọc clip dùng "thứ nhất, thứ hai", "ba việc chưa rõ", không dùng "điểm"; chỉ khuyên làm việc làm được ngay. Lời đọc khoảng 300 chữ đã dài hơn 75 giây: soạn tối đa khoảng 250 chữ cho 70 giây. | Clip |
