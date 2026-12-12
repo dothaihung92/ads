@@ -14,3 +14,5 @@
 | 12/12/2026 | mức đóng BHXH 2027 (NĐ 424/2026), bố cục so-lieu | WordPress ID 2189, slug muc-dong-bhxh-2027-quy-tai-nan-lao-dong | ĐÃ ĐĂNG 12/12/2026 (chủ duyệt bài trong phiên chính). Kiểm tra sau đăng: HTTP 200, index, canonical đúng, FAQ schema có, 2 thẻ H1 trên trang (do giao diện, đã có từ trước) | NĐ 424/2026/NĐ-CP theo Thư Viện Pháp Luật, LuatVietnam, Báo Lào Cai, Báo Tuổi Trẻ; chưa đối chiếu toàn văn; xem kiem-chung/2026-12-11-sang-lan7b-bhxh-2027.md | kiem_tra_seo 16/16; chưa chấm Rank Math | chờ làm lại | chưa đăng |
 
 | 12/12/2026 | Facebook cho bài BHXH 2027 (WP 2189) | clip-muc-dong-bhxh-2027 (69,8 giây) | ĐÃ ĐĂNG sau khi chủ duyệt clip (gõ Duyệt trên Telegram) | - | - | clip-muc-dong-bhxh-2027 | Hưng Phúc: video 1134587239382173; Group Kế Toán HCM: video 1182904944464078 |
+
+| 12/12/2026 (tối) | Luật 33/2026/QH16 (ứng viên, mục 3C) | không viết | DỪNG, chờ chủ: mâu thuẫn ngày thông qua, chưa rõ tiêu chí DN nhỏ và vừa, mức cũ 3 tỷ chưa xác nhận, không đọc được toàn văn | xem kiem-chung/2026-12-12-toi.md | - | không làm | không đăng |
