@@ -12,3 +12,5 @@
 > Sửa 11/12/2026 (bài WP 2189): chủ cung cấp nội dung NĐ 424/2026 theo Thư Viện Pháp Luật: tháng 01/2027 mức cũ 0,5%; 01/02-31/12/2027 giảm còn 0,3%; từ 01/01/2028 trở lại 0,5%; do người sử dụng lao động đóng (trừ người giúp việc gia đình). Bản trước diễn đạt nhầm thành "tăng"; đã viết lại theo hướng GIẢM. Chưa đối chiếu toàn văn.
 
 | 12/12/2026 | mức đóng BHXH 2027 (NĐ 424/2026), bố cục so-lieu | WordPress ID 2189, slug muc-dong-bhxh-2027-quy-tai-nan-lao-dong | ĐÃ ĐĂNG 12/12/2026 (chủ duyệt bài trong phiên chính). Kiểm tra sau đăng: HTTP 200, index, canonical đúng, FAQ schema có, 2 thẻ H1 trên trang (do giao diện, đã có từ trước) | NĐ 424/2026/NĐ-CP theo Thư Viện Pháp Luật, LuatVietnam, Báo Lào Cai, Báo Tuổi Trẻ; chưa đối chiếu toàn văn; xem kiem-chung/2026-12-11-sang-lan7b-bhxh-2027.md | kiem_tra_seo 16/16; chưa chấm Rank Math | chờ làm lại | chưa đăng |
+
+| 12/12/2026 | Facebook cho bài BHXH 2027 (WP 2189) | clip-muc-dong-bhxh-2027 (69,8 giây) | ĐÃ ĐĂNG sau khi chủ duyệt clip (gõ Duyệt trên Telegram) | - | - | clip-muc-dong-bhxh-2027 | Hưng Phúc: video 1134587239382173; Group Kế Toán HCM: video 1182904944464078 |
