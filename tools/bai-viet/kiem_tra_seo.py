@@ -31,9 +31,9 @@ def main(spec_path, html_path, loai="huong-dan"):
     R = [
      kt(len(title) <= 60 and kw.split()[0] in title.lower(), "Title SEO ≤ 60 ký tự, có từ khóa", f"{len(title)} ký tự"),
      kt(140 <= len(desc) <= 160 and kw in desc.lower(), "Mô tả meta 140-160 ký tự, có từ khóa", f"{len(desc)} ký tự"),
-     kt(re.fullmatch(r"[a-z0-9\-]{10,75}", slug) is not None and all(w in slug for w in khong_dau(kw).split()[:3]), "Slug không dấu, có từ khóa", slug),
+     kt(re.fullmatch(r"[a-z0-9\-]{10,75}", slug) is not None and all(w in slug for w in khong_dau(" ".join(re.findall(r"\w+", kw))).split()[:3]), "Slug không dấu, có từ khóa", slug),
      kt(n >= min_words, f"Từ ≥ {min_words:,}".replace(",", "."), f"{n} từ"),
-     kt(kw in first100, "Từ khóa trong 100 từ đầu", ""),
+     kt(" ".join(re.findall(r"\w+", kw)) in first100, "Từ khóa trong 100 từ đầu", ""),
      kt(any(kw.split()[0] in h and kw.split()[-1] in h for h in h2s) or any(kw in h for h in h2s), "Có H2 chứa từ khóa", f"{len(h2s)} H2"),
      kt("<h1" not in page.lower() or bool(sp.get("hero_h1")), "Không có H1 trong nội dung (tiêu đề WP là H1)", ""),
      kt(cnt >= 3 and dens <= 1.5, "Từ khóa xuất hiện ≥ 3 lần, mật độ ≤ 1,5% (không nhồi)", f"{cnt} lần, {dens:.1f}%"),
