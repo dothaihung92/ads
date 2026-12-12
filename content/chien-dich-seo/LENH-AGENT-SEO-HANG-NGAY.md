@@ -97,14 +97,14 @@ BƯỚC 6. BÁO CÁO sau mỗi lượt: tin đã chọn, bảng kiểm chứng, 
 CHẾ ĐỘ DUYỆT: 7 ngày đầu mọi bài tin chờ chủ duyệt. Sau đó, nếu chủ bật "tự đăng" cho bài tin, agent chỉ được đăng khi bảng kiểm chứng đạt đủ điều kiện ở Bước 1; mọi trường hợp nghi ngờ vẫn dừng chờ chủ.
 
 
-## 3C. BÀI GIẢI THÍCH CHÍNH SÁCH ĐANG ÁP DỤNG (phương án B, chủ chọn 11/12/2026)
-Dùng khi lượt tin mục 3B KHÔNG có chính sách thuế hoặc BHXH mới đủ điều kiện. Thay vì bỏ trống, viết MỘT bài giải thích một chính sách đang có hiệu lực mà chính sách đó đọc được TOÀN VĂN văn bản gốc (vanban.chinhphu.vn, datafiles.chinhphu.vn, chinhphu.vn, gdt.gov.vn, mof.gov.vn, baohiemxahoi.gov.vn).
-Điều kiện BẮT BUỘC (không đủ một điều kiện thì BỎ QUA lượt, ghi nhật ký, không độn bài):
-1. Đọc được nội dung văn bản gốc (hiệu lực, đối tượng, mức, thời hạn, ngoại lệ). Chỉ có trang thông tin hoặc báo tư vấn là chưa đủ.
-2. Chủ đề chưa có bài (đối chiếu NHAT-KY.md và các bài đã đăng trên web). Mỗi chính sách chỉ viết một lần, sau đó chỉ cập nhật.
-3. Chính sách còn hiệu lực hoặc sắp có thay đổi quan trọng với doanh nghiệp (ví dụ sắp hết hạn, sắp đến mốc nộp). Nêu rõ ngày cập nhật và ngày hiệu lực.
-Cách viết như bài tin mục 3B (800 đến 1.300 từ, loại `tin` khi chạy kiem_tra_seo.py), thêm phần "việc doanh nghiệp cần làm" và "điều cần lưu ý khi sắp hết hiệu lực" nếu có. Tối đa 1 bài giải thích mỗi ngày. Quy tắc duyệt, clip, đăng giống mục 3B.
-Thứ tự ưu tiên mỗi lượt: (1) tin chính sách mới kiểm chứng được; (2) bài giải thích theo mục 3C; (3) bỏ qua. Không có chính sách nào đủ điều kiện thì bỏ qua.
+## 3C. KHÔNG CÓ TIN MỚI THÌ VIẾT BÀI HƯỚNG DẪN VỀ CHÍNH SÁCH GẦN ĐÂY (chủ chốt 11/12/2026, thay thế bản cũ)
+Dùng khi lượt tin mục 3B KHÔNG có tin chính sách thuế hoặc BHXH mới. KHÔNG bỏ trống lượt. Thay vào đó xem lại các chính sách VỪA BAN HÀNH GẦN ĐÂY và viết MỘT bài hướng dẫn dễ hiểu cho người đọc.
+1. TÌM ỨNG VIÊN: (a) chính sách ban hành trong khoảng 60 ngày gần nhất; (b) chính sách đã ban hành nhưng sắp có hiệu lực hoặc sắp đến mốc quan trọng trong 90 ngày tới (ví dụ nộp tờ khai, đổi mức đóng, hết ưu đãi); (c) chính sách đang áp dụng đang được nhiều doanh nghiệp hỏi. Ưu tiên theo mức ảnh hưởng tới công ty, doanh nghiệp FDI, kế toán, hoàn thuế VAT, BHXH của doanh nghiệp; hộ kinh doanh ưu tiên thấp nhất.
+2. CHỌN: chủ đề CHƯA có bài (đối chiếu NHAT-KY.md, TRANG-THAI-BAI.csv và các bài đã đăng trên web), mỗi chính sách chỉ viết một lần (sau đó chỉ cập nhật). Tối đa 1 bài mỗi lượt, 1 bài giải thích mỗi ngày.
+3. HIỂU THẬT RÕ (mục 0B): đối tượng, mức cũ và mức mới, tăng hay giảm, bên nào đóng hoặc làm, mốc ngày, ngoại lệ, chuyển tiếp. Cố đọc toàn văn văn bản gốc (vanban.chinhphu.vn, datafiles.chinhphu.vn, chinhphu.vn, gdt.gov.vn, mof.gov.vn, baohiemxahoi.gov.vn). Nếu không đọc được toàn văn thì VẪN được viết khi: ít nhất 2 nguồn thứ cấp có dẫn chiếu (báo, cổng pháp luật) thống nhất đủ các điểm cốt lõi và các phép tính tự kiểm tra khớp. Điểm nào các nguồn mâu thuẫn thì không đưa vào, hoặc ghi rõ "chưa xác nhận, hỏi cơ quan thuế/BHXH". Bài ghi rõ "chưa đối chiếu toàn văn" và dẫn nguồn đã đọc, KHÔNG ghi câu tự xác nhận kiểu "đã được Hưng Phúc xác nhận". Điểm mấu chốt (tăng hay giảm, ai đóng, mức cũ) mà vẫn chưa chắc thì KHÔNG viết, hỏi chủ qua Telegram.
+4. VIẾT BÀI HƯỚNG DẪN dễ hiểu theo mục 0B (như kế toán trưởng giải thích): chuyện gì thay đổi, ai bị ảnh hưởng, bao nhiêu và khi nào, ví dụ bằng tiền, doanh nghiệp cần làm gì từng bước, dễ sai ở đâu, cần hỏi ai. 800 đến 1.500 từ, loại `tin` khi chạy kiem_tra_seo.py hoặc `huong-dan` nếu thiên về hướng dẫn thao tác. Dùng bố cục theo mục 4b. Qua vòng người đọc thử mục 0D.
+5. Duyệt, clip, đăng theo mục 0C (3 bước). Khi gửi nháp qua Telegram nêu rõ: đây là bài hướng dẫn về chính sách ban hành ngày ..., có hay không đọc được toàn văn, và các điểm còn chưa chắc.
+Thứ tự mỗi lượt: (1) tin chính sách mới kiểm chứng được; (2) bài hướng dẫn về chính sách ban hành gần đây theo mục này; (3) chỉ khi không tìm được chính sách nào chưa có bài và đủ hiểu rõ thì bỏ qua lượt, ghi nhật ký lý do.
 
 ## 3D. BÀI BIỂU MẪU TẢI VỀ (thuế, BHXH, hóa đơn; chủ yêu cầu 11/12/2026)
 Mục tiêu: bài "Mẫu <tên biểu mẫu> mới nhất, tải về" để người dùng tải tệp mẫu đang còn hiệu lực và xem hướng dẫn điền. KHÔNG làm clip. Có đăng Facebook (bài ngắn kèm link, không video).
