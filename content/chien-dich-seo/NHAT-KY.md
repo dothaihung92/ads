@@ -16,3 +16,5 @@
 | 12/12/2026 | Facebook cho bài BHXH 2027 (WP 2189) | clip-muc-dong-bhxh-2027 (69,8 giây) | ĐÃ ĐĂNG sau khi chủ duyệt clip (gõ Duyệt trên Telegram) | - | - | clip-muc-dong-bhxh-2027 | Hưng Phúc: video 1134587239382173; Group Kế Toán HCM: video 1182904944464078 |
 
 | 12/12/2026 (tối) | Luật 33/2026/QH16 (ứng viên, mục 3C) | không viết | DỪNG, chờ chủ: mâu thuẫn ngày thông qua, chưa rõ tiêu chí DN nhỏ và vừa, mức cũ 3 tỷ chưa xác nhận, không đọc được toàn văn | xem kiem-chung/2026-12-12-toi.md | - | không làm | không đăng |
+
+| 12/12/2026 | Luật 33/2026/QH16 (thuế TNDN 2027), bố cục so-sanh | WordPress ID 2199, slug luat-33-2026-qh16-thue-tndn-2027 | NHÁP, chờ chủ duyệt; còn 4 điểm chưa xác nhận (tiêu chí DNNVV, DN thành lập trước 2027, tỷ lệ % trên doanh thu, ngày thông qua/mức cũ 3 tỷ) | xem kiem-chung/2026-12-12-luat-33-2026-qh16.md | kiem_tra_seo 16/16; chưa chấm Rank Math | chưa làm | chưa đăng |

@@ -12,7 +12,7 @@
   "Ngưỡng doanh thu 10 tỷ"
  ],
  "hero_steps": [
-  "Xác định có phải doanh nghiệp nhỏ và vừa",
+  "Xác định ngày cấp giấy chứng nhận",
   "Kiểm tra doanh thu năm 2027",
   "Tính thử hai cách tính thuế",
   "Theo dõi nghị định hướng dẫn"
@@ -54,16 +54,16 @@
   },
   {
    "q": "Điều gì còn chưa rõ?",
-   "a": "Tiêu chí doanh nghiệp nhỏ và vừa, doanh nghiệp đã thành lập trước 2027 có được miễn không, và tỷ lệ phần trăm trên doanh thu. Mục cuối bài nêu chi tiết."
+   "a": "Tiêu chí doanh nghiệp nhỏ và vừa, doanh nghiệp đã thành lập trước 2027 có được miễn không, và tỷ lệ phần trăm trên doanh thu. Mục \"Điều bài viết chưa xác nhận\" nêu chi tiết."
   }
  ],
- "note": "BÀI NHÁP, CÒN ĐIỂM CHƯA XÁC NHẬN. Bài tổng hợp từ các trang pháp luật và báo (nguồn nêu cuối bài), chưa đối chiếu toàn văn Luật 33/2026/QH16. Anh chị hãy xem lại văn bản trên cổng thông tin của Quốc hội hoặc Chính phủ trước khi áp dụng, và hỏi cơ quan thuế hoặc Hưng Phúc với trường hợp cụ thể.",
+ "note": "Bài còn điểm chưa xác nhận. Bài tổng hợp từ các trang pháp luật và báo (nguồn nêu cuối bài), chưa đối chiếu toàn văn Luật 33/2026/QH16. Anh chị hãy xem lại văn bản trên cổng thông tin của Quốc hội hoặc Chính phủ trước khi áp dụng, và hỏi cơ quan thuế hoặc Hưng Phúc với trường hợp cụ thể.",
  "sections": [
   {
    "id": "khong-xac-nhan",
    "eyebrow": "Cần biết trước",
    "title": "Điều bài viết chưa xác nhận về Luật 33/2026/QH16",
-   "intro": "Chúng tôi chỉ viết những điểm các nguồn thống nhất. Bốn điểm dưới đây chưa có nguồn nào nêu chắc, nên anh chị đừng coi là đã được quy định.",
+   "intro": "Bài chỉ viết những điểm có nguồn. Điểm nào chỉ một nguồn nêu hoặc các nguồn lệch nhau thì bài ghi rõ. Bốn điểm dưới đây chưa có nguồn nào nêu chắc, nên anh chị đừng coi là đã được quy định.",
    "blocks": [
     {
      "type": "cards",
@@ -136,7 +136,7 @@
      "type": "svg_beforeafter",
      "alt": "So sánh ngưỡng doanh thu được chọn cách tính thuế TNDN: mức cũ 3 tỷ đồng theo một số nguồn, từ kỳ tính thuế 2027 là 10 tỷ đồng",
      "before": {
-      "label": "Mức cũ (một số nguồn ghi)",
+      "label": "Mức cũ (một số nguồn ghi, chưa xác nhận)",
       "value": 3,
       "show": "3 tỷ"
      },
@@ -154,7 +154,7 @@
       {
        "when": "20/11/2026",
        "title": "Quốc hội thông qua",
-       "text": "Luật số 33/2026/QH16 được thông qua: 475 trên 477 đại biểu tham gia biểu quyết tán thành, chiếm 95,19% tổng số đại biểu Quốc hội (theo báo cáo của các nguồn)."
+       "text": "Luật số 33/2026/QH16 được thông qua với 475 đại biểu tán thành, chiếm 95,19% tổng số đại biểu Quốc hội (theo báo cáo của các nguồn)."
       },
       {
        "when": "01/01/2027",
@@ -228,14 +228,14 @@
    "id": "viec-can-lam",
    "eyebrow": "Việc cần làm",
    "title": "Doanh nghiệp cần làm gì khi áp dụng Luật 33/2026/QH16?",
-   "intro": "Luật có hiệu lực sau khoảng ba tuần nữa. Ba việc đầu làm được ngay. Việc tính thử cách 2 phải chờ có tỷ lệ phần trăm trên doanh thu.",
+   "intro": "Luật có hiệu lực từ 01/01/2027. Ba việc đầu làm được ngay: xác định ngày cấp giấy chứng nhận, rà doanh thu, chuẩn bị số liệu. Hai việc phải chờ hướng dẫn: tiêu chí doanh nghiệp nhỏ và vừa, và tỷ lệ phần trăm trên doanh thu của cách 2.",
    "blocks": [
     {
      "type": "svg_steps",
-     "alt": "4 bước chuẩn bị khi áp dụng Luật 33/2026/QH16: xác định doanh nghiệp nhỏ và vừa, kiểm tra doanh thu 2027, chuẩn bị số liệu tính thử hai cách (cách 2 chờ có tỷ lệ), theo dõi nghị định hướng dẫn",
+     "alt": "4 bước chuẩn bị khi áp dụng Luật 33/2026/QH16: xác định ngày cấp giấy chứng nhận đăng ký doanh nghiệp, kiểm tra doanh thu 2027, chuẩn bị số liệu tính thử hai cách (cách 2 chờ có tỷ lệ), theo dõi nghị định hướng dẫn",
      "items": [
       {
-       "title": "Xác định có thuộc doanh nghiệp nhỏ và vừa"
+       "title": "Xác định ngày cấp giấy chứng nhận"
       },
       {
        "title": "Kiểm tra doanh thu năm 2027 có dưới 10 tỷ"
