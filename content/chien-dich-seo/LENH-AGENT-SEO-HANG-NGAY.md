@@ -44,6 +44,14 @@ Sau khi viết xong và chạy kiem_tra_seo, người viết KHÔNG gửi nháp 
 6. Chỉ sửa cho dễ hiểu, không đổi sự thật. Gợi ý của người đọc thử có thể sai chuyên môn, người viết phải kiểm tra lại với văn bản/nguồn trước khi chấp nhận.
 7. Ở Bước B, cho người đọc thử đọc cả lời đọc (kịch bản) của clip trước khi dựng clip, sửa chỗ khó nghe hoặc khó hiểu.
 
+## 0E. HÌNH MINH HỌA TRONG BÀI (chủ yêu cầu 12/12/2026; bắt buộc cho mọi bài mới)
+Mỗi bài phải có ít nhất 2 hình giúp hiểu nội dung, tối đa khoảng 4. Ưu tiên theo thứ tự:
+1. TỰ VẼ BẰNG DỮ LIỆU CỦA BÀI (an toàn bản quyền, số liệu luôn đúng, hợp mọi chủ đề). gen_bai_v2.py có 3 khối hình vẽ SVG: (a) "svg_stack": thanh xếp chồng so sánh tỷ lệ, ví dụ tổng mức đóng của người lao động và doanh nghiệp (rows: label, segments [value, c: a|a2|dk|mu, show], total; legend); (b) "svg_beforeafter": hai cột TRƯỚC và SAU kèm nhãn chênh lệch (before, after, delta); (c) "svg_steps": các bước làm 1, 2, 3 nối nhau (items: title). Mỗi khối bắt buộc có "alt" mô tả đầy đủ ý nghĩa hình (người khiếm thị và Google đọc được) và có thể có "caption". Ví dụ cho bài NĐ 424: tools/bai-viet/mau/muc-dong-quy-tnld-2027-v3-hinh.json. Chọn loại hình theo nội dung: so sánh mức giảm hoặc tăng dùng svg_beforeafter; cơ cấu tỷ lệ dùng svg_stack; quy trình hoặc việc cần làm dùng svg_steps; mốc thời gian dùng khối timeline.
+2. ẢNH CÓ SẴN CỦA HƯNG PHÚC trong thư viện WordPress (văn phòng, nhân sự, làm việc thật): dùng khối "photo" có alt chứa từ khóa. Không bịa ảnh là của khách hàng.
+3. ẢNH MINH HỌA TỪ KHO ẢNH MIỄN PHÍ: chỉ dùng khi thật sự cần ảnh thực tế và chỉ từ nguồn cho phép dùng thương mại (ví dụ Pexels qua images.pexels.com). Tải về, tải lên thư viện WordPress bằng dang_wordpress.py tai-tep (nhận .jpg .jpeg .png .webp), dùng link của web mình, ghi nguồn trong NHAT-KY.md. KHÔNG lấy ảnh từ Google Images, báo chí, trang đối thủ hay trang luatvietnam, thuvienphapluat. KHÔNG dùng ảnh người thật rồi gán là khách hàng hay chuyên gia của Hưng Phúc.
+4. Không dùng ảnh chứa chữ sai chính tả, số liệu khác bài, hay hình chung chung không liên quan. Số liệu trong hình phải khớp từng chữ với bài và được kiểm tra trong vòng người đọc thử (mục 0D); gửi nháp qua Telegram phải liệt kê các hình đã dùng và loại hình.
+5. Clip (Bước B) dùng lại đúng các hình vẽ và số liệu này để nhất quán.
+
 ## 1. GIAI ĐOẠN 0: KIỂM TOÁN (tuần 1, làm một lần, xuất BAO-CAO-AUDIT.md)
 a) KỸ THUẬT: tình trạng lập chỉ mục (Search Console: 521 trang chưa lập chỉ mục, nêu nguyên nhân theo nhóm và cách xử lý), sitemap, robots, canonical, trang trùng/thin, tốc độ di động (Core Web Vitals), lỗi 404/chuyển hướng, schema (Organization, LocalBusiness, FAQ, Article, Breadcrumb), thẻ H1/H2, ảnh quá nặng.
 b) NỘI DUNG: bảng kiểm kê toàn bộ bài hiện có (URL, từ khóa chính, số từ, ngày cập nhật, truy cập, vị trí). Phát hiện bài trùng từ khóa (cạnh tranh nội bộ), bài mỏng cần gộp hoặc nâng cấp.

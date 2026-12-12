@@ -66,7 +66,7 @@ def main():
     a = ap.parse_args(); auth()
     if a.lenh == "tai-tep":
         ext = os.path.splitext(a.tep)[1].lower()
-        if ext not in (".docx", ".doc", ".pdf", ".xlsx", ".xls", ".rtf"): sys.exit("Chỉ tải lên .docx .doc .pdf .xlsx .xls .rtf (không tệp có macro).")
+        if ext not in (".docx", ".doc", ".pdf", ".xlsx", ".xls", ".rtf", ".jpg", ".jpeg", ".png", ".webp"): sys.exit("Chỉ tải lên .docx .doc .pdf .xlsx .xls .rtf .jpg .jpeg .png .webp (không tệp có macro, không .svg).")
         data = open(a.tep, "rb").read()
         if len(data) > 15 * 1024 * 1024: sys.exit("Tệp quá 15MB.")
         h = dict(HDR); h["Content-Disposition"] = 'attachment; filename="%s"' % os.path.basename(a.tep); h["Content-Type"] = "application/octet-stream"

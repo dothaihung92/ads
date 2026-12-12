@@ -9,6 +9,55 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_article import ICONS
 ICONS.setdefault("download", '<path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 21h14"/>')
 
+
+def _wrap(t, n):
+    out, cur = [], ""
+    for w in str(t).split():
+        if len(cur) + len(w) + 1 > n and cur: out.append(cur); cur = w
+        else: cur = (cur + " " + w).strip()
+    if cur: out.append(cur)
+    return out or [""]
+def _esc(t): return _h.escape(str(t), quote=True)
+_COL = {"a": "var(--a)", "a2": "var(--a2)", "dk": "var(--dk)", "mu": "var(--mu)"}
+
+def svg_block(t, b):
+    alt = _esc(b.get("alt", b.get("title", "Hình minh họa")))
+    cap = '<figcaption class="mu" style="font-size:14px;margin-top:6px">%s</figcaption>' % _esc(b["caption"]) if b.get("caption") else ""
+    if t == "svg_stack":
+        rows = b["rows"]; mx = max(sum(sg["value"] for sg in r["segments"]) for r in rows); W = 720; L = 150; bw = W - L - 90; rh = 58; H = 24 + rh * len(rows) + 26 * (1 if b.get("legend") else 0)
+        g = ""
+        for i, r in enumerate(rows):
+            y = 14 + i * rh; x = L; g += '<text x="%d" y="%d" text-anchor="end" style="fill:var(--ink);font-size:15px;font-weight:700">%s</text>' % (L - 12, y + 26, _esc(r["label"]))
+            for sg in r["segments"]:
+                w = max(6, bw * sg["value"] / mx); g += '<rect x="%.1f" y="%d" width="%.1f" height="38" rx="5" style="fill:%s"/>' % (x, y + 4, w, _COL.get(sg.get("c", "a"), "var(--a)"))
+                if w > 56: g += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:#fff;font-size:14px;font-weight:700">%s</text>' % (x + w / 2, y + 28, _esc(sg.get("show", sg["value"])))
+                x += w
+            if r.get("total"): g += '<text x="%.1f" y="%d" style="fill:var(--ink);font-size:16px;font-weight:800">%s</text>' % (x + 8, y + 29, _esc(r["total"]))
+        if b.get("legend"):
+            lx = L
+            for sg in b["legend"]:
+                g += '<rect x="%d" y="%d" width="14" height="14" rx="3" style="fill:%s"/><text x="%d" y="%d" style="fill:var(--tx);font-size:13px">%s</text>' % (lx, H - 18, _COL.get(sg["c"], "var(--a)"), lx + 20, H - 6, _esc(sg["name"])); lx += 40 + 8 * len(sg["name"])
+        return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
+    if t == "svg_beforeafter":
+        W, H = 560, 330; B, A = b["before"], b["after"]; mx = max(B["value"], A["value"]); base = 270; top = 70
+        hb = (base - top) * B["value"] / mx; ha = (base - top) * A["value"] / mx
+        g = '<line x1="30" y1="%d" x2="%d" y2="%d" style="stroke:var(--ln);stroke-width:2"/>' % (base, W - 30, base)
+        g += '<rect x="90" y="%.1f" width="160" height="%.1f" rx="6" style="fill:var(--mu)"/><rect x="310" y="%.1f" width="160" height="%.1f" rx="6" style="fill:var(--a)"/>' % (base - hb, hb, base - ha, ha)
+        g += '<text x="170" y="%.1f" text-anchor="middle" style="fill:var(--ink);font-size:24px;font-weight:800">%s</text><text x="390" y="%.1f" text-anchor="middle" style="fill:var(--ink);font-size:24px;font-weight:800">%s</text>' % (base - hb - 10, _esc(B.get("show", B["value"])), base - ha - 10, _esc(A.get("show", A["value"])))
+        for cx, d in ((170, B), (390, A)):
+            for k, ln in enumerate(_wrap(d["label"], 22)[:2]): g += '<text x="%d" y="%d" text-anchor="middle" style="fill:var(--tx);font-size:14px">%s</text>' % (cx, base + 22 + k * 18, _esc(ln))
+        if b.get("delta"): g += '<g><rect x="215" y="14" width="130" height="34" rx="17" style="fill:var(--a2)"/><text x="280" y="37" text-anchor="middle" style="fill:#fff;font-size:15px;font-weight:800">%s</text></g>' % _esc(b["delta"])
+        return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
+    if t == "svg_steps":
+        it = b["items"]; n = len(it); W = 720; step = (W - 80) / max(1, n - 1) if n > 1 else 0; g = '<line x1="40" y1="46" x2="%d" y2="46" style="stroke:var(--ln);stroke-width:4;stroke-dasharray:8 6"/>' % (W - 40); H = 150
+        for i, x in enumerate(it):
+            cx = 40 + i * step if n > 1 else W / 2
+            g += '<circle cx="%.1f" cy="46" r="26" style="fill:var(--a)"/><text x="%.1f" y="54" text-anchor="middle" style="fill:#fff;font-size:22px;font-weight:800">%d</text>' % (cx, cx, i + 1)
+            lines = _wrap(x["title"], max(10, int(step / 9))) [:3]
+            for k, ln in enumerate(lines): g += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-weight:700">%s</text>' % (cx, 96 + k * 18, _esc(ln))
+        return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
+    return ""
+
 def svg(n, s=24): return '<svg width="%d" height="%d" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>' % (s, s, ICONS.get(n, ICONS["check"]))
 GF = "https://fonts.googleapis.com/css2?family=%s&display=swap"
 PRESETS = {
@@ -87,6 +136,7 @@ def render(spec, bo_cuc=None):
         if t == "download":
             meta = " · ".join(x for x in [b.get("format", ""), b.get("size", ""), b.get("ban", "")] if x)
             return '<div class="card" style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;border:2px solid var(--a)"><div style="flex:1 1 260px;min-width:0"><div style="font-family:%s;font-size:20px;font-weight:700;color:var(--ink);line-height:1.3">%s</div><p class="mu" style="margin:6px 0 0;font-size:14px">%s</p></div><a href="%s" download rel="noopener" style="flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;background:var(--a);color:#fff;font-weight:700;font-size:17px;padding:14px 24px;border-radius:var(--r);text-decoration:none">%s Tải mẫu về</a></div>' % (P["head"], b["title"], meta, b["url"], svg("download", 22))
+        if t in ("svg_stack", "svg_beforeafter", "svg_steps"): return svg_block(t, b)
         if t == "quote": return '<blockquote style="margin:10px 0 0;padding:6px 0 6px 22px;border-left:6px solid var(--a);font-family:%s;font-size:clamp(22px,3vw,32px);line-height:1.3;color:var(--ink)">%s</blockquote>' % (P["head"], b["text"])
         if t == "flow": return '<div style="display:flex;flex-wrap:wrap;align-items:stretch;gap:10px">%s</div>' % '<span style="align-self:center;color:var(--a);font-size:24px">&#8594;</span>'.join('<div class="card" style="flex:1 1 150px;text-align:center;padding:16px"><b style="color:var(--ink)">%s</b><div class="mu" style="font-size:14.5px;margin-top:4px">%s</div></div>' % (x["title"], x.get("text", "")) for x in b["items"])
         if t == "bignum": return '<div class="card" style="text-align:center;padding:30px"><div style="font-family:%s;font-size:clamp(56px,9vw,110px);font-weight:800;color:var(--a);line-height:1">%s</div><div style="font-size:20px;color:var(--ink);font-weight:700">%s</div><p class="mu" style="margin:6px 0 0">%s</p></div>' % (P["head"], b["big"], b["label"], b.get("text", ""))
