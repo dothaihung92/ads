@@ -2,7 +2,7 @@
 """Dựng index.html (phong cách bảng điện tử LED nền tối) từ assets/timings.json. Chạy: python3 build.py"""
 import json
 TJ=json.load(open("assets/timings.json")); TM=TJ["doan"]; N=len(TM)
-LEAD=.30; OVER=.45; TAIL=.9
+LEAD=.30; OVER=.45; TAIL=.6
 SP=[x["start"] for x in TM]; LN=[x["len"] for x in TM]
 S=[0.0]+[SP[i]-LEAD for i in range(1,N)]
 T=SP[-1]+LN[-1]+TAIL
@@ -19,39 +19,26 @@ X.append(sc(2,f'''<div class="pad"><div class="led r2">THỨ NHẤT · MIỄN TH
 <div class="tlw r2"><div class="tlb s0">Được cấp giấy chứng nhận đăng ký doanh nghiệp lần đầu</div>
 <div class="yrs"><div class="yr">NĂM 1<br><b>MIỄN</b></div><div class="yr">NĂM 2<br><b>MIỄN</b></div><div class="yr">NĂM 3<br><b>MIỄN</b></div></div></div></div>'''))
 X.append(sc(3,f'''<div class="pad"><div class="led r3">THỨ HAI · CHỌN CÁCH TÍNH THUẾ</div>
-<div class="panel r3"><div class="k">DOANH THU NĂM KHÔNG QUÁ</div><div class="v big">10 TỶ ĐỒNG</div><div class="k2">Áp dụng từ kỳ tính thuế năm 2027</div></div>
-<div class="two r3"><div class="opt"><div class="oh cy">CÁCH 1</div><div class="ob">Tính trên<br><b>thu nhập tính thuế</b></div></div>
-<div class="opt dash"><div class="oh am">CÁCH 2</div><div class="ob">Tính theo <b>tỷ lệ phần trăm trên doanh thu</b></div><div class="ow">Chính phủ quy định, hiện chưa có</div></div></div></div>'''))
-# 4 bars
-svg=f'''<svg viewBox="0 0 920 620" class="svg">
-<line x1="30" y1="520" x2="890" y2="520" stroke="{MU}" stroke-width="3"/>
-<rect id="b1" x="110" y="520" width="260" height="0" fill="url(#hatch)" stroke="{AM}" stroke-width="4" stroke-dasharray="14 10"/>
-<text id="l1" x="240" y="{520-3/10*430-60}" class="bl" text-anchor="middle" fill="{AM}">3 tỷ</text>
-<text id="n1" x="240" y="{520-3/10*430-22}" class="bs" text-anchor="middle" fill="{AM}">chưa xác nhận</text>
-<rect id="b2" x="550" y="520" width="260" height="0" fill="{CY}"/>
-<text id="l2" x="680" y="{520-430-22}" class="bl" text-anchor="middle" fill="{CY}">10 tỷ</text>
-<text x="240" y="565" class="bs" text-anchor="middle" fill="{TX}">Mức cũ</text><text x="240" y="600" class="bs" text-anchor="middle" fill="{MU}">theo một số nguồn</text>
-<text x="680" y="565" class="bs" text-anchor="middle" fill="{TX}">Từ năm 2027</text>
-<defs><pattern id="hatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="16" height="16" fill="{PN}"/><rect width="7" height="16" fill="{AM}" opacity=".35"/></pattern></defs></svg>'''
-X.append(sc(4,f'''<div class="pad"><div class="led r4">NGƯỠNG DOANH THU NĂM</div><div class="h r4">Mức cũ so với mức mới</div>
-<div class="card r4">{svg}</div><div class="note r4">Mức cũ 3 tỷ đồng chỉ có ở một số nguồn, chưa xác nhận.</div></div>'''))
-X.append(sc(5,f'''<div class="pad"><div class="led r5">VÍ DỤ GIẢ ĐỊNH</div><div class="h r5">Tiết kiệm bao nhiêu?</div>
-<div class="rows r5"><div class="row"><span>Thu nhập tính thuế mỗi năm</span><b class="cy">400 triệu đồng</b></div>
-<div class="row"><span>Thuế suất (giả định)</span><b class="cy">20%</b></div>
-<div class="row"><span>Thuế mỗi năm</span><b>80 triệu đồng</b></div></div>
-<div class="panel r5"><div class="k">3 NĂM TIẾT KIỆM, NẾU ĐƯỢC MIỄN</div><div class="v big gr">240 triệu đồng</div></div>
-<div class="note r5">Chỉ đúng nếu doanh nghiệp thật sự thuộc diện được miễn.</div></div>'''))
-X.append(sc(6,f'''<div class="pad"><div class="led r6 red">CÒN 3 VIỆC CHƯA RÕ</div>
-<div class="q r6"><i>1</i><div>Tiêu chí thế nào là <b>doanh nghiệp nhỏ và vừa</b></div></div>
-<div class="q r6"><i>2</i><div>Doanh nghiệp <b>thành lập trước năm 2027</b> có được miễn không</div></div>
-<div class="q r6"><i>3</i><div><b>Tỷ lệ phần trăm trên doanh thu</b> là bao nhiêu</div></div>
-<div class="cta2 r6">Hỏi cơ quan thuế hoặc kế toán trước khi áp dụng</div></div>'''))
-X.append(sc(7,f'''<div class="pad"><div class="led r7">VIỆC NÊN LÀM NGAY</div><div class="h r7">4 bước chuẩn bị</div>
-<div class="st r7"><i>1</i><div>Xem ngày được cấp giấy chứng nhận đăng ký doanh nghiệp</div></div>
-<div class="st r7"><i>2</i><div>Kiểm tra doanh thu năm có dưới 10 tỷ đồng</div></div>
-<div class="st r7"><i>3</i><div>Chuẩn bị số liệu tính thử cách 1 (cách 2 chờ có tỷ lệ)</div></div>
-<div class="st r7"><i>4</i><div>Theo dõi nghị định hướng dẫn</div></div></div>'''))
-X.append(sc(8,f'''<div class="pad c"><div class="led r8">ĐẠI LÝ THUẾ HƯNG PHÚC</div><div class="h r8">Cần hỗ trợ kế toán, quyết toán thuế?</div>
+<div class="panel r3"><div class="k">DOANH THU NĂM KHÔNG QUÁ</div><div class="v big">10 TỶ ĐỒNG</div><div class="k2">Áp dụng từ năm 2027</div></div>
+<div class="two r3"><div class="opt"><div class="oh cy">CÁCH 1</div><div class="ob"><b>Thu nhập tính thuế</b></div></div>
+<div class="opt"><div class="oh am">CÁCH 2</div><div class="ob"><b>Tỷ lệ phần trăm trên doanh thu</b></div><div class="ow">Chính phủ quy định</div></div></div></div>'''))
+svg=f'''<svg viewBox="0 0 920 640" class="svg">
+<line x1="30" y1="500" x2="890" y2="500" stroke="{MU}" stroke-width="3"/>
+<rect id="b1" x="110" y="500" width="260" height="0" fill="{RD}"/>
+<text id="l1" x="240" y="120" class="bl" text-anchor="middle" fill="{RD}">80 triệu</text>
+<text id="n1" x="240" y="160" class="bs" text-anchor="middle" fill="{RD}">mỗi năm</text>
+<rect id="b2" x="550" y="496" width="260" height="4" fill="{GR}"/>
+<text id="l2" x="680" y="466" class="bl" text-anchor="middle" fill="{GR}">0 đồng</text>
+<text x="240" y="548" class="bs" text-anchor="middle" fill="{TX}">Nếu không được miễn</text><text x="240" y="588" class="bs" text-anchor="middle" fill="{MU}">phải nộp 80 triệu đồng</text>
+<text x="680" y="548" class="bs" text-anchor="middle" fill="{TX}">Nếu được miễn</text><text x="680" y="588" class="bs" text-anchor="middle" fill="{MU}">không đồng</text></svg>'''
+X.append(sc(4,f'''<div class="pad"><div class="led r4">VÍ DỤ · CÔNG TY NHỎ THUỘC DIỆN MIỄN</div><div class="sub r4">Thu nhập tính thuế <b>400 triệu đồng</b> một năm · thuế suất <b>20%</b></div>
+<div class="card r4">{svg}</div>
+<div class="panel pp4"><div class="k">3 NĂM, NẾU ĐƯỢC MIỄN, TIẾT KIỆM</div><div class="v big gr">240 triệu đồng</div><div class="k2">80 triệu × 3 năm</div></div></div>'''))
+X.append(sc(5,f'''<div class="pad"><div class="led r5">VIỆC NÊN LÀM NGAY</div><div class="h r5">3 việc chuẩn bị</div>
+<div class="st r5"><i>1</i><div>Xem <b>ngày cấp giấy chứng nhận đăng ký doanh nghiệp</b></div></div>
+<div class="st r5"><i>2</i><div>Kiểm tra <b>doanh thu năm 2027</b> (không quá 10 tỷ đồng)</div></div>
+<div class="st r5"><i>3</i><div>Chuẩn bị <b>số liệu tính thuế</b></div></div></div>'''))
+X.append(sc(6,f'''<div class="pad c"><div class="led r8">ĐẠI LÝ THUẾ HƯNG PHÚC</div><div class="h r8">Cần hỗ trợ kế toán, quyết toán thuế?</div>
 <img class="r8 ph" src="assets/anh.jpg"/>
 <div class="panel r8"><div class="k">GỌI HOẶC NHẮN ZALO · TƯ VẤN MIỄN PHÍ</div><div class="v phone">098.688.3137</div></div>
 <div class="cta2 r8">Like và Follow kênh để nhận thêm thông tin về chính sách thuế</div></div>'''))
@@ -113,9 +100,8 @@ for(let i=0;i<N;i++){{const n=i+1,els=document.querySelectorAll('.r'+n),sec=docu
  els.forEach((e,k)=>tl.fromTo(e,{{y:34,opacity:0}},{{y:0,opacity:1,duration:.55,ease:'power2.out'}},S[i]+(i>0?.22:.12)+k*.4));
  if(i<N-1) tl.to(sec,{{opacity:0,y:-18,duration:.3,ease:'power1.in'}},S[i+1]-.12);
  if(i>0) tl.fromTo(sec,{{opacity:0}},{{opacity:1,duration:.2,ease:'power1.out'}},S[i]);}}
-tl.fromTo('#b1',{{attr:{{height:0,y:520}}}},{{attr:{{height:129,y:391}},duration:.9,ease:'power2.out'}},S[3]+1.0);
-tl.fromTo('#b2',{{attr:{{height:0,y:520}}}},{{attr:{{height:430,y:90}},duration:.9,ease:'power2.out'}},S[3]+2.6);
-['#l1','#n1'].forEach(s=>tl.fromTo(s,{{opacity:0}},{{opacity:1,duration:.3}},S[3]+1.7));tl.fromTo('#l2',{{opacity:0}},{{opacity:1,duration:.3}},S[3]+3.3);
+tl.fromTo('#b1',{{attr:{{height:0,y:500}}}},{{attr:{{height:330,y:170}},duration:.9,ease:'power2.out'}},S[3]+5.6);
+['#l1','#n1'].forEach(s=>tl.fromTo(s,{{opacity:0}},{{opacity:1,duration:.3}},S[3]+6.2));tl.fromTo('#b2',{{opacity:0}},{{opacity:1,duration:.3}},S[3]+10.6);tl.fromTo('#l2',{{opacity:0}},{{opacity:1,duration:.3}},S[3]+10.6);tl.fromTo('.pp4',{{y:34,opacity:0}},{{y:0,opacity:1,duration:.55,ease:'power2.out'}},S[3]+8.6);
 tl.to('#bar',{{width:'100%',duration:{T:.2f},ease:'none'}},0);
 window.__timelines['main']=tl;
 </script></body></html>'''
