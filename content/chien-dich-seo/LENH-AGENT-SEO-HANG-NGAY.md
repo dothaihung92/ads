@@ -52,6 +52,13 @@ Mỗi bài phải có ít nhất 2 hình giúp hiểu nội dung, tối đa kho�
 4. Không dùng ảnh chứa chữ sai chính tả, số liệu khác bài, hay hình chung chung không liên quan. Số liệu trong hình phải khớp từng chữ với bài và được kiểm tra trong vòng người đọc thử (mục 0D); gửi nháp qua Telegram phải liệt kê các hình đã dùng và loại hình.
 5. Clip (Bước B) dùng lại đúng các hình vẽ và số liệu này để nhất quán.
 
+## 0F. GHI NHỚ NHỮNG LẦN CHỦ SỬA BÀI (chủ yêu cầu 12/12/2026; bắt buộc)
+1. ĐẦU MỖI LƯỢT: đọc toàn bộ content/chien-dich-seo/BAI-HOC-TU-CHU.md và coi mỗi dòng là quy tắc bắt buộc, ngang với các mục khác của lệnh này.
+2. TRƯỚC KHI GỬI NHÁP hoặc clip: đối chiếu bài với từng dòng "Áp dụng cho" phù hợp, sửa mọi chỗ vi phạm, rồi ghi vào báo cáo "đã đối chiếu bài học: ..." (nêu 2 đến 3 bài học liên quan nhất).
+3. KHI CHỦ SỬA, CHÊ HOẶC CHỈNH bất cứ gì (bài web, clip, nội dung Facebook, cách viết, quy trình), ngay trong cùng phiên: (a) thêm một dòng vào BAI-HOC-TU-CHU.md gồm ngày, lời chủ nói (tóm tắt trung thực), quy tắc rút ra cụ thể để không lặp lại, áp dụng cho loại nào; (b) nếu lỗi mang tính hệ thống thì sửa luôn công cụ hoặc lệnh liên quan (bộ dựng, kiem_tra_seo.py, mục tương ứng của lệnh này) để lỗi không thể tái diễn; (c) commit và đẩy cùng bản sửa. Nếu lỗi là lỗi sự thật (sai mức, sai ngày), ghi thêm cách phát hiện sớm (nguồn nào, phép kiểm tra nào).
+4. Không xóa hay làm mềm dòng cũ trong BAI-HOC-TU-CHU.md. Hai dòng mâu thuẫn nhau thì giữ dòng mới hơn, ghi chú rõ và báo chủ.
+5. Người đọc thử (mục 0D) vẫn đọc như người lạ; còn người viết tự đối chiếu bài học ở bước 2.
+
 ## 1. GIAI ĐOẠN 0: KIỂM TOÁN (tuần 1, làm một lần, xuất BAO-CAO-AUDIT.md)
 a) KỸ THUẬT: tình trạng lập chỉ mục (Search Console: 521 trang chưa lập chỉ mục, nêu nguyên nhân theo nhóm và cách xử lý), sitemap, robots, canonical, trang trùng/thin, tốc độ di động (Core Web Vitals), lỗi 404/chuyển hướng, schema (Organization, LocalBusiness, FAQ, Article, Breadcrumb), thẻ H1/H2, ảnh quá nặng.
 b) NỘI DUNG: bảng kiểm kê toàn bộ bài hiện có (URL, từ khóa chính, số từ, ngày cập nhật, truy cập, vị trí). Phát hiện bài trùng từ khóa (cạnh tranh nội bộ), bài mỏng cần gộp hoặc nâng cấp.
