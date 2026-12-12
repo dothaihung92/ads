@@ -9,7 +9,22 @@ Ghi: assets/pN.wav, assets/voice.wav, assets/timings.json (thời điểm bắt 
 import sys, subprocess, json, os
 d, n = sys.argv[1], int(sys.argv[2]); gap = float(sys.argv[3]) if len(sys.argv) > 3 else 0.30
 def run(*a): subprocess.run(a, check=True, stderr=subprocess.DEVNULL)
-import re
+import re, struct, wave
+def cat_rac(src, dst):
+    """Gemini TTS thường kết thúc bằng ~0,15 giây nhiễu cường độ tối đa (xung rè) và có xung ở mẫu đầu: đây là nguồn tiếng tạch/rẹt.
+    Cắt 8ms đầu, và lùi từ cuối qua các ô 4ms cho tới khi gặp đuôi tiếng nói thật (đỉnh dưới -6 dB và khác im lặng số)."""
+    w = wave.open(src); sr = w.getframerate(); n = w.getnframes(); x = struct.unpack("<%dh" % n, w.readframes(n)); w.close()
+    win = int(sr * 0.004); lim = 32768 * 0.5
+    end = n
+    k = n
+    while k - win > win * 4:
+        seg = x[k - win:k]; pk = max(abs(q) for q in seg)
+        if pk >= lim or pk <= 2: k -= win; end = k      # nhiễu to hoặc im lặng số ở cuối: bỏ
+        else: break
+    # đuôi thật còn lại: bỏ thêm 8ms để chắc không dính mép nhiễu
+    end = max(win * 4, end - int(sr * 0.008)); start = int(sr * 0.008)
+    out = wave.open(dst, "wb"); out.setnchannels(1); out.setsampwidth(2); out.setframerate(sr); out.writeframes(struct.pack("<%dh" % (end - start), *x[start:end])); out.close()
+    print(f"  cắt rác {src}: bỏ {(n-end)/sr*1000:.0f}ms cuối, 8ms đầu")
 KEEP = 0.26  # giây: độ dài tối đa của mỗi quãng nghỉ bên trong một đoạn
 def compact(src, dst):
     """Cắt bỏ phần giữa của các quãng lặng dài hơn KEEP, giữ KEEP giây, nối lại có làm mờ 25ms."""
@@ -31,7 +46,7 @@ F = ("silenceremove=start_periods=1:start_silence=0.03:start_threshold=-45dB:det
      "loudnorm=I=-16:TP=-1.5:LRA=6,aresample=48000")
 parts, timings, t = [], [], 0.0
 for i in range(1, n + 1):
-    out = f"{d}/p{i}.wav"; compact(f"{d}/t{i}.wav", f"{d}/_c{i}.wav"); run("ffmpeg", "-y", "-i", f"{d}/_c{i}.wav", "-af", F, "-ac", "1", out)
+    out = f"{d}/p{i}.wav"; cat_rac(f"{d}/t{i}.wav", f"{d}/_r{i}.wav"); compact(f"{d}/_r{i}.wav", f"{d}/_c{i}.wav"); run("ffmpeg", "-y", "-i", f"{d}/_c{i}.wav", "-af", F, "-ac", "1", out)
     L = dur(out)
     fo = f"{d}/_f{i}.wav"   # làm mờ đuôi 150ms (cong sin) và đầu 40ms để không bị tiếng tách khi cắt
     run("ffmpeg", "-y", "-i", out, "-af", f"afade=t=in:d=0.04:curve=qsin,afade=t=out:st={L-0.15:.3f}:d=0.15:curve=qsin", fo); os.replace(fo, out)
