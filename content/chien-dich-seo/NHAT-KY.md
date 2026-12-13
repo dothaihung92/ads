@@ -28,3 +28,5 @@
 | 13/12/2026 | Sửa 5 trang dịch vụ (H1, liên kết chéo, nút gọi nhanh), dọn 171 bình luận spam | 5 trang dịch vụ chính | ĐÃ LÀM, kiểm tra đạt | xem ky-thuat/BAO-CAO-PHAN-A.md | - | - | - |
 
 | 13/12/2026 | Phân tích Search Console (giai đoạn đọc) và đề xuất gộp bài | toàn site | ĐÃ LÀM; phát hiện chuyển hướng mở /chuyen-huong/ (507 URL spam) | xem BAO-CAO-SEARCH-CONSOLE.md, GOP-BAI-TRUNG-VA-BAI-CU.md | - | - | - |
+
+| 13/12/2026 | Chủ duyệt việc 1, 3, 4 từ báo cáo Search Console | /chuyen-huong/ (đóng chuyển hướng mở), 4 bài kéo khách (khối CTA), bài hach-toan-tien-mua-xe (tiêu đề, mô tả) | ĐÃ LÀM, kiểm tra đạt | xem ky-thuat/BAO-CAO-PHAN-A.md | - | - | - |
