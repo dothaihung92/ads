@@ -1,0 +1,146 @@
+{
+ "bo_cuc": "lo-trinh",
+ "keyword": "hóa đơn điều chỉnh",
+ "title": "Hóa đơn điều chỉnh từ 01/7/2026: khi nào dùng, cách lập và ví dụ có số tiền",
+ "kicker": "Hướng dẫn hóa đơn điện tử",
+ "lead": "Hóa đơn điều chỉnh là hóa đơn điện tử người bán lập thêm để sửa phần sai trên hóa đơn đã phát hành, và từ 01/7/2026 việc xử lý hóa đơn lập sai theo Nghị định 254/2026/NĐ-CP và Thông tư 91/2026/TT-BTC (Điều 10). Bài này chỉ ra khi nào chỉ cần thông báo sai sót, khi nào chọn hóa đơn điều chỉnh hoặc hóa đơn thay thế, và hướng dẫn lập kèm hai ví dụ có số tiền. Cập nhật ngày 13/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+ "summary": "Hóa đơn điều chỉnh từ 01/7/2026 theo Nghị định 254/2026/NĐ-CP và Thông tư 91/2026/TT-BTC: sai gì thì chỉ thông báo, sai gì thì điều chỉnh hoặc thay thế, cách ghi số tăng số giảm, hai ví dụ có số tiền.",
+ "chips": ["Từ 01/7/2026", "Nghị định 254/2026/NĐ-CP", "Thông tư 91/2026, Điều 10", "Mẫu 04/SS-HĐĐT"],
+ "hero_steps": ["Xác định hóa đơn sai ở đâu", "Chọn cách xử lý", "Lập hóa đơn điều chỉnh hoặc thay thế", "Lưu hồ sơ và đối chiếu sổ sách"],
+ "hero_stats": [
+  {"big": "3 cách", "small": "Xử lý hóa đơn điện tử lập sai: chỉ thông báo, điều chỉnh hoặc thay thế, bắt buộc thay thế"},
+  {"big": "Số âm", "small": "Phần điều chỉnh giảm ghi số âm, phần tăng ghi số dương"},
+  {"big": "01/7/2026", "small": "Ngày Nghị định 254/2026/NĐ-CP và Thông tư 91/2026/TT-BTC có hiệu lực"}
+ ],
+ "image_alt": "Hóa đơn điều chỉnh: kế toán Hưng Phúc kiểm tra hóa đơn điện tử lập sai cho doanh nghiệp",
+ "quick_title": "Hiểu nhanh trong 30 giây",
+ "quick": [
+  {"q": "Hóa đơn điều chỉnh dùng khi nào?", "a": "Khi hóa đơn điện tử đã lập sai các nội dung quan trọng như mã số thuế, số lượng, đơn giá, thuế suất, tiền thuế và người bán chọn cách điều chỉnh. Hóa đơn gốc vẫn còn, hóa đơn mới ghi phần chênh lệch."},
+  {"q": "Sai tên hoặc địa chỉ người mua có phải lập hóa đơn điều chỉnh không?", "a": "Không. Nếu mã số thuế, tiền và thuế vẫn đúng thì người bán không phải lập lại hóa đơn, chỉ báo cho người mua và gửi thông báo sai sót theo Mẫu 04/SS-HĐĐT cho cơ quan thuế."},
+  {"q": "Hóa đơn từ máy tính tiền sai thì làm sao?", "a": "Phải lập hóa đơn thay thế, không được chọn hóa đơn điều chỉnh."}
+ ],
+ "note": "Thông tin tổng hợp từ Nghị định 254/2026/NĐ-CP, Thông tư 91/2026/TT-BTC và các nguồn nêu cuối bài, cập nhật ngày 13/12/2026. Mỗi hóa đơn sai một kiểu khác nhau, cần rà soát trường hợp cụ thể, liên hệ Hưng Phúc.",
+ "sections": [
+  {
+   "id": "tong-quan",
+   "eyebrow": "Quy định hiện hành",
+   "title": "Hóa đơn điều chỉnh là gì và dùng theo quy định nào từ 01/7/2026?",
+   "intro": "Nếu bạn lập hóa đơn điện tử, sớm muộn gì cũng gặp lúc hóa đơn đã phát hành mà phát hiện ghi sai. Bạn cần biết sai kiểu nào thì làm cách nào.",
+   "blocks": [
+    {"type": "callout", "kind": "info", "title": "Nói ngắn gọn:", "text": "Hóa đơn điều chỉnh là hóa đơn điện tử người bán lập thêm để sửa một phần nội dung sai của hóa đơn đã lập. Hóa đơn gốc vẫn giữ nguyên, hóa đơn mới chỉ ghi phần chênh lệch: phần tăng ghi số dương, phần giảm ghi số âm. Hóa đơn thay thế thì khác: đó là hóa đơn mới thay cho toàn bộ hóa đơn cũ. Từ 01/7/2026, cách xử lý hóa đơn lập sai căn cứ Nghị định 254/2026/NĐ-CP (thay Nghị định 123/2020/NĐ-CP) và Điều 10 Thông tư 91/2026/TT-BTC, cùng ban hành ngày 30/6/2026."},
+    {"type": "cards", "items": [
+     {"icon": "file", "title": "Chỉ thông báo", "text": "Sai thông tin không quan trọng như tên, địa chỉ người mua. Không lập lại hóa đơn, gửi thông báo Mẫu 04/SS-HĐĐT."},
+     {"icon": "edit", "title": "Điều chỉnh hoặc thay thế", "text": "Sai mã số thuế, số lượng, đơn giá, thuế suất, tiền thuế. Người bán được chọn một trong hai."},
+     {"icon": "shield", "title": "Bắt buộc thay thế", "text": "Hóa đơn từ máy tính tiền lập sai thì lập hóa đơn thay thế, không chọn điều chỉnh."}
+    ]},
+    {"type": "svg_steps", "alt": "4 bước xử lý hóa đơn điện tử lập sai: xác định chỗ sai, chọn cách xử lý, lập hóa đơn điều chỉnh hoặc thay thế, lưu hồ sơ", "items": [{"title": "Tìm chỗ sai trên hóa đơn"}, {"title": "Chọn: thông báo, điều chỉnh hay thay thế"}, {"title": "Lập hóa đơn trên hệ thống"}, {"title": "Lưu hồ sơ, đối chiếu sổ sách"}]}
+   ]
+  },
+  {
+   "id": "khi-nao",
+   "eyebrow": "Chọn đúng cách",
+   "title": "Khi nào lập hóa đơn điều chỉnh, khi nào chỉ cần thông báo sai sót?",
+   "intro": "Bảng dưới đây giúp bạn đối chiếu nhanh. Tìm dòng giống lỗi của hóa đơn bạn đang cầm.",
+   "blocks": [
+    {"type": "table", "head": ["Hóa đơn sai ở đâu", "Cách xử lý", "Ghi chú"], "rows": [
+     ["Tên hoặc địa chỉ người mua, số tiền bằng chữ (mã số thuế, tiền, thuế vẫn đúng)", "Không lập lại hóa đơn. Báo cho người mua và gửi Mẫu 04/SS-HĐĐT cho cơ quan thuế", "Sai thông tin không thuộc nhóm nội dung quan trọng"],
+     ["Mã số thuế người mua", "Chọn hóa đơn điều chỉnh hoặc hóa đơn thay thế", "Người bán được lựa chọn"],
+     ["Số lượng, đơn giá, thành tiền", "Chọn hóa đơn điều chỉnh hoặc hóa đơn thay thế", "Điều chỉnh: ghi số chênh lệch, tăng số dương, giảm số âm"],
+     ["Thuế suất, tiền thuế GTGT", "Chọn hóa đơn điều chỉnh hoặc hóa đơn thay thế", "Ghi phần chênh lệch của thuế"],
+     ["Hóa đơn từ máy tính tiền", "Bắt buộc lập hóa đơn thay thế", "Không chọn hóa đơn điều chỉnh"]
+    ]},
+    {"type": "callout", "kind": "info", "title": "Nên chọn điều chỉnh hay thay thế?", "text": "Khi sai ít chỗ và chỉ lệch một phần giá trị, cách điều chỉnh gọn hơn vì chỉ ghi phần chênh lệch. Khi sai gần như toàn bộ nội dung (ví dụ sai mã số thuế người mua và nhiều dòng hàng), lập hóa đơn thay thế cho toàn bộ hóa đơn cũ thường dễ theo dõi hơn. Đây là gợi ý thực hành của kế toán, luật cho phép người bán chọn một trong hai ở nhóm sai nội dung quan trọng."}
+   ]
+  },
+  {
+   "id": "cach-lap",
+   "eyebrow": "Các bước thực hiện",
+   "title": "Cách lập hóa đơn điều chỉnh trên hóa đơn điện tử",
+   "intro": "Các phần mềm hóa đơn điện tử đều có nút điều chỉnh, thao tác gần giống nhau. Bạn làm theo 5 bước sau.",
+   "blocks": [
+    {"type": "steps", "items": [
+     {"icon": "search", "title": "Xác định hóa đơn gốc và chỗ sai", "text": "Ghi lại số hóa đơn, ngày lập, nội dung sai và nội dung đúng. Đối chiếu với hợp đồng, phiếu giao hàng."},
+     {"icon": "user", "title": "Thống nhất với người mua", "text": "Báo cho người mua lỗi và cách sửa. Hưng Phúc khuyên hai bên lập biên bản ghi rõ lỗi và cách điều chỉnh để lưu hồ sơ."},
+     {"icon": "edit", "title": "Chọn chức năng điều chỉnh trên phần mềm", "text": "Chọn hóa đơn gốc cần điều chỉnh. Hóa đơn mới phải nêu rõ sửa cho hóa đơn nào."},
+     {"icon": "coin", "title": "Nhập phần chênh lệch", "text": "Phần điều chỉnh tăng nhập số dương, phần điều chỉnh giảm nhập số âm. Kiểm tra lại số tiền hàng, tiền thuế, tổng cộng."},
+     {"icon": "send", "title": "Ký, gửi cho người mua và lưu hồ sơ", "text": "Ký số, gửi cho người mua, lưu biên bản và hóa đơn trong hồ sơ kế toán."}
+    ]},
+    {"type": "callout", "kind": "warn", "title": "Lưu ý quan trọng:", "text": "Khi điều chỉnh các chỉ tiêu về giá trị trên hóa đơn, phần điều chỉnh tăng ghi số dương và phần điều chỉnh giảm ghi số âm (Điều 10 Thông tư 91/2026/TT-BTC). Đừng ghi số tổng mới vào hóa đơn này. Chỉ ghi phần chênh lệch so với hóa đơn gốc."}
+   ]
+  },
+  {
+   "id": "vi-du",
+   "eyebrow": "Ví dụ có số tiền",
+   "title": "Ví dụ lập hóa đơn điều chỉnh giảm và điều chỉnh tăng",
+   "intro": "Hai ví dụ dưới đây dùng thuế GTGT 10% cho dễ tính. Bạn thay bằng thuế suất thực tế của hàng hóa mình bán.",
+   "blocks": [
+    {"type": "callout", "kind": "info", "title": "Ví dụ 1. Điều chỉnh giảm do ghi sai đơn giá", "text": "Công ty bán 50 sản phẩm, hóa đơn gốc ghi đơn giá 1.000.000 đồng, nhưng giá thỏa thuận là 900.000 đồng. Hóa đơn gốc: tiền hàng 50.000.000 đồng, thuế GTGT 10% là 5.000.000 đồng, tổng 55.000.000 đồng. Đúng phải là: tiền hàng 45.000.000 đồng, thuế 4.500.000 đồng, tổng 49.500.000 đồng. Hóa đơn này ghi: tiền hàng -5.000.000 đồng, thuế -500.000 đồng, tổng -5.500.000 đồng."},
+    {"type": "svg_beforeafter", "alt": "Ví dụ hóa đơn điều chỉnh giảm: tiền hàng từ 50 triệu đồng xuống 45 triệu đồng, hóa đơn điều chỉnh ghi trừ 5 triệu đồng", "before": {"label": "Tiền hàng trên hóa đơn gốc", "value": 50, "show": "50 triệu"}, "after": {"label": "Tiền hàng đúng", "value": 45, "show": "45 triệu"}, "delta": "Điều chỉnh -5 triệu"},
+    {"type": "callout", "kind": "info", "title": "Ví dụ 2. Điều chỉnh tăng do ghi thiếu số lượng", "text": "Công ty giao 25 sản phẩm đơn giá 2.000.000 đồng nhưng hóa đơn gốc chỉ ghi 20. Hóa đơn gốc: tiền hàng 40.000.000 đồng, thuế 10% là 4.000.000 đồng, tổng 44.000.000 đồng. Đúng phải là: tiền hàng 50.000.000 đồng, thuế 5.000.000 đồng, tổng 55.000.000 đồng. Hóa đơn này ghi: số lượng +5, tiền hàng +10.000.000 đồng, thuế +1.000.000 đồng, tổng +11.000.000 đồng."},
+    {"type": "stats", "items": [
+     {"big": "-5.500.000", "small": "đồng: tổng giá trị hóa đơn ở ví dụ 1 (tiền hàng -5.000.000 và thuế -500.000)"},
+     {"big": "+11.000.000", "small": "đồng: tổng giá trị hóa đơn ở ví dụ 2 (tiền hàng +10.000.000 và thuế +1.000.000)"}
+    ]}
+   ]
+  },
+  {
+   "id": "thay-the",
+   "eyebrow": "Phân biệt",
+   "title": "Hóa đơn điều chỉnh khác hóa đơn thay thế ở điểm nào?",
+   "intro": "Nhiều bạn kế toán hay nhầm hai loại này. Nhớ một ý: điều chỉnh là sửa phần chênh lệch, thay thế là làm lại cả hóa đơn.",
+   "blocks": [
+    {"type": "table", "head": ["Tiêu chí", "Hóa đơn điều chỉnh", "Hóa đơn thay thế"], "rows": [
+     ["Nội dung ghi", "Chỉ ghi phần chênh lệch (số dương hoặc số âm)", "Ghi lại đầy đủ như một hóa đơn mới, thay cho hóa đơn cũ"],
+     ["Hóa đơn gốc", "Vẫn còn, được sửa bằng hóa đơn điều chỉnh", "Được thay thế bằng hóa đơn mới"],
+     ["Dùng khi", "Sai một phần giá trị, người bán chọn điều chỉnh", "Sai nhiều nội dung hoặc người bán chọn làm lại cả hóa đơn"],
+     ["Hóa đơn máy tính tiền sai", "Không được chọn", "Bắt buộc"]
+    ]},
+    {"type": "photo", "photo": {"src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg", "alt": "Hóa đơn điều chỉnh: kế toán Hưng Phúc đối chiếu hóa đơn điện tử với sổ sách", "w": 600, "h": 523}, "caption": "Kế toán Hưng Phúc đối chiếu hóa đơn với sổ sách trước khi gửi cho người mua."}
+   ]
+  },
+  {
+   "id": "luu-y",
+   "eyebrow": "Tránh sai sót",
+   "title": "Kiểm tra gì trước khi lập hóa đơn điều chỉnh?",
+   "intro": "Chỉ 2 phút kiểm tra dưới đây giúp bạn không phải điều chỉnh thêm lần nữa.",
+   "blocks": [
+    {"type": "checklist", "items": [
+     "Đã xác định đúng số, ký hiệu và ngày của hóa đơn gốc cần sửa",
+     "Đã tính phần chênh lệch cả tiền hàng lẫn tiền thuế",
+     "Phần giảm đã ghi số âm, phần tăng ghi số dương",
+     "Đã báo người mua và lưu biên bản hai bên",
+     "Hóa đơn gốc là hóa đơn máy tính tiền thì lập hóa đơn thay thế, không điều chỉnh",
+     "Đã cập nhật sổ kế toán, bảng kê hóa đơn theo hóa đơn mới lập"
+    ]}
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "Hóa đơn điều chỉnh là gì?", "a": "Là hóa đơn điện tử người bán lập thêm để sửa phần sai của một hóa đơn đã lập. Hóa đơn này ghi phần chênh lệch: tăng ghi số dương, giảm ghi số âm."},
+  {"q": "Từ 01/7/2026 hóa đơn lập sai xử lý theo văn bản nào?", "a": "Theo Nghị định 254/2026/NĐ-CP và Điều 10 Thông tư 91/2026/TT-BTC, cùng ban hành ngày 30/6/2026, có hiệu lực từ 01/7/2026. Nghị định 254/2026/NĐ-CP thay Nghị định 123/2020/NĐ-CP."},
+  {"q": "Sai tên hoặc địa chỉ người mua có phải điều chỉnh hóa đơn không?", "a": "Không. Nếu mã số thuế, tiền và thuế đều đúng thì người bán không phải lập lại hóa đơn, chỉ thông báo cho người mua và gửi Mẫu 04/SS-HĐĐT cho cơ quan thuế."},
+  {"q": "Sai mã số thuế, đơn giá hay thuế suất thì làm sao?", "a": "Người bán được chọn lập hóa đơn điều chỉnh hoặc hóa đơn thay thế."},
+  {"q": "Hóa đơn từ máy tính tiền lập sai có điều chỉnh được không?", "a": "Không. Hóa đơn từ máy tính tiền lập sai phải lập hóa đơn thay thế."},
+  {"q": "Hóa đơn điều chỉnh giảm ghi dấu như thế nào?", "a": "Phần điều chỉnh giảm ghi số âm, phần điều chỉnh tăng ghi số dương, theo Điều 10 Thông tư 91/2026/TT-BTC."}
+ ],
+ "conclusion": "Nhớ ba ý: sai thông tin không quan trọng thì chỉ thông báo, sai nội dung quan trọng thì chọn điều chỉnh hoặc thay thế, hóa đơn máy tính tiền sai thì bắt buộc thay thế. Khi sửa bằng cách điều chỉnh, chỉ ghi phần chênh lệch, giảm ghi số âm, tăng ghi số dương.",
+ "cta": {
+  "title": "Hóa đơn bị sai và chưa biết xử lý thế nào?",
+  "text": "Hưng Phúc xem hóa đơn, chọn cách xử lý phù hợp và lập hồ sơ giúp bạn. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí."
+ },
+ "seo": {
+  "focus_keyword": "hóa đơn điều chỉnh",
+  "secondary_keywords": ["hóa đơn điện tử sai sót", "hóa đơn thay thế", "Thông tư 91/2026/TT-BTC", "Mẫu 04/SS-HĐĐT"],
+  "title": "Hóa Đơn Điều Chỉnh Từ 01/7/2026: Cách Lập Và Ví Dụ",
+  "description": "Hóa đơn điều chỉnh từ 01/7/2026 theo Nghị định 254/2026: khi nào dùng, cách lập, ví dụ có số tiền, phân biệt với hóa đơn thay thế. Gọi Hưng Phúc.",
+  "slug": "hoa-don-dieu-chinh-gtgt"
+ },
+ "links": [
+  {"text": "Mẫu biên bản điều chỉnh hóa đơn", "href": "https://dailythuehungphuc.com/mau-bien-ban-dieu-chinh-hoa-don/"},
+  {"text": "Kê khai điều chỉnh thuế GTGT", "href": "https://dailythuehungphuc.com/ke-khai-dieu-chinh-gtgt/"},
+  {"text": "Biên bản thu hồi hóa đơn", "href": "https://dailythuehungphuc.com/bien-ban-thu-hoi-hoa-don/"},
+  {"text": "Dịch vụ kế toán trọn gói", "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"},
+  {"text": "Điều 10 Thông tư 91/2026/TT-BTC (LuatVietnam)", "href": "https://luatvietnam.vn/thue-phi-le-phi/dieu-10-thong-tu-91-2026-tt-btc-huong-dan-xu-ly-hoa-don-dien-tu-da-lap-nhu-the-nao-565-116026-article.html", "ext": true},
+  {"text": "Thông tư 91/2026/TT-BTC (Thư Viện Pháp Luật)", "href": "https://thuvienphapluat.vn/ma-so-thue/phap-luat-thue/da-co-thong-tu-912026ttbtc-huong-dan-ve-hoa-don-chung-tu-dien-tu-227794.html", "ext": true}
+ ]
+}
