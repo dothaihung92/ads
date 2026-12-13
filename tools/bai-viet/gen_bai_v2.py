@@ -60,6 +60,78 @@ def svg_block(t, b):
             lines = _wrap(x["title"], max(10, int(step / 9))) [:3]
             for k, ln in enumerate(lines): g += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-weight:700">%s</text>' % (cx, 96 + k * 18, _esc(ln))
         return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
+    CSS = '<style>.hpd{display:block}.hpm{display:none}@media(max-width:640px){.hpd{display:none}.hpm{display:block}}</style>'
+    def two(gd, Wd, Hd, gm, Wm, Hm):
+        return '<figure style="margin:16px 0 0">%s<svg class="hpd" viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx"><title>%s</title>%s</svg><svg class="hpm" viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx"><title>%s</title>%s</svg>%s</figure>' % (CSS, Wd, Hd, alt, Wd, alt, gd, Wm, Hm, alt, Wm, alt, gm, cap)
+    cols = ["var(--a)", "var(--a2)", "var(--dk)"]
+    if t == "svg_tree":
+        W = 720; n = len(b["items"]); gap = 14; cw = (W - gap * (n - 1)) / n; H = 330
+        g = '<rect x="%d" y="8" width="320" height="54" rx="12" style="fill:var(--dk)"/>' % (W / 2 - 160)
+        rl = _wrap(b["root"], 34)[:2]
+        for k, ln in enumerate(rl): g += '<text x="%d" y="%d" text-anchor="middle" style="fill:#fff;font-size:16px;font-weight:800">%s</text>' % (W / 2, 41 - (len(rl) - 1) * 10 + k * 20, _esc(ln))
+        for i, x in enumerate(b["items"]):
+            cx0 = i * (cw + gap); cx = cx0 + cw / 2; c = cols[i % 3]
+            g += '<path d="M%d 62 C%d 92 %.1f 92 %.1f 118" style="fill:none;stroke:%s;stroke-width:3"/>' % (W / 2, W / 2, cx, cx, c)
+            g += '<rect x="%.1f" y="118" width="%.1f" height="104" rx="12" style="fill:var(--ti);stroke:%s;stroke-width:2.5"/>' % (cx0, cw, c)
+            for k, ln in enumerate(_wrap(x["when"], max(12, int(cw / 9)))[:4]): g += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:var(--ink);font-size:14.5px;font-weight:700">%s</text>' % (cx, 146 + k * 19, _esc(ln))
+            g += '<path d="M%.1f 222 L%.1f 246" style="stroke:%s;stroke-width:3"/><polygon points="%.1f,252 %.1f,242 %.1f,242" style="fill:%s"/>' % (cx, cx, c, cx, cx - 6, cx + 6, c)
+            g += '<rect x="%.1f" y="254" width="%.1f" height="58" rx="12" style="fill:%s"/>' % (cx0, cw, c)
+            ls = _wrap(x["then"], max(12, int(cw / 9.5)))[:3]
+            for k, ln in enumerate(ls): g += '<text x="%.1f" y="%.1f" text-anchor="middle" style="fill:#fff;font-size:15px;font-weight:800">%s</text>' % (cx, 283 - (len(ls) - 1) * 9 + k * 18, _esc(ln))
+        Wm = 360; gm = '<rect x="40" y="6" width="280" height="46" rx="12" style="fill:var(--dk)"/>'
+        for k, ln in enumerate(rl): gm += '<text x="180" y="%d" text-anchor="middle" style="fill:#fff;font-size:16px;font-weight:800">%s</text>' % (34 - (len(rl) - 1) * 9 + k * 19, _esc(ln))
+        y = 64
+        for i, x in enumerate(b["items"]):
+            c = cols[i % 3]; lw = _wrap(x["when"], 34)[:3]; lt = _wrap(x["then"], 34)[:2]; hw = 20 + 20 * len(lw); ht = 16 + 20 * len(lt)
+            gm += '<path d="M180 %d L180 %d" style="stroke:%s;stroke-width:3"/>' % (y - 12, y + 6, c)
+            gm += '<rect x="6" y="%d" width="348" height="%d" rx="12" style="fill:var(--ti);stroke:%s;stroke-width:2.5"/>' % (y + 6, hw, c)
+            for k, ln in enumerate(lw): gm += '<text x="180" y="%d" text-anchor="middle" style="fill:var(--ink);font-size:15.5px;font-weight:700">%s</text>' % (y + 6 + 24 + k * 20, _esc(ln))
+            y2 = y + 6 + hw
+            gm += '<path d="M180 %d L180 %d" style="stroke:%s;stroke-width:3"/><polygon points="180,%d 174,%d 186,%d" style="fill:%s"/>' % (y2, y2 + 12, c, y2 + 18, y2 + 8, y2 + 8, c)
+            gm += '<rect x="6" y="%d" width="348" height="%d" rx="12" style="fill:%s"/>' % (y2 + 18, ht, c)
+            for k, ln in enumerate(lt): gm += '<text x="180" y="%d" text-anchor="middle" style="fill:#fff;font-size:16px;font-weight:800">%s</text>' % (y2 + 18 + 26 + k * 20 - (0 if len(lt) > 1 else 4), _esc(ln))
+            y = y2 + 18 + ht + 22
+        return two(g, W, H, gm, Wm, y - 10)
+    if t == "svg_equation":
+        it = b["items"]; n = len(it); rows_max = max(len(x["rows"]) for x in it)
+        def card(x, x0, y0, cw, rh=32, fs=14.5):
+            acc = x.get("accent"); ch = 46 + len(x["rows"]) * rh + 6; hc = "var(--a)" if acc else "var(--dk)"
+            o = '<rect x="%.1f" y="%d" width="%.1f" height="%d" rx="12" style="fill:var(--ti);stroke:%s;stroke-width:%s"/>' % (x0, y0, cw, ch, "var(--a)" if acc else "var(--ln)", "3" if acc else "1.5")
+            o += '<rect x="%.1f" y="%d" width="%.1f" height="38" rx="12" style="fill:%s"/><rect x="%.1f" y="%d" width="%.1f" height="16" style="fill:%s"/>' % (x0, y0, cw, hc, x0, y0 + 22, cw, hc)
+            o += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:#fff;font-size:%s;font-weight:800">%s</text>' % (x0 + cw / 2, y0 + 25, fs + 1, _esc(x["title"]))
+            for k, (lb, vl) in enumerate(x["rows"]):
+                y = y0 + 68 + k * rh; last = (k == len(x["rows"]) - 1) and x.get("bold_last", True)
+                o += '<text x="%.1f" y="%d" style="fill:var(--tx);font-size:%s;%s">%s</text><text x="%.1f" y="%d" text-anchor="end" style="fill:var(--ink);font-size:%s;font-weight:%s">%s</text>' % (x0 + 12, y, fs - 1, "font-weight:700;" if last else "", _esc(lb), x0 + cw - 12, y, fs, "800" if last else "600", _esc(vl))
+                if k < len(x["rows"]) - 1: o += '<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" style="stroke:var(--ln);stroke-width:1"/>' % (x0 + 10, y + 11, x0 + cw - 10, y + 11)
+            return o, ch
+        W = 720; gap = 44; cw = (W - gap * (n - 1)) / n; g = ""; chd = 0
+        for i, x in enumerate(it):
+            o, chd = card(x, i * (cw + gap), 8, cw); g += o
+            if i < n - 1:
+                ox = i * (cw + gap) + cw + gap / 2; g += '<circle cx="%.1f" cy="%d" r="18" style="fill:var(--a2)"/><text x="%.1f" y="%d" text-anchor="middle" style="fill:#fff;font-size:22px;font-weight:800">%s</text>' % (ox, 8 + chd // 2, ox, 8 + chd // 2 + 8, _esc(x.get("op", "+")))
+        Wm = 360; gm = ""; y = 6
+        for i, x in enumerate(it):
+            o, ch = card(x, 6, y, Wm - 12, 34, 16); gm += o; y += ch
+            if i < n - 1:
+                gm += '<circle cx="180" cy="%d" r="17" style="fill:var(--a2)"/><text x="180" y="%d" text-anchor="middle" style="fill:#fff;font-size:22px;font-weight:800">%s</text>' % (y + 20, y + 28, _esc(x.get("op", "+"))); y += 40
+        return two(g, W, chd + 16, gm, Wm, y + 6)
+    if t == "svg_docs":
+        def doc(x, y, lab, cls="mu", strike=False, w=120, h=150):
+            col = {"mu": "var(--mu)", "a": "var(--a)", "a2": "var(--a2)"}[cls]
+            o = '<rect x="%d" y="%d" width="%d" height="%d" rx="8" style="fill:#fff;stroke:%s;stroke-width:3"/>' % (x, y, w, h, col)
+            for k in range(4): o += '<line x1="%d" y1="%d" x2="%d" y2="%d" style="stroke:%s;stroke-width:3;opacity:.45"/>' % (x + 14, y + 40 + k * 22, x + w - 14 - (24 if k == 3 else 0), y + 40 + k * 22, col)
+            o += '<rect x="%d" y="%d" width="%d" height="16" rx="4" style="fill:%s"/>' % (x + 14, y + 12, w * 0.5, col)
+            if strike: o += '<line x1="%d" y1="%d" x2="%d" y2="%d" style="stroke:var(--a2);stroke-width:6;stroke-linecap:round"/><line x1="%d" y1="%d" x2="%d" y2="%d" style="stroke:var(--a2);stroke-width:6;stroke-linecap:round"/>' % (x + 12, y + 12, x + w - 12, y + h - 12, x + w - 12, y + 12, x + 12, y + h - 12)
+            for k, ln in enumerate(_wrap(lab, 16)[:2]): o += '<text x="%d" y="%d" text-anchor="middle" style="fill:var(--ink);font-size:15px;font-weight:700">%s</text>' % (x + w / 2, y + h + 22 + k * 18, _esc(ln))
+            return o
+        def panel(x0, S, strike, mid):
+            o = '<rect x="%d" y="0" width="350" height="300" rx="14" style="fill:var(--ti)"/><text x="%d" y="30" text-anchor="middle" style="fill:var(--a);font-size:20px;font-weight:800">%s</text>' % (x0, x0 + 175, _esc(S["title"]))
+            o += doc(x0 + 30, 52, S["doc1"], "mu", strike) + '<text x="%d" y="136" text-anchor="middle" style="fill:var(--a);font-size:36px;font-weight:800">%s</text>' % (x0 + 175, mid) + doc(x0 + 200, 52, S["doc2"], "a")
+            return o + '<text x="%d" y="274" text-anchor="middle" style="fill:var(--tx);font-size:14px">%s</text>' % (x0 + 175, _esc(S["note"]))
+        L, R = b["left"], b["right"]
+        gd = panel(0, L, False, "+") + panel(370, R, True, "&#8594;")
+        gm = panel(5, L, False, "+") + '<g transform="translate(0,310)">' + panel(5, R, True, "&#8594;") + '</g>'
+        return two(gd, 720, 300, gm, 360, 610)
     return ""
 
 def svg(n, s=24): return '<svg width="%d" height="%d" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>' % (s, s, ICONS.get(n, ICONS["check"]))
@@ -141,7 +213,7 @@ def render(spec, bo_cuc=None):
         if t == "download":
             meta = " · ".join(x for x in [b.get("format", ""), b.get("size", ""), b.get("ban", "")] if x)
             return '<div class="card" style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;border:2px solid var(--a)"><div style="flex:1 1 260px;min-width:0"><div style="font-family:%s;font-size:20px;font-weight:700;color:var(--ink);line-height:1.3">%s</div><p class="mu" style="margin:6px 0 0;font-size:14px">%s</p></div><a href="%s" download rel="noopener" style="flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;background:var(--a);color:#fff;font-weight:700;font-size:17px;padding:14px 24px;border-radius:var(--r);text-decoration:none">%s Tải mẫu về</a></div>' % (P["head"], b["title"], meta, b["url"], svg("download", 22))
-        if t in ("svg_stack", "svg_beforeafter", "svg_steps"): return svg_block(t, b)
+        if t in ("svg_stack", "svg_beforeafter", "svg_steps", "svg_tree", "svg_equation", "svg_docs"): return svg_block(t, b)
         if t == "quote": return '<blockquote style="margin:10px 0 0;padding:6px 0 6px 22px;border-left:6px solid var(--a);font-family:%s;font-size:clamp(22px,3vw,32px);line-height:1.3;color:var(--ink)">%s</blockquote>' % (P["head"], b["text"])
         if t == "flow": return '<div style="display:flex;flex-wrap:wrap;align-items:stretch;gap:10px">%s</div>' % '<span style="align-self:center;color:var(--a);font-size:24px">&#8594;</span>'.join('<div class="card" style="flex:1 1 150px;text-align:center;padding:16px"><b style="color:var(--ink)">%s</b><div class="mu" style="font-size:14.5px;margin-top:4px">%s</div></div>' % (x["title"], x.get("text", "")) for x in b["items"])
         if t == "bignum": return '<div class="card" style="text-align:center;padding:30px"><div style="font-family:%s;font-size:clamp(56px,9vw,110px);font-weight:800;color:var(--a);line-height:1">%s</div><div style="font-size:20px;color:var(--ink);font-weight:700">%s</div><p class="mu" style="margin:6px 0 0">%s</p></div>' % (P["head"], b["big"], b["label"], b.get("text", ""))

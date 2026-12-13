@@ -117,6 +117,26 @@
    "intro": "Bảng dưới đây giúp bạn đối chiếu nhanh. Tìm dòng giống lỗi của hóa đơn bạn đang cầm.",
    "blocks": [
     {
+     "type": "svg_tree",
+     "alt": "Sơ đồ chọn cách xử lý hóa đơn điện tử lập sai: sai tên hoặc địa chỉ thì chỉ thông báo, sai mã số thuế hoặc số tiền hoặc thuế thì chọn điều chỉnh hoặc thay thế, hóa đơn từ máy tính tiền thì bắt buộc thay thế",
+     "caption": "Hóa đơn sai ở đâu thì đi theo nhánh đó.",
+     "root": "Hóa đơn điện tử đã lập sai",
+     "items": [
+      {
+       "when": "Chỉ sai tên, địa chỉ người mua hoặc số tiền bằng chữ",
+       "then": "Chỉ thông báo, gửi Mẫu 04/SS-HĐĐT"
+      },
+      {
+       "when": "Sai mã số thuế, số lượng, đơn giá, thuế suất, tiền thuế",
+       "then": "Chọn điều chỉnh hoặc thay thế"
+      },
+      {
+       "when": "Hóa đơn điện tử khởi tạo từ máy tính tiền",
+       "then": "Bắt buộc lập hóa đơn thay thế"
+      }
+     ]
+    },
+    {
      "type": "table",
      "head": [
       "Hóa đơn sai ở đâu",
@@ -239,7 +259,92 @@
      "type": "callout",
      "kind": "info",
      "title": "Ví dụ 1. Điều chỉnh giảm do ghi sai đơn giá",
-     "text": "Công ty bán 50 sản phẩm, hóa đơn gốc ghi đơn giá 1.000.000 đồng, nhưng giá thỏa thuận là 900.000 đồng. Hóa đơn gốc: tiền hàng 50.000.000 đồng, thuế GTGT 10% là 5.000.000 đồng, tổng 55.000.000 đồng. Đúng phải là: tiền hàng 45.000.000 đồng, thuế 4.500.000 đồng, tổng 49.500.000 đồng. Số lượng 50 giữ nguyên, đơn giá giảm 100.000 đồng mỗi sản phẩm. Hóa đơn này ghi: tiền hàng -5.000.000 đồng, thuế -500.000 đồng, tổng -5.500.000 đồng."
+     "text": "Công ty bán 50 sản phẩm, hóa đơn gốc ghi đơn giá 1.000.000 đồng nhưng giá thỏa thuận là 900.000 đồng, thuế GTGT 10%. Số lượng 50 giữ nguyên, đơn giá giảm 100.000 đồng mỗi sản phẩm, nên tiền hàng giảm 5.000.000 đồng và thuế giảm 500.000 đồng."
+    },
+    {
+     "type": "svg_equation",
+     "alt": "Ví dụ 1: hóa đơn gốc tổng 55 triệu đồng cộng hóa đơn điều chỉnh âm 5,5 triệu đồng bằng 49,5 triệu đồng là số đúng",
+     "caption": "Ví dụ 1: tiền hàng, thuế và tổng cộng, tính bằng đồng.",
+     "items": [
+      {
+       "title": "Hóa đơn gốc (ghi sai)",
+       "rows": [
+        [
+         "Số lượng",
+         "50"
+        ],
+        [
+         "Đơn giá ghi",
+         "1.000.000"
+        ],
+        [
+         "Tiền hàng",
+         "50.000.000"
+        ],
+        [
+         "Thuế 10%",
+         "5.000.000"
+        ],
+        [
+         "Tổng cộng",
+         "55.000.000"
+        ]
+       ],
+       "op": "+"
+      },
+      {
+       "title": "Hóa đơn điều chỉnh",
+       "accent": true,
+       "rows": [
+        [
+         "Số lượng",
+         "giữ nguyên"
+        ],
+        [
+         "Đơn giá",
+         "giảm 100.000"
+        ],
+        [
+         "Tiền hàng",
+         "-5.000.000"
+        ],
+        [
+         "Thuế",
+         "-500.000"
+        ],
+        [
+         "Tổng cộng",
+         "-5.500.000"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Số đúng sau điều chỉnh",
+       "rows": [
+        [
+         "Số lượng",
+         "50"
+        ],
+        [
+         "Đơn giá",
+         "900.000"
+        ],
+        [
+         "Tiền hàng",
+         "45.000.000"
+        ],
+        [
+         "Thuế 10%",
+         "4.500.000"
+        ],
+        [
+         "Tổng cộng",
+         "49.500.000"
+        ]
+       ]
+      }
+     ]
     },
     {
      "type": "xemthem",
@@ -251,36 +356,93 @@
      ]
     },
     {
-     "type": "svg_beforeafter",
-     "alt": "Ví dụ hóa đơn điều chỉnh giảm: tiền hàng từ 50 triệu đồng xuống 45 triệu đồng, hóa đơn điều chỉnh ghi trừ 5 triệu đồng",
-     "before": {
-      "label": "Tiền hàng trên hóa đơn gốc",
-      "value": 50,
-      "show": "50 triệu"
-     },
-     "after": {
-      "label": "Tiền hàng đúng",
-      "value": 45,
-      "show": "45 triệu"
-     },
-     "delta": "Điều chỉnh -5 triệu"
-    },
-    {
      "type": "callout",
      "kind": "info",
      "title": "Ví dụ 2. Điều chỉnh tăng do ghi thiếu số lượng",
-     "text": "Công ty giao 25 sản phẩm đơn giá 2.000.000 đồng nhưng hóa đơn gốc chỉ ghi 20. Hóa đơn gốc: tiền hàng 40.000.000 đồng, thuế 10% là 4.000.000 đồng, tổng 44.000.000 đồng. Đúng phải là: tiền hàng 50.000.000 đồng, thuế 5.000.000 đồng, tổng 55.000.000 đồng. Hóa đơn này ghi: số lượng +5, tiền hàng +10.000.000 đồng, thuế +1.000.000 đồng, tổng +11.000.000 đồng."
+     "text": "Công ty giao 25 sản phẩm đơn giá 2.000.000 đồng nhưng hóa đơn gốc chỉ ghi 20, thuế GTGT 10%. Thiếu 5 sản phẩm nên tiền hàng tăng 10.000.000 đồng và thuế tăng 1.000.000 đồng."
     },
     {
-     "type": "stats",
+     "type": "svg_equation",
+     "alt": "Ví dụ 2: hóa đơn gốc tổng 44 triệu đồng cộng hóa đơn điều chỉnh dương 11 triệu đồng bằng 55 triệu đồng là số đúng",
+     "caption": "Ví dụ 2: tiền hàng, thuế và tổng cộng, tính bằng đồng.",
      "items": [
       {
-       "big": "-5.500.000",
-       "small": "đồng: tổng giá trị hóa đơn ở ví dụ 1 (tiền hàng -5.000.000 và thuế -500.000)"
+       "title": "Hóa đơn gốc (ghi thiếu)",
+       "rows": [
+        [
+         "Số lượng",
+         "20"
+        ],
+        [
+         "Đơn giá",
+         "2.000.000"
+        ],
+        [
+         "Tiền hàng",
+         "40.000.000"
+        ],
+        [
+         "Thuế 10%",
+         "4.000.000"
+        ],
+        [
+         "Tổng cộng",
+         "44.000.000"
+        ]
+       ],
+       "op": "+"
       },
       {
-       "big": "+11.000.000",
-       "small": "đồng: tổng giá trị hóa đơn ở ví dụ 2 (tiền hàng +10.000.000 và thuế +1.000.000)"
+       "title": "Hóa đơn điều chỉnh",
+       "accent": true,
+       "rows": [
+        [
+         "Số lượng",
+         "+5"
+        ],
+        [
+         "Đơn giá",
+         "không đổi"
+        ],
+        [
+         "Tiền hàng",
+         "+10.000.000"
+        ],
+        [
+         "Thuế",
+         "+1.000.000"
+        ],
+        [
+         "Tổng cộng",
+         "+11.000.000"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Số đúng sau điều chỉnh",
+       "rows": [
+        [
+         "Số lượng",
+         "25"
+        ],
+        [
+         "Đơn giá",
+         "2.000.000"
+        ],
+        [
+         "Tiền hàng",
+         "50.000.000"
+        ],
+        [
+         "Thuế 10%",
+         "5.000.000"
+        ],
+        [
+         "Tổng cộng",
+         "55.000.000"
+        ]
+       ]
       }
      ]
     },
@@ -305,6 +467,23 @@
    "title": "Hóa đơn điều chỉnh khác hóa đơn thay thế ở điểm nào?",
    "intro": "Nhiều bạn kế toán hay nhầm hai loại này. Nhớ một ý: điều chỉnh là sửa phần chênh lệch, thay thế là làm lại cả hóa đơn.",
    "blocks": [
+    {
+     "type": "svg_docs",
+     "alt": "Hóa đơn điều chỉnh giữ hóa đơn gốc và thêm một hóa đơn ghi phần chênh lệch; hóa đơn thay thế gạch bỏ hóa đơn cũ và lập hóa đơn mới thay thế",
+     "caption": "Điều chỉnh là thêm hóa đơn ghi phần chênh lệch. Thay thế là lập hóa đơn mới thay cho hóa đơn cũ.",
+     "left": {
+      "title": "Điều chỉnh",
+      "doc1": "Hóa đơn gốc (còn giữ)",
+      "doc2": "Hóa đơn điều chỉnh",
+      "note": "Chỉ ghi phần chênh lệch +/-"
+     },
+     "right": {
+      "title": "Thay thế",
+      "doc1": "Hóa đơn cũ (bị thay)",
+      "doc2": "Hóa đơn thay thế",
+      "note": "Ghi lại đầy đủ như hóa đơn mới"
+     }
+    },
     {
      "type": "table",
      "head": [
