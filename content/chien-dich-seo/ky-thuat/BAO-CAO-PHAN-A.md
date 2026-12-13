@@ -26,3 +26,11 @@ Chủ xác nhận: trụ sở 32/61 Lê Thị Hồng, Phường Gò Vấp, TP.HC
 Đã đổi "32/70 Lê Thị Hồng, Phường 17, Quận Gò Vấp" thành "32/61 Lê Thị Hồng, Phường Gò Vấp, TP.HCM" ở: widget chân trang custom_html-2 (hiện trên toàn site), nội dung các trang bang-gia-dich-vu-ke-toan-tron-goi (ID 2097), dich-vu-hoan-thue-vat (543), dich-vu-ke-toan-truong (530), gioi-thieu (20), chinh-sach-bao-mat. Quét 65 trang công khai: không còn trang nào nhắc 32/70, schema không chứa địa chỉ cũ.
 Sao lưu: truoc-khi-sua-widget-footer.json (khóa custom_html-2_dia_chi), truoc-khi-sua-dia-chi-trang.json (nội dung gốc từng trang).
 Báo cáo rà soát 5 trang dịch vụ của agent trình duyệt có 1 báo động giả: "danh sách rỗng" thực ra là menu đầu trang và khung đánh giá của giao diện, nội dung quy trình vẫn hiển thị đủ.
+
+## Cập nhật 13/12/2026: 5 việc rà soát trang dịch vụ (chủ duyệt "1, 2, 3, 4, 5")
+1. H1 trùng: đổi H1 trong nội dung thành H2 trên /dich-vu-ke-toan/ và /bang-gia-dich-vu-ke-toan-tron-goi/. Kết quả: mỗi trong 5 trang còn đúng 1 H1 (của giao diện); hình thức tiêu đề hero không đổi.
+2. Liên kết chéo: thêm khối "Dịch vụ liên quan của Hưng Phúc" ở cuối cả 5 trang, mỗi trang trỏ tới 4 trang còn lại.
+3. Nút Gọi/Zalo trên điện thoại: thêm hàng 2 nút ngay đầu nội dung (class hp-cta-nhanh, chỉ hiện dưới 850px, nằm trong dòng, không cố định). Đo ở 390x844: nút nằm ở y=109 đến 431, trước đây 924 đến 1.259 (dưới nếp gấp).
+4. Bình luận spam: 171 bình luận chờ duyệt/spam (casino, cá độ, nội dung người lớn, 0 bình luận thật) đã chuyển vào thùng rác (khôi phục được); danh sách trong binh-luan-spam-da-bo-vao-thung-rac.csv.
+5. Hai trang "mỏng" (kế toán trưởng, hoàn thuế): kiểm tra lại, hai trang đủ cấu trúc (22 và 12 đề mục, bảng giá, quy trình, FAQ); số liệu "784/883 từ" của báo cáo trước do lỗi đọc. Không viết lại; xét lại khi có dữ liệu Search Console.
+Sao lưu: truoc-khi-sua-5-trang-dich-vu.json (nội dung gốc 5 trang). Khôi phục: POST wp/v2/posts/{id} với content_raw_cu.
