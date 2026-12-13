@@ -30,3 +30,5 @@
 | 13/12/2026 | Phân tích Search Console (giai đoạn đọc) và đề xuất gộp bài | toàn site | ĐÃ LÀM; phát hiện chuyển hướng mở /chuyen-huong/ (507 URL spam) | xem BAO-CAO-SEARCH-CONSOLE.md, GOP-BAI-TRUNG-VA-BAI-CU.md | - | - | - |
 
 | 13/12/2026 | Chủ duyệt việc 1, 3, 4 từ báo cáo Search Console | /chuyen-huong/ (đóng chuyển hướng mở), 4 bài kéo khách (khối CTA), bài hach-toan-tien-mua-xe (tiêu đề, mô tả) | ĐÃ LÀM, kiểm tra đạt | xem ky-thuat/BAO-CAO-PHAN-A.md | - | - | - |
+
+| 13/12/2026 | Hóa đơn điều chỉnh (bài chính nhóm A), bố cục lo-trinh | thay nội dung WP ID 939, giữ slug hoa-don-dieu-chinh-gtgt | NHÁP, chờ chủ duyệt; căn cứ NĐ 254/2026 và TT 91/2026 Điều 10; chưa có mục kê khai vì chưa kiểm chứng đủ | xem kiem-chung/2026-12-13-hoa-don-dieu-chinh.md | kiem_tra_seo 16/16; người đọc thử vòng 1 đã sửa | chưa làm | chưa đăng |
