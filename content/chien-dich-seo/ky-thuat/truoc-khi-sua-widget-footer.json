@@ -7,5 +7,10 @@
  "custom_html-4": {
   "title": "CHI NHÁNH BÌNH THẠNH",
   "content": "<div>\r\n<i class=\"fas fa-map-marker-alt\"></i> 174/21 Điện Biên Phủ, Phường 17, Quận Bình Thạnh, Tp HCM.\r\n</div>\r\n<img src=\"https://dailythuehungphuc.com/wp-content/uploads/2021/05/thong-bao-bo-cong-thuong-1.jpg\" width=\"100%\">"
+ },
+ "custom_html-2_dia_chi": {
+  "title": "TRỤ SỞ TP. HCM",
+  "content": "<div>\n<i class=\"fas fa-map-marker-alt\"></i> 32/70 Lê Thị Hồng, Phường 17, Quận Gò Vấp, Tp HCM.\n</div>\n<div style=\"color:red;\">\n\n</div>\n<img src=\"https://dailythuehungphuc.com/wp-content/uploads/2021/05/thong-bao-bo-cong-thuong.jpg\" alt=\"Logo đã đăng ký với Bộ Công Thương (online.gov.vn)\" width=\"100%\">\n",
+  "q2w3_fixed_widget": false
  }
 }

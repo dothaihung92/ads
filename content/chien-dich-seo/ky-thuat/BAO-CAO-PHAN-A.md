@@ -20,3 +20,9 @@ Ngoại lệ chủ chốt được giữ: KHÔNG đổi AggregateRating và sche
 - Tiêu đề: đọc truoc-khi-sua-title.csv, POST rankmath/v1/updateMeta (rank_math_title) với title_cu_tren_trang (lưu ý tiêu đề cũ là tiêu đề hiển thị cuối cùng trên trang, gồm cả phần tên site tự nối).
 - Alt: PATCH wp/v2/media/{id} alt_text rỗng theo truoc-khi-sua-alt.csv.
 - Widget chân trang: POST wp/v2/widgets/custom_html-2 và custom_html-4 với nội dung trong truoc-khi-sua-widget-footer.json.
+
+## Cập nhật 13/12/2026: sửa địa chỉ trụ sở theo chủ xác nhận
+Chủ xác nhận: trụ sở 32/61 Lê Thị Hồng, Phường Gò Vấp, TP.HCM; chi nhánh Bình Thạnh 174/21 Điện Biên Phủ còn nguyên (không đổi); giữ nguyên hai mức giá 10.000.000đ/hồ sơ (hoàn thuế) và 5.000.000đ/tháng (kế toán trưởng).
+Đã đổi "32/70 Lê Thị Hồng, Phường 17, Quận Gò Vấp" thành "32/61 Lê Thị Hồng, Phường Gò Vấp, TP.HCM" ở: widget chân trang custom_html-2 (hiện trên toàn site), nội dung các trang bang-gia-dich-vu-ke-toan-tron-goi (ID 2097), dich-vu-hoan-thue-vat (543), dich-vu-ke-toan-truong (530), gioi-thieu (20), chinh-sach-bao-mat. Quét 65 trang công khai: không còn trang nào nhắc 32/70, schema không chứa địa chỉ cũ.
+Sao lưu: truoc-khi-sua-widget-footer.json (khóa custom_html-2_dia_chi), truoc-khi-sua-dia-chi-trang.json (nội dung gốc từng trang).
+Báo cáo rà soát 5 trang dịch vụ của agent trình duyệt có 1 báo động giả: "danh sách rỗng" thực ra là menu đầu trang và khung đánh giá của giao diện, nội dung quy trình vẫn hiển thị đủ.
