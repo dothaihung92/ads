@@ -26,3 +26,5 @@
 | 12/12/2026 | Sửa nền kỹ thuật Phần A + B3 | 36 tiêu đề SEO + trang chủ, 23 alt thư viện, 2 widget chân trang | ĐÃ LÀM, kiểm tra đạt; giữ nguyên AggregateRating/schema | xem ky-thuat/BAO-CAO-PHAN-A.md | - | - | - |
 
 | 13/12/2026 | Sửa 5 trang dịch vụ (H1, liên kết chéo, nút gọi nhanh), dọn 171 bình luận spam | 5 trang dịch vụ chính | ĐÃ LÀM, kiểm tra đạt | xem ky-thuat/BAO-CAO-PHAN-A.md | - | - | - |
+
+| 13/12/2026 | Phân tích Search Console (giai đoạn đọc) và đề xuất gộp bài | toàn site | ĐÃ LÀM; phát hiện chuyển hướng mở /chuyen-huong/ (507 URL spam) | xem BAO-CAO-SEARCH-CONSOLE.md, GOP-BAI-TRUNG-VA-BAI-CU.md | - | - | - |
