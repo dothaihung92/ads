@@ -32,3 +32,5 @@
 | 13/12/2026 | Chủ duyệt việc 1, 3, 4 từ báo cáo Search Console | /chuyen-huong/ (đóng chuyển hướng mở), 4 bài kéo khách (khối CTA), bài hach-toan-tien-mua-xe (tiêu đề, mô tả) | ĐÃ LÀM, kiểm tra đạt | xem ky-thuat/BAO-CAO-PHAN-A.md | - | - | - |
 
 | 13/12/2026 | Hóa đơn điều chỉnh (bài chính nhóm A), bố cục lo-trinh | thay nội dung WP ID 939, giữ slug hoa-don-dieu-chinh-gtgt | NHÁP, chờ chủ duyệt; căn cứ NĐ 254/2026 và TT 91/2026 Điều 10; chưa có mục kê khai vì chưa kiểm chứng đủ | xem kiem-chung/2026-12-13-hoa-don-dieu-chinh.md | kiem_tra_seo 16/16; người đọc thử vòng 1 đã sửa | chưa làm | chưa đăng |
+
+| 13/12/2026 | Hóa đơn điều chỉnh (WP 939) | slug hoa-don-dieu-chinh-gtgt | ĐÃ ĐĂNG 13/12/2026 sau khi chủ gõ duyệt bài; bản cũ lưu ky-thuat/truoc-khi-sua-hoa-don-dieu-chinh-939.json; chưa có mục kê khai (chưa kiểm chứng đủ) | xem kiem-chung/2026-12-13-hoa-don-dieu-chinh.md | 16/16 | chờ chủ quyết định có làm clip không | chưa đăng |
