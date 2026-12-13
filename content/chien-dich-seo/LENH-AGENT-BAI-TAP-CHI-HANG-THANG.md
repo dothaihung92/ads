@@ -14,7 +14,8 @@ Lấy chủ đề đầu tiên chưa soạn trong CHU-DE.csv. Nếu có chính s
 
 ## 3. Viết bài (văn phong tạp chí chuyên ngành)
 - Độ dài 1.200 đến 1.800 từ. Cấu trúc: Tóm tắt (3 đến 4 câu), Từ khóa, 1 Đặt vấn đề, các mục phân tích có bảng, ví dụ số liệu tự tính (kiểm tra lại từng phép tính), khuyến nghị cho kế toán (ghi rõ là kinh nghiệm thực hành, không phải quy định), Kết luận, Tài liệu tham khảo (chỉ văn bản pháp luật, không dẫn trang tư vấn), Thông tin tác giả.
-- Thông tin tác giả: để nguyên ô điền [Họ tên tác giả], [chức danh], [email tác giả]; địa chỉ, website https://dailythuehungphuc.com và điện thoại 098.688.3137 giữ như bài mẫu 2026-12. Không bịa tên người.
+- Thông tin tác giả: chỉ gồm [Họ tên tác giả], [chức danh], Đại Lý Thuế Hưng Phúc, TP. Hồ Chí Minh, [email tác giả]. KHÔNG đưa website, điện thoại, giá, lời mời dịch vụ vào bài (website và điện thoại chỉ ở email gửi tòa soạn, xin tòa soạn ghi thông tin đơn vị). Không bịa tên người.
+- Bài học từ vòng đọc thử bài mẫu 2026-12: bảng tổng hợp phải ghi "tác giả tổng hợp theo Điều ..."; tách riêng câu quy định và câu kinh nghiệm; mỗi thuật ngữ (mẫu thông báo, bảng kê, máy tính tiền) giải thích ngay lần đầu; ghi rõ phạm vi của từng mục (ví dụ kỳ kê khai chỉ nói cho trường hợp nào); mỗi ví dụ nói rõ thuộc nhóm nào; không viết "phần lớn", "nhiều" nếu không có số liệu, dùng "theo kinh nghiệm của tác giả"; nêu hóa đơn, chứng từ lập trước ngày hiệu lực xử lý thế nào nếu có nguồn, nếu không thì ghi vào mục điểm chưa kiểm chứng.
 - Quy tắc 0B và 0H áp dụng nguyên: chỉ nêu điều đã kiểm chứng (từ 2 nguồn độc lập trở lên hoặc nguyên văn). Điểm chưa chắc thì KHÔNG đưa vào bài, ghi vào mục "Điểm em chưa kiểm chứng" của báo cuối. Không dùng câu "chưa xác nhận", "theo một số nguồn" trong bài. Không khoe dịch vụ, không kêu gọi gọi điện trong thân bài.
 - Nếu trang văn bản gốc bị chặn mạng, nói rõ trong báo cuối. Không điền từ trí nhớ.
 
