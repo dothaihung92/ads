@@ -5,7 +5,7 @@ DANH SÁCH LINK (theo thứ tự ưu tiên):
 2. https://dailythuehungphuc.com/hoa-don-dieu-chinh-gtgt/ (bài cập nhật lớn, chưa gửi)
 3. https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/ (chưa gửi)
 4. https://dailythuehungphuc.com/luat-33-2026-qh16-thue-tndn-2027/ (chưa gửi)
-5. https://dailythuehungphuc.com/giam-thue-gtgt-8-nam-2026/ (đã gửi ngày 11/12/2026, lần dò trước báo URL chưa có trên Google; chỉ DÒ, không gửi lại trừ khi còn báo chưa có trên Google và đã quá 7 ngày, tức chưa đến lúc thì bỏ qua gửi)
+5. https://dailythuehungphuc.com/giam-thue-gtgt-8-nam-2026/ (đã gửi ngày 11/12/2026, chưa đủ 7 ngày: chỉ DÒ trạng thái và báo lại, KHÔNG gửi lại)
 
 CÁCH LÀM CHO TỪNG LINK:
 a) Mở Search Console, chọn đúng thuộc tính dailythuehungphuc.com. Dán URL vào ô "Kiểm tra mọi URL" ở trên cùng, đọc kết quả.
