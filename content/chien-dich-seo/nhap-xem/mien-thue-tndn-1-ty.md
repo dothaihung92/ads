@@ -1,8 +1,7 @@
-# Bản đọc nhanh: Miễn thuế TNDN doanh thu 1 tỷ từ 2026 (NHÁP, chờ duyệt bài)
-WordPress nháp ID 2226, slug mien-thue-tndn-doanh-thu-1-ty, bố cục checklist, kiem_tra_seo 16/16, người đọc thử 2 vòng (vòng 2: dễ hiểu 4/5).
-Em hiểu chính sách này như sau: (1) Đối tượng: doanh nghiệp có tổng doanh thu cả năm từ 1 tỷ đồng trở xuống; (2) Thay đổi: được miễn thuế TNDN, GIẢM từ 15% xuống 0%, nhóm trên 1 tỷ không đổi; (3) Mốc: từ 01/01/2026 (NĐ 141/2026/NĐ-CP).
+# Bản đọc nhanh: Miễn thuế TNDN doanh thu 1 tỷ (NHÁP WP 2226, đã bổ sung loại trừ công ty con/liên kết và định nghĩa doanh thu, 14/12/2026)
 
 ---
+
 Từ 01/01/2026, doanh nghiệp có tổng doanh thu cả năm từ 1 tỷ đồng trở xuống được miễn thuế thu nhập doanh nghiệp (TNDN, thuế đánh trên lợi nhuận của công ty). Đây là thay đổi theo hướng GIẢM: trước đó doanh nghiệp nhỏ có doanh thu đến 3 tỷ đồng vẫn nộp thuế 15% trên lợi nhuận. Bài này cho biết ai được miễn, miễn bao nhiêu, doanh nghiệp mới thành lập tạm nộp ra sao và kế toán cần rà soát gì.
 Hướng dẫn thuế thu nhập doanh nghiệp
 Miễn thuế TNDN doanh thu 1 tỷ từ 2026: doanh nghiệp nào được, cần làm gì
@@ -14,7 +13,7 @@ Nếu không vượt: không nộp thuế TNDN
 Nếu vượt: kê khai và quyết toán theo quy định
 Hiểu nhanh trong 30 giây
 1
-Ai được miễn thuế TNDN?Doanh nghiệp có tổng doanh thu cả năm từ 1 tỷ đồng trở xuống. Doanh thu là toàn bộ tiền bán hàng, cung cấp dịch vụ trong năm, chưa phải là lợi nhuận.
+Ai được miễn thuế TNDN?Doanh nghiệp và tổ chức thành lập theo pháp luật Việt Nam có tổng doanh thu năm từ 1 tỷ đồng trở xuống. Doanh thu gồm tiền bán hàng, cung cấp dịch vụ, doanh thu hoạt động tài chính và thu nhập khác, chưa phải là lợi nhuận. Công ty con và doanh nghiệp có quan hệ liên kết có quy định loại trừ riêng.
 2
 Thuế đổi theo chiều nào?Giảm. Trước đó doanh nghiệp có doanh thu đến 3 tỷ đồng nộp 15% trên lợi nhuận. Nay nếu doanh thu từ 1 tỷ trở xuống thì không phải nộp thuế TNDN.
 3
@@ -38,7 +37,8 @@ Từ 1 tỷ đồng trở xuống | 0% (được miễn) | Áp dụng từ 01/01
 Trên 1 tỷ đến 3 tỷ đồng | 15% | Mức thuế suất theo Luật 67/2025/QH15 | 
 Trên 3 tỷ đến 50 tỷ đồng | 17% | Mức thuế suất theo Luật 67/2025/QH15 | 
 Trên 50 tỷ đồng | 20% | Mức thuế suất thông thường | 
-Lưu ý về chữ "doanh thu": Doanh thu là tổng tiền thu được từ bán hàng và cung cấp dịch vụ, chưa trừ chi phí. Lợi nhuận là số tiền còn lại sau khi trừ chi phí; thuế TNDN bằng lợi nhuận nhân thuế suất. Ví dụ công ty bán 900 triệu đồng hàng, chi phí hết 950 triệu (tức lỗ 50 triệu) thì doanh thu vẫn là 900 triệu. Điều kiện miễn thuế dựa trên con số doanh thu này, không dựa trên lợi nhuận.
+Lưu ý về chữ "doanh thu": Doanh thu gồm tiền bán hàng và cung cấp dịch vụ (không trừ các khoản giảm trừ), doanh thu hoạt động tài chính và thu nhập khác, chưa trừ chi phí. Lợi nhuận là số tiền còn lại sau khi trừ chi phí; thuế TNDN bằng lợi nhuận nhân thuế suất. Ví dụ công ty bán 900 triệu đồng hàng, chi phí hết 950 triệu (tức lỗ 50 triệu) thì doanh thu vẫn là 900 triệu. Điều kiện miễn thuế dựa trên con số doanh thu này, không dựa trên lợi nhuận.
+Công ty con và doanh nghiệp liên kết: Quy định miễn thuế TNDN doanh thu 1 tỷ có loại trừ đối với công ty con và doanh nghiệp có quan hệ liên kết. Nếu công ty bạn nằm trong nhóm công ty mẹ, công ty con hoặc có bên liên kết, hãy nhờ kế toán rà soát riêng trước khi áp dụng miễn thuế.
 Xem thêm bài viết: Miễn thuế TNDN tính từ khi có lãi, lợi ích cho DNNVV · Luật 33/2026/QH16: miễn thuế TNDN 3 năm cho doanh nghiệp nhỏ và vừa
 Bước 3 / 5 · Ví dụ bằng tiền
 Ví dụ: công ty doanh thu 900 triệu đồng và công ty doanh thu 1,2 tỷ đồng
@@ -61,7 +61,7 @@ Xem thêm bài viết: Dịch vụ kê khai thuế ban đầu
 Bước 5 / 5 · Việc cần làm
 Kế toán cần rà soát gì để áp dụng miễn thuế TNDN đúng?
 Bốn bước và danh sách kiểm tra dưới đây giúp doanh nghiệp áp dụng miễn thuế TNDN doanh thu 1 tỷ đúng, không bỏ lỡ ưu đãi và không bị nộp thiếu khi doanh thu sát mốc 1 tỷ đồng.4 bước áp dụng miễn thuế TNDN: cộng doanh thu cả năm, so với 1 tỷ đồng, quyết định tạm nộp, quyết toán cuối năm1Cộng doanh thu cả năm2So với mốc 1 tỷ đồng3Quyết định có tạm nộpthuế theo quý không4Quyết toán và lưu hồ sơ
-Đã cộng đủ doanh thu của cả năm, gồm doanh thu bán hàng và cung cấp dịch vụ
+Đã cộng đủ doanh thu của năm, gồm doanh thu bán hàng và cung cấp dịch vụ, doanh thu hoạt động tài chính và thu nhập khác
 Đã so sánh tổng doanh thu với mốc 1 tỷ đồng, theo dõi hằng quý nếu doanh thu sát mốc
 Doanh nghiệp mới thành lập đã ước tính doanh thu cả kỳ để quyết định có tạm nộp thuế hay không
 Hóa đơn, sổ sách và báo cáo vẫn lập đầy đủ như doanh nghiệp bình thường
@@ -84,6 +84,8 @@ Doanh nghiệp mới thành lập có phải tạm nộp thuế TNDN không?
 Nếu dự kiến tổng doanh thu trong kỳ tính thuế không quá 1 tỷ đồng thì không phải tạm nộp. Cuối kỳ nếu doanh thu thực tế vượt 1 tỷ thì quyết toán theo quy định và không bị tính tiền chậm nộp.
 Được miễn thuế TNDN có phải nộp báo cáo thuế không?
 Có. Miễn thuế chỉ là không phải nộp tiền thuế TNDN. Doanh nghiệp vẫn lập sổ sách, hóa đơn và nộp các tờ khai, báo cáo theo quy định.
+Công ty con có được miễn thuế TNDN khi doanh thu dưới 1 tỷ không?
+Quy định có loại trừ công ty con và doanh nghiệp có quan hệ liên kết. Doanh nghiệp thuộc nhóm này cần kế toán rà soát riêng, không tự áp dụng miễn thuế chỉ vì doanh thu từ 1 tỷ đồng trở xuống.
 Tìm hiểu thêm
 Giảm 30% thuế thu nhập doanh nghiệp nhỏDịch vụ quyết toán thuếDịch vụ kế toán trọn góiThuế suất thuế TNDN theo Luật 67/2025/QH15 (trang luatvietnam.vn) ↗Nghị định 141/2026/NĐ-CP: nâng mức miễn thuế lên 1 tỷ đồng (trang thue.man.net.vn) ↗
 Tóm lại
