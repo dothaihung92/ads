@@ -44,3 +44,5 @@
 | 14/12/2026 | Miễn thuế TNDN doanh thu 1 tỷ (WP 2226) | slug mien-thue-tndn-doanh-thu-1-ty | ĐÃ ĐĂNG 14/12/2026 sau khi chủ gõ duyệt bài; sau đăng HTTP 200, canonical đúng, 1 H1, FAQ schema có | xem kiem-chung/2026-12-14-sang.md | 16/16 | clip-mien-thue-tndn-1-ty 78,8 giây, chờ duyệt clip | chưa đăng |
 
 | 14/12/2026 | Facebook cho bài Miễn thuế TNDN doanh thu 1 tỷ (WP 2226) | clip-mien-thue-tndn-1-ty (78,8 giây) | ĐÃ ĐĂNG sau khi chủ gõ duyệt clip | - | - | clip-mien-thue-tndn-1-ty | Hưng Phúc: video 1163481446042054; Group Kế Toán HCM: video 1171313475370040 |
+
+| 14/12/2026 (tối) | Lương tối thiểu vùng 2027 (NĐ 399/2026/NĐ-CP, mục 3C; không có tin mới trong ngày; ứng viên giảm 30% bị loại vì đã có bài 08/11) | WP ID 2228, slug luong-toi-thieu-vung-2027, bố cục han-chot | NHÁP, chờ chủ duyệt; nguồn: chinhphu.vn, thuvienphapluat.vn, luatvietnam.vn, vtv.vn, vietnamplus.vn; không đọc được toàn văn | xem kiem-chung/2026-12-14-toi.md | 16/16 | chưa làm | chưa đăng |
