@@ -298,7 +298,7 @@ def render(spec, bo_cuc=None):
         c = spec.get("conclusion")
         return '<section id="ket-luan" style="border-top:4px solid var(--a);padding-top:18px"><h2 style="font-size:clamp(24px,3vw,34px);margin-bottom:8px">Tóm lại</h2><p style="font-size:18px">%s</p></section>' % c if c else ""
     parts = {"h": hero(), "q": quick(), "s": "\n".join(sec(i, s) for i, s in enumerate(secs)), "f": faqsec(), "c": ctasec(), "l": linksec()}
-    body = "\n\n".join(parts[ch] for ch in P["order"] if ch in parts) + "\n\n" + concl()
+    body = "\n\n".join(parts[ch] for ch in spec.get("thu_tu", P["order"]) if ch in parts) + "\n\n" + concl()
     lead = '<p style="max-width:1180px;margin:0 auto 14px;padding:0 24px;font-size:18px;font-weight:600;line-height:1.5">%s</p>\n' % spec["lead"]
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq]}
     page = lead + css + '\n<div class="%s">\n%s\n</div>' % (pid, body)
