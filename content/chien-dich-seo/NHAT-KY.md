@@ -40,3 +40,5 @@
 | 13/12/2026 | Hóa đơn điều chỉnh (WP 939): thêm 4 hình minh họa tự vẽ (sơ đồ chọn cách xử lý, 2 phép tính ví dụ bằng thẻ số, hình so sánh điều chỉnh với thay thế), rút gọn chữ ở phần ví dụ, theo yêu cầu của chủ | slug hoa-don-dieu-chinh-gtgt | ĐÃ CẬP NHẬT, xem thử máy tính và điện thoại đạt; 16/16 | - | 16/16 | - | - |
 
 | 14/12/2026 (sáng) | Miễn thuế TNDN doanh thu từ 1 tỷ trở xuống (NĐ 141/2026/NĐ-CP, mục 3C; không có tin mới) | WP ID 2226, slug mien-thue-tndn-doanh-thu-1-ty, bố cục checklist | NHÁP, chờ chủ duyệt; nguồn: luatvietnam.vn (thuế suất Luật 67/2025), thue.man.net.vn (NĐ 141/2026) và các trang tư vấn; không đọc được toàn văn | xem kiem-chung/2026-12-14-sang.md | 16/16 | chưa làm | chưa đăng |
+
+| 14/12/2026 | Miễn thuế TNDN doanh thu 1 tỷ (WP 2226) | slug mien-thue-tndn-doanh-thu-1-ty | ĐÃ ĐĂNG 14/12/2026 sau khi chủ gõ duyệt bài; sau đăng HTTP 200, canonical đúng, 1 H1, FAQ schema có | xem kiem-chung/2026-12-14-sang.md | 16/16 | clip-mien-thue-tndn-1-ty 78,8 giây, chờ duyệt clip | chưa đăng |

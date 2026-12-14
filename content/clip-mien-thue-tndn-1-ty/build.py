@@ -101,7 +101,7 @@ for(let i=0;i<N;i++){{const n=i+1,els=document.querySelectorAll('.r'+n),sec=docu
  if(i<N-1) tl.to(sec,{{opacity:0,y:-18,duration:.3,ease:'power1.in'}},S[i+1]-.12);
  if(i>0) tl.fromTo(sec,{{opacity:0}},{{opacity:1,duration:.2,ease:'power1.out'}},S[i]);}}
 function stamp(id,t){{tl.fromTo(id,{{opacity:0,scale:2.4}},{{opacity:1,scale:1,duration:.28,ease:'power3.in'}},t);}}
-stamp('#st1',S[0]+4.2);stamp('#st2',S[1]+6.0);stamp('#st4',S[3]+7.5);
+stamp('#st1',S[0]+4.2);stamp('#st2',S[1]+6.0);stamp('#st4',S[3]+9.5);
 tl.to('#bar',{{width:'100%',duration:{T:.2f},ease:'none'}},0);
 window.__timelines['main']=tl;
 </script></body></html>'''
