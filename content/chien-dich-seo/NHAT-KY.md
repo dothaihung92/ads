@@ -50,3 +50,5 @@
 | 14/12/2026 | Lương tối thiểu vùng 2027 (nháp WP 2228): dựng lại khung theo tiêu đề (bảng mức 4 vùng trước, tra vùng, kế hoạch 18 ngày kèm chi phí), bỏ khối Hiểu nhanh | han-chot, khung theo ý định "mức mới 4 vùng, cần làm gì" | NHÁP chờ chủ duyệt; 16/16 | - | 16/16 | chưa làm | chưa đăng |
 
 | 14/12/2026 | Clip lương tối thiểu vùng 2027 (WP 2228) | clip-luong-toi-thieu-vung-2027 (78 giây, poster đếm ngược nền vàng) | chờ chủ duyệt clip | - | - | - | chưa đăng |
+
+| 14/12/2026 | Facebook cho bài Lương tối thiểu vùng 2027 (WP 2228) | clip-luong-toi-thieu-vung-2027 (75,8 giây) | ĐÃ ĐĂNG sau khi chủ gõ duyệt clip | - | - | clip-luong-toi-thieu-vung-2027 | Hưng Phúc: video 3161446607529170; Group Kế Toán HCM: video 2126005531362900 |
