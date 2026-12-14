@@ -42,3 +42,5 @@
 | 14/12/2026 (sáng) | Miễn thuế TNDN doanh thu từ 1 tỷ trở xuống (NĐ 141/2026/NĐ-CP, mục 3C; không có tin mới) | WP ID 2226, slug mien-thue-tndn-doanh-thu-1-ty, bố cục checklist | NHÁP, chờ chủ duyệt; nguồn: luatvietnam.vn (thuế suất Luật 67/2025), thue.man.net.vn (NĐ 141/2026) và các trang tư vấn; không đọc được toàn văn | xem kiem-chung/2026-12-14-sang.md | 16/16 | chưa làm | chưa đăng |
 
 | 14/12/2026 | Miễn thuế TNDN doanh thu 1 tỷ (WP 2226) | slug mien-thue-tndn-doanh-thu-1-ty | ĐÃ ĐĂNG 14/12/2026 sau khi chủ gõ duyệt bài; sau đăng HTTP 200, canonical đúng, 1 H1, FAQ schema có | xem kiem-chung/2026-12-14-sang.md | 16/16 | clip-mien-thue-tndn-1-ty 78,8 giây, chờ duyệt clip | chưa đăng |
+
+| 14/12/2026 | Facebook cho bài Miễn thuế TNDN doanh thu 1 tỷ (WP 2226) | clip-mien-thue-tndn-1-ty (78,8 giây) | ĐÃ ĐĂNG sau khi chủ gõ duyệt clip | - | - | clip-mien-thue-tndn-1-ty | Hưng Phúc: video 1163481446042054; Group Kế Toán HCM: video 1171313475370040 |
