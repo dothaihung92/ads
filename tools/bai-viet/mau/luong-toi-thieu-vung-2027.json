@@ -1,0 +1,74 @@
+{
+"bo_cuc": "han-chot",
+"keyword": "lương tối thiểu vùng 2027",
+"title": "Lương tối thiểu vùng 2027 tăng từ 01/01/2027: mức mới 4 vùng, doanh nghiệp cần làm gì",
+"kicker": "Tin tiền lương, Nghị định 399/2026/NĐ-CP",
+"lead": "Lương tối thiểu vùng 2027 TĂNG từ 01/01/2027: vùng I lên 5.700.000 đồng/tháng (trước đó 5.310.000 đồng), vùng IV lên 4.040.000 đồng/tháng (trước đó 3.700.000 đồng). Lương tối thiểu vùng là mức lương thấp nhất mà doanh nghiệp được trả cho người lao động làm việc theo hợp đồng lao động ở địa bàn đó. Doanh nghiệp là bên phải điều chỉnh. Bài này có bảng mức mới của 4 vùng, ví dụ bằng tiền và các việc kế toán, nhân sự cần làm trước ngày 01/01/2027.",
+"summary": "Lương tối thiểu vùng 2027 theo Nghị định 399/2026/NĐ-CP: tăng từ 310.000 đến 390.000 đồng/tháng tùy vùng, áp dụng từ 01/01/2027, ví dụ bằng tiền và việc doanh nghiệp cần làm.",
+"countdown": {"number": "18", "unit": "ngày", "label": "đến 01/01/2027, ngày mức mới có hiệu lực (tính từ 14/12/2026)", "pct": 30},
+"chips": ["Từ 01/01/2027", "Tăng 310.000 đến 390.000 đồng/tháng", "4 vùng", "Nghị định 399/2026/NĐ-CP"],
+"hero_steps": ["Xác định doanh nghiệp thuộc vùng nào", "So lương thấp nhất đang trả với mức mới", "Điều chỉnh hợp đồng, bảng lương", "Áp dụng từ 01/01/2027"],
+"hero_stats": [
+ {"big": "5.700.000", "small": "Mức tháng của vùng I từ 01/01/2027 (đồng)"},
+ {"big": "+390.000", "small": "Vùng I tăng thêm mỗi tháng so với 5.310.000 đồng"},
+ {"big": "01/01/2027", "small": "Ngày Nghị định 399/2026/NĐ-CP có hiệu lực"}],
+"image_alt": "Lương tối thiểu vùng 2027: kế toán Hưng Phúc rà soát bảng lương doanh nghiệp theo mức mới",
+"quick_title": "Hiểu nhanh trong 30 giây",
+"quick": [
+ {"q": "Có gì thay đổi?", "a": "Chính phủ ban hành Nghị định 399/2026/NĐ-CP ngày 02/11/2026, quy định mức lương tối thiểu mới cho 4 vùng, áp dụng từ 01/01/2027 và thay Nghị định 293/2025/NĐ-CP."},
+ {"q": "Tăng hay giảm?", "a": "Tăng. Mức tăng là 390.000 đồng/tháng ở vùng I, 350.000 đồng ở vùng II, 310.000 đồng ở vùng III và 340.000 đồng ở vùng IV, bình quân khoảng 348.000 đồng (khoảng 7,8%)."},
+ {"q": "Ai phải làm?", "a": "Doanh nghiệp có người lao động làm việc theo hợp đồng lao động. Vùng nào áp dụng tùy địa bàn nơi doanh nghiệp hoặc chi nhánh hoạt động, theo Phụ lục của nghị định."},
+ {"q": "Doanh nghiệp làm gì và khi nào?", "a": "Trước 01/01/2027: rà soát hợp đồng lao động, bảng lương, quy chế lương; ai đang hưởng dưới mức mới thì nâng lên tối thiểu bằng mức mới."}],
+"note": "Tổng hợp từ Nghị định 399/2026/NĐ-CP và các nguồn nêu cuối bài; cập nhật ngày 14/12/2026. Mỗi doanh nghiệp một hoàn cảnh, cần rà soát bảng lương cụ thể, liên hệ Hưng Phúc.",
+"sections": [
+ {"id": "thay-doi", "eyebrow": "Chuyện gì thay đổi", "title": "Lương tối thiểu vùng 2027 tăng bao nhiêu so với năm 2026?",
+  "intro": "Mỗi năm Chính phủ công bố lương tối thiểu theo 4 vùng. Năm nay, mức mới của năm 2027 đã có trong Nghị định 399/2026/NĐ-CP.",
+  "blocks": [
+   {"type": "callout", "kind": "info", "title": "Nói ngắn gọn:", "text": "Nghị định 399/2026/NĐ-CP (ban hành ngày 02/11/2026) có hiệu lực từ 01/01/2027, thay Nghị định 293/2025/NĐ-CP. Mức tối thiểu tháng của 4 vùng đều tăng, và mức tối thiểu giờ cũng tăng theo. Người trả lương, tức doanh nghiệp, phải bảo đảm không ai trong công ty nhận thấp hơn mức của vùng mình từ ngày 01/01/2027."},
+   {"type": "svg_beforeafter", "alt": "Lương tối thiểu tháng vùng I tăng từ 5.310.000 đồng năm 2026 lên 5.700.000 đồng từ 01/01/2027, tăng 390.000 đồng", "caption": "Ví dụ vùng I (đồng/tháng).", "before": {"label": "Năm 2026 (Nghị định 293/2025/NĐ-CP)", "value": 5310, "show": "5.310.000"}, "after": {"label": "Từ 01/01/2027 (Nghị định 399/2026/NĐ-CP)", "value": 5700, "show": "5.700.000"}, "delta": "Tăng 390.000 đồng/tháng"},
+   {"type": "table", "head": ["Vùng", "Năm 2026 (đồng/tháng)", "Từ 01/01/2027 (đồng/tháng)", "Tăng thêm (đồng/tháng)", "Mức tối thiểu giờ từ 01/01/2027 (đồng/giờ)"], "rows": [["Vùng I", "5.310.000", "5.700.000", "390.000", "27.400"], ["Vùng II", "4.730.000", "5.080.000", "350.000", "24.400"], ["Vùng III", "4.140.000", "4.450.000", "310.000", "21.400"], ["Vùng IV", "3.700.000", "4.040.000", "340.000", "19.400"]]},
+   {"type": "xemthem", "items": [{"text": "Mức đóng BHXH 2027: tổng 31,8% từ 01/02/2027, quỹ tai nạn lao động giảm còn 0,3%", "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"}]}]},
+ {"id": "vung-nao", "eyebrow": "Ai bị ảnh hưởng", "title": "Doanh nghiệp của bạn áp dụng mức của vùng nào?",
+  "intro": "Vùng không tính theo tỉnh nói chung mà theo địa bàn cụ thể, ghi trong Phụ lục kèm nghị định. Doanh nghiệp hoạt động ở địa bàn nào thì áp dụng mức của địa bàn đó.",
+  "blocks": [
+   {"type": "svg_tree", "alt": "Sơ đồ chọn mức lương tối thiểu: tra địa bàn nơi doanh nghiệp hoạt động trong Phụ lục; vùng I 5.700.000 đồng, vùng II 5.080.000 đồng, vùng III 4.450.000 đồng, vùng IV 4.040.000 đồng mỗi tháng từ 01/01/2027", "caption": "Tra địa bàn trong Phụ lục rồi áp dụng mức của vùng đó.", "root": "Địa bàn nơi doanh nghiệp hoặc chi nhánh hoạt động (tra trong Phụ lục)", "items": [{"when": "Thuộc vùng I", "then": "5.700.000 đồng/tháng, 27.400 đồng/giờ"}, {"when": "Thuộc vùng II", "then": "5.080.000 đồng/tháng, 24.400 đồng/giờ"}, {"when": "Thuộc vùng III", "then": "4.450.000 đồng/tháng, 21.400 đồng/giờ"}, {"when": "Thuộc vùng IV", "then": "4.040.000 đồng/tháng, 19.400 đồng/giờ"}]},
+   {"type": "callout", "kind": "warn", "title": "Công ty có chi nhánh ở nơi khác:", "text": "Đơn vị hoặc chi nhánh hoạt động ở địa bàn nào thì áp dụng mức lương tối thiểu của địa bàn đó. Công ty có trụ sở ở vùng I nhưng chi nhánh ở vùng III thì lương nhân viên chi nhánh được đối chiếu với mức của vùng III."},
+   {"type": "xemthem", "items": [{"text": "Dịch vụ kế toán trọn gói cho công ty", "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"}]}]},
+ {"id": "vi-du", "eyebrow": "Ví dụ bằng tiền", "title": "Công ty phải chi thêm bao nhiêu tiền lương khi mức tối thiểu tăng?",
+  "intro": "Hai ví dụ giả định để thấy con số. Mức lương trong ví dụ do Hưng Phúc giả định, chỉ để minh họa.",
+  "blocks": [
+   {"type": "svg_equation", "alt": "Ví dụ công ty ở vùng I có 10 người đang nhận đúng mức tối thiểu 5.310.000 đồng: từ 01/01/2027 phải trả tối thiểu 5.700.000 đồng, tăng 390.000 đồng mỗi người, 3.900.000 đồng mỗi tháng cho 10 người, 46.800.000 đồng mỗi năm", "caption": "Giả sử công ty ở vùng I có 10 người đang nhận đúng mức tối thiểu của năm 2026 (đồng).", "items": [{"title": "Mức đang trả mỗi người", "rows": [["Mức tối thiểu 2026", "5.310.000"], ["Số người", "10"]], "op": "→"}, {"title": "Mức tối thiểu mới", "rows": [["Từ 01/01/2027", "5.700.000"], ["Tăng mỗi người", "390.000"]], "op": "→"}, {"title": "Quỹ lương tăng thêm", "accent": true, "rows": [["390.000 x 10 người", "3.900.000/tháng"], ["3.900.000 x 12 tháng", "46.800.000/năm"]]}]},
+   {"type": "svg_equation", "alt": "Ví dụ nhân viên làm theo giờ ở vùng II: mức tối thiểu 24.400 đồng mỗi giờ, làm 80 giờ trong tháng thì tiền lương không được thấp hơn 1.952.000 đồng", "caption": "Giả sử nhân viên trả lương theo giờ ở vùng II, làm 80 giờ trong tháng (đồng).", "items": [{"title": "Số liệu giả định", "rows": [["Mức tối thiểu giờ vùng II", "24.400"], ["Số giờ làm", "80"]], "op": "→"}, {"title": "Tiền lương tối thiểu", "accent": true, "rows": [["24.400 x 80 giờ", "1.952.000"], ["Không được trả thấp hơn", "1.952.000"]]}]},
+   {"type": "xemthem", "items": [{"text": "Giảm thuế GTGT năm 2026: còn 20 ngày, doanh nghiệp cần làm gì", "href": "https://dailythuehungphuc.com/giam-thue-gtgt-8-nam-2026/"}, {"text": "Bảng giá dịch vụ kế toán trọn gói tại TP.HCM", "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"}]}]},
+ {"id": "moc", "eyebrow": "Mốc thời gian", "title": "Các mốc cần nhớ của lương tối thiểu vùng 2027",
+  "intro": "Có ba mốc cần nhớ. Doanh nghiệp nên làm xong việc rà soát trước mốc cuối, ngày 01/01/2027.",
+  "blocks": [
+   {"type": "timeline", "items": [{"when": "02/11/2026", "title": "Nghị định 399/2026/NĐ-CP được ban hành", "text": "Quy định mức lương tối thiểu tháng và giờ theo 4 vùng cho người lao động làm việc theo hợp đồng lao động."}, {"when": "Đến 31/12/2026", "title": "Mức của năm 2026 vẫn áp dụng", "text": "Vùng I 5.310.000 đồng, vùng II 4.730.000 đồng, vùng III 4.140.000 đồng, vùng IV 3.700.000 đồng mỗi tháng. Thời gian này doanh nghiệp rà soát và chuẩn bị."}, {"when": "01/01/2027", "title": "Mức mới có hiệu lực", "text": "Nghị định 293/2025/NĐ-CP hết hiệu lực. Vùng I 5.700.000 đồng, vùng II 5.080.000 đồng, vùng III 4.450.000 đồng, vùng IV 4.040.000 đồng mỗi tháng."}]}]},
+ {"id": "viec-can-lam", "eyebrow": "Việc cần làm", "title": "Kế toán và nhân sự cần làm gì trước 01/01/2027?",
+  "intro": "Làm theo thứ tự dưới đây là đủ cho phần lớn công ty nhỏ.",
+  "blocks": [
+   {"type": "svg_steps", "alt": "4 bước chuẩn bị lương tối thiểu vùng 2027: xác định vùng, đối chiếu bảng lương, điều chỉnh hợp đồng và quy chế, áp dụng từ 01/01/2027", "caption": "Bốn bước chuẩn bị.", "items": [{"title": "Xác định vùng của công ty và chi nhánh"}, {"title": "Đối chiếu lương thấp nhất với mức mới"}, {"title": "Điều chỉnh hợp đồng, bảng lương, quy chế"}, {"title": "Áp dụng từ 01/01/2027"}]},
+   {"type": "checklist", "items": ["Đã tra địa bàn của trụ sở và từng chi nhánh trong Phụ lục của Nghị định 399/2026/NĐ-CP để biết vùng áp dụng", "Đã lập danh sách người lao động có lương thấp nhất và so với mức tối thiểu mới của vùng", "Đã tính quỹ lương tăng thêm từ 01/01/2027 để đưa vào dự toán chi phí năm 2027", "Đã rà soát hợp đồng lao động, thỏa ước lao động tập thể (nếu có) và quy chế lương để điều chỉnh, bổ sung cho phù hợp", "Người lao động trả lương theo giờ đã được đối chiếu với mức tối thiểu giờ mới", "Bảng lương tháng 01/2027 đã được kế toán kiểm tra theo mức mới trước khi chi trả"]},
+   {"type": "photo", "photo": {"src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg", "alt": "Lương tối thiểu vùng 2027: kế toán Hưng Phúc rà soát bảng lương doanh nghiệp theo mức mới", "w": 600, "h": 523}, "caption": "Kế toán Hưng Phúc đối chiếu bảng lương với mức tối thiểu mới của từng vùng."},
+   {"type": "xemthem", "items": [{"text": "Dịch vụ kế toán FDI cho công ty có vốn nước ngoài", "href": "https://dailythuehungphuc.com/dich-vu-ke-toan-fdi/"}]}]},
+ {"id": "de-sai", "eyebrow": "Dễ sai ở đâu", "title": "Ba chỗ kế toán dễ nhầm khi áp dụng lương tối thiểu vùng mới",
+  "intro": "Các lỗi dưới đây thường gặp khi mức lương tối thiểu đổi.",
+  "blocks": [
+   {"type": "cards", "items": [{"icon": "alert", "title": "Chỉ nhìn vùng của trụ sở", "text": "Chi nhánh hoặc đơn vị ở địa bàn khác vùng thì áp dụng mức của địa bàn đó, không lấy chung theo trụ sở."}, {"icon": "file", "title": "Quên hợp đồng đã ký", "text": "Hợp đồng lao động và quy chế lương ghi mức cũ cần được điều chỉnh, bổ sung cho phù hợp với mức mới."}, {"icon": "building", "title": "Bỏ sót người trả theo giờ", "text": "Mức tối thiểu giờ cũng tăng: vùng I 27.400 đồng, vùng II 24.400 đồng, vùng III 21.400 đồng, vùng IV 19.400 đồng mỗi giờ."}]}]}
+],
+"faq": [
+ {"q": "Lương tối thiểu vùng 2027 là bao nhiêu?", "a": "Từ 01/01/2027: vùng I 5.700.000 đồng, vùng II 5.080.000 đồng, vùng III 4.450.000 đồng, vùng IV 4.040.000 đồng mỗi tháng, theo Nghị định 399/2026/NĐ-CP."},
+ {"q": "Lương tối thiểu vùng 2027 tăng bao nhiêu so với 2026?", "a": "Tăng 390.000 đồng ở vùng I, 350.000 đồng ở vùng II, 310.000 đồng ở vùng III và 340.000 đồng ở vùng IV, bình quân khoảng 348.000 đồng mỗi tháng."},
+ {"q": "Nghị định 399/2026/NĐ-CP có hiệu lực từ khi nào?", "a": "Từ ngày 01/01/2027. Nghị định ban hành ngày 02/11/2026 và thay thế Nghị định 293/2025/NĐ-CP."},
+ {"q": "Lương tối thiểu giờ năm 2027 là bao nhiêu?", "a": "Vùng I 27.400 đồng, vùng II 24.400 đồng, vùng III 21.400 đồng, vùng IV 19.400 đồng mỗi giờ."},
+ {"q": "Công ty có chi nhánh ở nhiều nơi áp dụng vùng nào?", "a": "Đơn vị, chi nhánh hoạt động ở địa bàn nào thì áp dụng mức lương tối thiểu của địa bàn đó, tra trong Phụ lục của nghị định."}],
+"conclusion": "Nhớ ba ý: lương tối thiểu vùng TĂNG từ 01/01/2027, vùng I lên 5.700.000 đồng/tháng, vùng IV lên 4.040.000 đồng/tháng; doanh nghiệp là bên phải điều chỉnh; làm xong việc rà soát hợp đồng và bảng lương trước 01/01/2027 để bảng lương tháng 01/2027 không bị thấp hơn mức mới.",
+"cta": {"title": "Cần rà soát bảng lương theo mức tối thiểu mới?", "text": "Hưng Phúc kiểm tra bảng lương, hợp đồng và dự toán chi phí lương năm 2027 giúp bạn. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí."},
+"seo": {"focus_keyword": "lương tối thiểu vùng 2027", "secondary_keywords": ["Nghị định 399/2026/NĐ-CP", "lương tối thiểu vùng", "lương tối thiểu giờ", "mức lương tối thiểu mới"], "title": "Lương Tối Thiểu Vùng 2027: Mức Mới 4 Vùng, Làm Gì", "description": "Lương tối thiểu vùng 2027 tăng từ 01/01/2027 theo Nghị định 399/2026: mức mới 4 vùng, ví dụ bằng tiền, việc doanh nghiệp cần làm. Gọi Hưng Phúc.", "slug": "luong-toi-thieu-vung-2027"},
+"links": [
+ {"text": "Mức đóng BHXH 2027", "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"},
+ {"text": "Dịch vụ kế toán trọn gói", "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"},
+ {"text": "Bảng giá dịch vụ kế toán trọn gói", "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"},
+ {"text": "Nghị định 399/2026/NĐ-CP trên xaydungchinhsach.chinhphu.vn", "href": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-399-2026-nd-cp-quy-dinh-muc-luong-toi-thieu-tu-01-01-2027-11926110315241276.htm", "ext": true},
+ {"text": "Nghị định 399/2026/NĐ-CP trên thuvienphapluat.vn", "href": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-399-2026-ND-CP-muc-luong-toi-thieu-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-lao-dong-731671.aspx", "ext": true}]
+}
