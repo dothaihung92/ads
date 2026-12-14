@@ -10,4 +10,4 @@ Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình
 | 2026-12-12 | https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/ | ⏳ chờ gửi | | 0 | |
 | 2026-12-12 | https://dailythuehungphuc.com/luat-33-2026-qh16-thue-tndn-2027/ | ⏳ chờ gửi | | 0 | |
 | 2026-12-14 | https://dailythuehungphuc.com/mien-thue-tndn-doanh-thu-1-ty/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-13 | https://dailythuehungphuc.com/hoa-don-dieu-chinh-gtgt/ | ⏳ chờ gửi (bài cập nhật lớn) | | 0 | |
+| 2026-12-13 | https://dailythuehungphuc.com/hoa-don-dieu-chinh-gtgt/ | ⏳ chờ gửi | | 0 | |
