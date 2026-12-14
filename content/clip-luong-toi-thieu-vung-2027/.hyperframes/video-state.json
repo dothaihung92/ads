@@ -222,13 +222,15 @@
   },
   "renders": {
     "latest": {
-      "id": "12563f50-da97-487e-a60b-8df6fd79906b",
-      "completedAt": 1797250067475,
-      "output": "/home/user/ads/content/clip-luong-toi-thieu-vung-2027/renders/clip-luong-toi-thieu-vung-2027_2026-12-14_12-05-16.mp4",
+      "id": "aa0de6d8-ea35-4be6-acdb-3760a4012ad2",
+      "completedAt": 1797250349025,
+      "output": "/home/user/ads/content/clip-luong-toi-thieu-vung-2027/renders/clip-luong-toi-thieu-vung-2027_2026-12-14_12-10-14.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "966437c2-4f29-4b4c-b745-89e868ec100f"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "966437c2-4f29-4b4c-b745-89e868ec100f"
+    ]
   },
   "pendingArtifactCleanup": []
 }
