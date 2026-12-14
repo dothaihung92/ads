@@ -17,8 +17,8 @@ def rowhtml(i,r):
 <div class="bar"><div class="b1 nb{i}" style="width:{wn:.1f}%"><span>{txt}</span></div></div></div>'''
 X=[]
 X.append(sc(1,'''<div class="pad c"><div class="tag r1">TIN TIỀN LƯƠNG</div>
-<div class="bignum r1" id="bn">18</div><div class="unit r1">NGÀY NỮA</div>
-<div class="title r1">Lương tối thiểu vùng TĂNG từ 01/01/2027</div>
+<div class="bignum r1" id="bn">2027</div><div class="unit r1">MỨC MỚI TỪ 01/01</div>
+<div class="title r1">Lương tối thiểu vùng TĂNG</div>
 <div class="sticker r1">Nghị định 399/2026/NĐ-CP</div></div>'''))
 X.append(sc(2,'<div class="pad"><div class="tag r2">MỨC MỖI THÁNG (ĐỒNG) · XÁM: 2026 · ĐEN: TỪ 01/01/2027</div>'+"".join(rowhtml(i,r) for i,r in enumerate(rows))+'</div>'))
 X.append(sc(3,'''<div class="pad"><div class="tag r3">VÙNG NÀO ÁP DỤNG?</div>
@@ -49,7 +49,7 @@ background-image:repeating-linear-gradient(135deg,transparent 0,transparent 38px
 .cnt{{position:absolute;right:56px;top:66px;font-size:30px;font-weight:900;background:{K};color:{Y};padding:6px 16px;border-radius:8px;z-index:3}}
 .tag{{align-self:flex-start;font-size:30px;font-weight:900;letter-spacing:.04em;background:{K};color:{Y};padding:10px 20px;border-radius:8px;line-height:1.25}}
 .pad.c .tag{{align-self:center}}
-.bignum{{font-size:420px;font-weight:900;line-height:.9;letter-spacing:-.04em;-webkit-text-stroke:0;text-shadow:12px 12px 0 {W}}}
+.bignum{{font-size:330px;font-weight:900;line-height:.9;letter-spacing:-.04em;-webkit-text-stroke:0;text-shadow:12px 12px 0 {W}}}
 .unit{{font-size:84px;font-weight:900;letter-spacing:.06em;margin-top:-10px}}
 .title{{font-size:68px;font-weight:900;line-height:1.15}}
 .h{{font-size:66px;font-weight:900;line-height:1.2}}

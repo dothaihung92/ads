@@ -6,9 +6,9 @@
  "lead": "Lương tối thiểu vùng 2027 TĂNG từ 01/01/2027: vùng I lên 5.700.000 đồng/tháng (trước đó 5.310.000 đồng), vùng IV lên 4.040.000 đồng/tháng (trước đó 3.700.000 đồng). Lương tối thiểu vùng là mức lương thấp nhất mà doanh nghiệp phải trả cho người lao động làm việc theo hợp đồng lao động ở địa bàn đó. Doanh nghiệp là bên phải điều chỉnh. Bài này có bảng mức mới của 4 vùng, ví dụ bằng tiền và các việc kế toán, nhân sự cần làm trước ngày 01/01/2027. Cập nhật ngày 14/12/2026 từ Đại Lý Thuế Hưng Phúc.",
  "summary": "Lương tối thiểu vùng 2027 theo Nghị định 399/2026/NĐ-CP: tăng từ 310.000 đến 390.000 đồng/tháng tùy vùng, áp dụng từ 01/01/2027, ví dụ bằng tiền và việc doanh nghiệp cần làm.",
  "countdown": {
-  "number": "18",
-  "unit": "ngày",
-  "label": "nữa là đến 01/01/2027, ngày mức mới có hiệu lực (tính từ 14/12/2026)",
+  "number": "2027",
+  "unit": "năm",
+  "label": "nữa là đến 01/01/2027, mức lương tối thiểu vùng mới có hiệu lực từ 01/01/2027",
   "pct": 30
  },
  "chips": [
@@ -153,9 +153,9 @@
   },
   {
    "id": "lam-gi",
-   "eyebrow": "Kế hoạch 18 ngày",
-   "title": "Doanh nghiệp cần làm gì từ nay đến 01/01/2027, và tốn thêm bao nhiêu?",
-   "intro": "Còn khoảng 18 ngày. Dưới đây là kế hoạch bốn tuần do Hưng Phúc gợi ý (không phải quy định), kèm hai ví dụ tính chi phí lương trả thêm. Số lao động và mức lương trong ví dụ là giả định.",
+   "eyebrow": "Kế hoạch chuẩn bị",
+   "title": "Doanh nghiệp cần làm gì trước 01/01/2027, và tốn thêm bao nhiêu?",
+   "intro": "Dưới đây là kế hoạch bốn tuần do Hưng Phúc gợi ý (không phải quy định), kèm hai ví dụ tính chi phí lương trả thêm. Số lao động và mức lương trong ví dụ là giả định.",
    "blocks": [
     {
      "type": "timeline",
