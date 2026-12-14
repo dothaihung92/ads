@@ -4,7 +4,9 @@ Chủ dán TOÀN BỘ phần dưới dòng `---` vào agent trình duyệt trên
 
 ---
 
-NHIỆM VỤ: Đọc hàng đợi content/chien-dich-seo/CHO-LAP-CHI-MUC.md (lấy bản mới nhất của kho trước), gửi yêu cầu lập chỉ mục các link chưa gửi, dò lại các link cũ, rồi ghi kết quả vào chính file đó.
+NHIỆM VỤ: Dùng TRÌNH DUYỆT (không cần workspace, không cần git, không cần thư mục trên máy) mở trang GitHub này để đọc hàng đợi lập chỉ mục:
+https://github.com/dothaihung92/ads/blob/claude/confident-bohr-n47itj/content/chien-dich-seo/CHO-LAP-CHI-MUC.md
+Sau đó gửi yêu cầu lập chỉ mục các link chưa gửi, dò lại các link cũ trong Search Console, rồi ghi kết quả vào chính file đó ngay trên GitHub (bước 4). Mỗi lần chạy phải mở lại trang để lấy bản mới nhất.
 
 ĐỊNH DẠNG FILE (giữ đúng, mỗi link một dòng bảng):
 | Ngày đăng | URL | Trạng thái | Ngày gửi | Lần gửi | Kiểm tra gần nhất |
@@ -24,7 +26,7 @@ QUY TRÌNH:
    - Link 📤 chỉ gửi lại khi đã quá 7 ngày kể từ lần gửi gần nhất; chưa đủ 7 ngày thì chỉ dò, không gửi lại.
    - Một link tối đa gửi 3 lần; sau 3 lần vẫn chưa index thì ghi "cần xem lại nội dung/liên kết nội bộ" và báo chủ, không gửi nữa.
    - Tối đa 10 yêu cầu gửi mỗi ngày. Dò lại (Kiểm tra URL) không tính vào mức 10 này nhưng không dò quá khoảng 30 URL mỗi lượt.
-4. Lưu file CHO-LAP-CHI-MUC.md. Nếu máy có git và đã đăng nhập, commit với nội dung "Cập nhật trạng thái lập chỉ mục" và đẩy lên nhánh claude/confident-bohr-n47itj; nếu không được thì giữ file đã lưu và báo chủ.
+4. Ghi kết quả vào file ngay trên GitHub: ở trang file bấm biểu tượng bút chì (Edit this file), chỉ sửa các cột Trạng thái, Ngày gửi, Lần gửi, Kiểm tra gần nhất của các dòng đã làm (giữ đúng định dạng bảng), chọn "Commit directly to the claude/confident-bohr-n47itj branch", ghi nội dung commit "Cập nhật trạng thái lập chỉ mục", bấm Commit changes. TUYỆT ĐỐI không tạo nhánh mới, không tạo pull request, không sửa file khác. Nếu GitHub yêu cầu đăng nhập hoặc không cho sửa (không có quyền ghi): đừng cố, dán nguyên bảng kết quả vào khung chat để chủ cập nhật.
 5. Tóm tắt cho chủ: số link ✅ mới, số link đã gửi hôm nay, số link còn chờ, các link bất thường kèm lý do.
 
 QUY TẮC AN TOÀN:
