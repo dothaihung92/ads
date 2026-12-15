@@ -62,3 +62,5 @@
 | 15/12/2026 | Clip BHXH nộp chậm (WP 2231) | clip-nop-ho-so-bhxh-cham (84,7 giây, khung chat hỏi đáp) | chờ chủ duyệt clip | - | - | - | chưa đăng |
 
 | 15/12/2026 | Facebook cho bài Nộp hồ sơ BHXH chậm (WP 2231) | clip-nop-ho-so-bhxh-cham (84,7 giây) | ĐÃ ĐĂNG sau khi chủ gõ duyệt clip | - | - | clip-nop-ho-so-bhxh-cham | Hưng Phúc: video 1674753071016228; Group Kế Toán HCM: video 1435901378318932 |
+
+| 15/12/2026 (thứ Ba, bài hướng dẫn từ khóa dài STT 13) | công ty không phát sinh doanh thu có phải nộp tờ khai thuế không | WP ID 2235, slug cong-ty-khong-phat-sinh-to-khai-thue, bố cục tap-chi. Khung đã chọn: trường hợp của công ty (hoạt động, tạm ngừng cả kỳ, tạm ngừng giữa kỳ), bảng từng loại tờ khai, hạn nộp theo quý, ví dụ tiền, mức phạt, việc cần làm. Vì sao: người tìm tiêu đề này cần biết "có hay không phải nộp" và tờ khai nào trước | NHÁP, chờ chủ duyệt; nguồn: Thông tư 89/2026/TT-BTC, NĐ 252/2026/NĐ-CP, NĐ 310/2025/NĐ-CP qua thuvienphapluat.vn, luatvietnam.vn, thoibaotaichinhvietnam.vn và các nguồn khác; không đọc được toàn văn | xem kiem-chung/2026-12-15-ba-cong-ty-khong-phat-sinh-doanh-thu.md | 16/16 | chưa làm | chưa đăng |
