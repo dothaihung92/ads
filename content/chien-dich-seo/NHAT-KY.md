@@ -80,3 +80,5 @@
 | 15/12/2026 | Nháp WP 2239 (giảm trừ gia cảnh 2026): bỏ dẫn bài số lớn, dùng kiểu câu hỏi; sửa hình cột bị cắt chữ; bỏ kiểu con-so khỏi bộ dựng | so-lieu | NHÁP chờ chủ duyệt; 16/16, 11/11 | - | 16/16 | chưa làm | chưa đăng |
 
 | 15/12/2026 | Giảm trừ gia cảnh 2026 (WP 2239) | slug giam-tru-gia-canh-2026 | ĐÃ ĐĂNG 15/12/2026 sau khi chủ gõ duyệt bài; chủ báo không làm clip; sau đăng HTTP 200, canonical đúng, 1 H1, FAQ schema có | xem kiem-chung/2026-12-15-toi.md | 16/16 | không làm | không đăng |
+
+| 15/12/2026 | Sửa trang dịch vụ kế toán (post 514): thêm mục "Dịch vụ báo cáo thuế trọn gói và dịch vụ kế toán uy tín" (chỉ nêu điều chủ đã xác nhận) cho từ khóa điểm chất lượng 3; soạn lệnh cho agent Ads (phủ định đã sửa, tạm dừng nhóm tìm hiểu hoàn thuế, thêm RSA mới 4 nhóm) | dich-vu-ke-toan | ĐÃ LÀM phần trang; lệnh Ads chờ chủ dán | - | - | - | - |
