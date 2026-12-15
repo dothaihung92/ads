@@ -64,7 +64,9 @@ def ghep_sdt(text, dst):
 for i, t in enumerate(json.load(open(src)), 1):
     p = f"{out}/t{i}.wav"
     if os.path.exists(p): continue
-    if "[[" in t: ghep_sdt(t, p); print("ok", p, "(số điện thoại đọc nhanh)"); continue
+    # LƯU Ý (15/12/2026): ghép nhiều lần gọi TTS làm giọng mỗi đoạn một khác (chủ nghe thấy "nhiều giọng"). Vì vậy KHÔNG dùng ghep_sdt nữa;
+    # dấu [[ ]] chỉ để đánh dấu số điện thoại, đoạn vẫn được đọc MỘT lần duy nhất để giữ một giọng.
+    t = t.replace("[[", "").replace("]]", "")
     pcm = tts(t)
     ghi_wav(p, pcm)
     print("ok", p, len(pcm) / 48000, "s")
