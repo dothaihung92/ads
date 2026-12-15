@@ -4,8 +4,8 @@
  "keyword": "công ty không phát sinh doanh thu",
  "title": "Công ty không phát sinh doanh thu có phải nộp tờ khai thuế không? Tờ khai nào phải nộp, tờ khai nào được bỏ",
  "kicker": "Hướng dẫn kê khai thuế cho công ty chưa có doanh thu",
- "lead": "Công ty không phát sinh doanh thu mà còn hoạt động thì vẫn phải nộp tờ khai thuế giá trị gia tăng (GTGT, ghi số 0) mỗi kỳ và nộp quyết toán thuế thu nhập doanh nghiệp (TNDN) cuối năm, dù chưa bán được đồng hàng nào. Từ 01/07/2026, tờ khai TNDN tạm tính theo quý được bỏ. Chỉ công ty đã làm thủ tục tạm ngừng trọn tháng, quý hoặc năm mới không phải khai thời gian đó.",
- "summary": "Công ty không phát sinh doanh thu vẫn phải nộp tờ khai GTGT số 0, quyết toán TNDN và báo cáo tài chính năm; không phải nộp tờ khai TNDN quý từ 01/07/2026. Tạm ngừng trọn kỳ thì không phải khai.",
+ "lead": "Công ty không phát sinh doanh thu, tức là chưa bán được hàng nào, nhưng vẫn đang hoạt động thì vẫn phải nộp tờ khai thuế, ghi số 0. Cuối năm vẫn phải nộp quyết toán thuế và báo cáo tài chính. Chỉ công ty đã làm thủ tục tạm ngừng kinh doanh mới được nghỉ khai trong thời gian ngừng.",
+ "summary": "Công ty chưa có doanh thu mà còn hoạt động vẫn nộp tờ khai thuế GTGT ghi số 0 và quyết toán cuối năm. Từ 01/07/2026 không phải nộp tờ khai thuế TNDN theo quý. Đã tạm ngừng kinh doanh thì không khai thời gian ngừng.",
  "hero_q": "Công ty chưa có doanh thu, tháng này có phải nộp tờ khai thuế không?",
  "hero_a": "Có, nếu công ty đang hoạt động: vẫn nộp tờ khai GTGT số 0 và quyết toán năm. Chỉ khi đã tạm ngừng kinh doanh trọn tháng, quý hoặc năm thì không phải khai kỳ đó.",
  "chips": [
@@ -21,26 +21,26 @@
   {
    "id": "hieu-lam",
    "eyebrow": "Nghe đúng mà sai",
-   "title": "Ba câu chủ công ty hay nói về tờ khai, và sự thật",
-   "intro": "Công ty chưa có khách, chưa có hóa đơn nên nhiều chủ nghĩ mình khỏi lo thuế. Ba câu dưới đây là nguồn của phần lớn các lần nộp chậm.",
+   "title": "Ba câu chủ công ty hay nghĩ, nhưng đều sai",
+   "intro": "Công ty chưa có khách, chưa có hóa đơn nên nhiều chủ nghĩ mình khỏi lo thuế. Ba suy nghĩ dưới đây khiến nhiều công ty nộp tờ khai trễ.",
    "blocks": [
     {
      "type": "cards",
      "items": [
       {
        "icon": "alert",
-       "title": "\"Số thuế bằng 0 thì khỏi nộp tờ khai\"",
-       "text": "Sai. Nghị định 252/2026/NĐ-CP chỉ miễn khai ở một số trường hợp được liệt kê, và không phát sinh doanh thu không nằm trong số đó."
+       "title": "\"Không có tiền thuế phải nộp thì khỏi nộp tờ khai\"",
+       "text": "Sai. Luật chỉ cho nghỉ khai thuế trong một vài trường hợp, và \"chưa có doanh thu\" không nằm trong số đó."
       },
       {
        "icon": "file",
-       "title": "\"Ngừng bán là đã tạm ngừng\"",
-       "text": "Sai. Tạm ngừng chỉ có hiệu lực khi công ty đã làm thủ tục thông báo, mỗi lần không quá 12 tháng. Chưa làm thủ tục thì vẫn là công ty đang hoạt động."
+       "title": "\"Tôi ngừng bán hàng là đã tạm ngừng\"",
+       "text": "Sai. Công ty phải làm thủ tục thông báo tạm ngừng với cơ quan nhà nước. Chưa làm thủ tục thì công ty vẫn được tính là đang hoạt động."
       },
       {
        "icon": "building",
-       "title": "\"Tạm ngừng giữa quý thì bỏ luôn tờ khai quý đó\"",
-       "text": "Sai. Chỉ ngừng trọn một tháng, một quý hoặc một năm mới được bỏ tờ khai của kỳ đó. Ngừng giữa kỳ thì khai phần thời gian còn hoạt động."
+       "title": "\"Tôi ngừng giữa quý thì bỏ luôn tờ khai quý đó\"",
+       "text": "Sai. Chỉ ngừng đủ một tháng, một quý hoặc một năm mới được bỏ tờ khai của kỳ đó. Ngừng giữa kỳ thì vẫn khai phần thời gian còn hoạt động."
       }
      ]
     }
@@ -48,60 +48,43 @@
   },
   {
    "id": "danh-sach",
-   "eyebrow": "Bốn hồ sơ",
-   "title": "Tờ khai nào vẫn nộp, tờ khai nào được bỏ khi doanh thu bằng 0?",
-   "intro": "Nhìn từng loại hồ sơ một. Công thức nhớ nhanh: thuế GTGT vẫn khai mỗi kỳ; thuế TNDN không còn tờ khai theo quý, chỉ quyết toán một lần mỗi năm.",
+   "eyebrow": "Bốn loại giấy tờ",
+   "title": "Công ty chưa bán hàng phải nộp những giấy tờ thuế nào?",
+   "intro": "Có bốn loại giấy tờ hay gặp. Cách nhớ nhanh: thuế GTGT khai theo từng kỳ; thuế TNDN không còn tờ khai theo quý, chỉ tổng kết một lần mỗi năm.",
    "blocks": [
     {
      "type": "table",
      "head": [
-      "Loại hồ sơ",
+      "Giấy tờ",
       "Có phải nộp không?",
-      "Cách làm khi không có doanh thu"
+      "Nghĩa là gì, làm thế nào"
      ],
      "rows": [
       [
-       "Tờ khai thuế GTGT (theo tháng hoặc theo quý)",
+       "Tờ khai thuế GTGT",
        "PHẢI nộp",
-       "Ghi số 0 ở các chỉ tiêu, đánh dấu vào ô không phát sinh hoạt động mua, bán trong kỳ, nộp đúng hạn."
+       "GTGT là thuế gắn với hàng hóa, dịch vụ mua vào và bán ra. Công ty chưa có hoạt động mua bán thì ghi số 0 và đánh dấu ô không phát sinh, nộp đúng hạn."
       ],
       [
-       "Tờ khai TNDN tạm tính theo quý",
-       "KHÔNG phải nộp tờ khai (từ 01/07/2026)",
-       "Công ty tự tính số thuế tạm nộp của quý. Quý nào có thuế thì nộp tiền đúng hạn, quý nào không có thì không có gì để nộp."
+       "Tờ khai thuế TNDN theo quý",
+       "KHÔNG phải nộp (từ 01/07/2026)",
+       "TNDN là thuế đánh trên lợi nhuận của công ty. Công ty tự tính tiền thuế nộp trước của quý. Quý nào có thuế thì nộp tiền đúng hạn, quý nào không có thì không phải nộp gì."
       ],
       [
-       "Quyết toán thuế TNDN năm",
+       "Quyết toán thuế TNDN cả năm",
        "PHẢI nộp",
-       "Nộp dù doanh thu bằng 0, thể hiện chi phí và kết quả lỗ của năm."
+       "Quyết toán là tổng kết thuế cả năm. Vẫn nộp khi doanh thu bằng 0, ghi chi phí và kết quả lỗ của năm."
       ],
       [
-       "Báo cáo tài chính năm",
+       "Báo cáo tài chính cả năm",
        "PHẢI lập và nộp",
-       "Lập theo sổ sách của cả năm, kể cả năm công ty chưa bán được hàng."
+       "Lập theo sổ sách cả năm, kể cả năm công ty chưa bán được hàng."
       ]
      ]
     },
     {
-     "type": "svg_docs",
-     "alt": "So sánh hai hồ sơ khi công ty không phát sinh doanh thu: tờ khai GTGT vẫn phải nộp với số 0; tờ khai TNDN theo quý không phải nộp từ 01/07/2026, công ty chỉ tự tính và nộp tiền tạm nộp nếu có thuế",
-     "caption": "Một tờ khai vẫn phải nộp, một tờ khai được bỏ.",
-     "left": {
-      "title": "Thuế GTGT",
-      "doc1": "Tờ khai GTGT",
-      "doc2": "Số 0",
-      "note": "Vẫn nộp đúng hạn"
-     },
-     "right": {
-      "title": "TNDN theo quý",
-      "doc1": "Tờ khai quý",
-      "doc2": "Không phải nộp",
-      "note": "Chỉ tự tính, nộp tiền nếu có thuế"
-     }
-    },
-    {
      "type": "text",
-     "html": "<p>Quy định bỏ tờ khai TNDN theo quý nằm trong Thông tư 89/2026/TT-BTC, có hiệu lực từ 01/07/2026 và thay Thông tư 80/2021/TT-BTC. Quý nào có thuế TNDN phải nộp thì vẫn nộp tiền tạm nộp đúng hạn.</p>"
+     "html": "<p>Quy định bỏ tờ khai TNDN theo quý nằm trong Thông tư 89/2026/TT-BTC, có hiệu lực từ 01/07/2026.</p>"
     },
     {
      "type": "xemthem",
@@ -121,8 +104,8 @@
   {
    "id": "lich",
    "eyebrow": "Lịch cả năm",
-   "title": "Một năm của công ty chưa có doanh thu: mốc nào phải nộp gì?",
-   "intro": "Nếu công ty khai GTGT theo quý, hạn nộp là ngày cuối của tháng đầu tiên quý kế tiếp. Công ty khai theo tháng hay theo quý tùy kỳ đã đăng ký với cơ quan thuế, bài này nêu hạn theo quý.",
+   "title": "Khi nào phải nộp tờ khai GTGT?",
+   "intro": "Công ty khai theo quý thì nộp tờ khai GTGT trước ngày cuối của tháng đầu quý sau. Công ty khai theo tháng hay theo quý do cơ quan thuế quản lý quy định khi đăng ký. Bài này nêu hạn theo quý.",
    "blocks": [
     {
      "type": "timeline",
@@ -130,35 +113,35 @@
       {
        "when": "30/04",
        "title": "Tờ khai GTGT quý 1",
-       "text": "Quý 1 (tháng 1 đến tháng 3), ghi số 0 nếu không có hoạt động mua bán."
+       "text": "Quý 1 gồm tháng 1, 2, 3."
       },
       {
        "when": "31/07",
        "title": "Tờ khai GTGT quý 2",
-       "text": "Quý 2 (tháng 4 đến tháng 6)."
+       "text": "Quý 2 gồm tháng 4, 5, 6."
       },
       {
        "when": "31/10",
        "title": "Tờ khai GTGT quý 3",
-       "text": "Quý 3 (tháng 7 đến tháng 9)."
+       "text": "Quý 3 gồm tháng 7, 8, 9."
       },
       {
        "when": "31/01 năm sau",
        "title": "Tờ khai GTGT quý 4",
-       "text": "Quý 4 (tháng 10 đến tháng 12)."
+       "text": "Quý 4 gồm tháng 10, 11, 12."
       },
       {
        "when": "Thường cuối tháng 3 năm sau",
-       "title": "Quyết toán TNDN và báo cáo tài chính năm",
-       "text": "Với công ty dùng năm dương lịch. Hạn chính xác và việc lùi hạn khi trùng ngày nghỉ, bạn hỏi kế toán hoặc cơ quan thuế quản lý."
+       "title": "Quyết toán thuế TNDN và báo cáo tài chính",
+       "text": "Với công ty tính năm từ 01/01 đến 31/12. Hạn chính xác thì hỏi kế toán hoặc cơ quan thuế."
       }
      ]
     },
     {
      "type": "callout",
      "kind": "warn",
-     "title": "Trễ thì sao?",
-     "text": "Có thể bị phạt, tính theo số ngày nộp chậm, theo Nghị định 310/2025/NĐ-CP có hiệu lực từ 16/01/2026. Số thuế bằng 0 không làm tờ khai hết hạn nộp."
+     "title": "Nộp trễ thì sao?",
+     "text": "Có thể bị phạt, tính theo số ngày trễ (Nghị định 310/2025/NĐ-CP, từ 16/01/2026). Tiền thuế bằng 0 không có nghĩa là hết hạn nộp tờ khai."
     },
     {
      "type": "xemthem",
@@ -177,9 +160,9 @@
   },
   {
    "id": "ca-thuc-te",
-   "eyebrow": "Một ca cụ thể",
-   "title": "Công ty lập tháng 10/2026, quý 4 chưa bán hàng: chuyện gì xảy ra với thuế?",
-   "intro": "Giả sử công ty TNHH thành lập tháng 10/2026, quý 4 chưa có doanh thu, chỉ phát sinh chi phí thuê văn phòng và dịch vụ 30.000.000 đồng (coi là chi phí hợp lý, hợp lệ).",
+   "eyebrow": "Một ví dụ",
+   "title": "Công ty mới lập tháng 10/2026, quý 4 chưa bán hàng: thuế ra sao?",
+   "intro": "Giả sử công ty TNHH lập tháng 10/2026. Quý 4 chưa bán được hàng, chỉ tốn 30.000.000 đồng thuê văn phòng và dịch vụ (coi là chi phí hợp lệ).",
    "blocks": [
     {
      "type": "svg_equation",
@@ -224,7 +207,7 @@
     },
     {
      "type": "text",
-     "html": "<p>Công ty lỗ nên không có thu nhập để tính thuế TNDN. Dù vậy công ty vẫn nộp <b>tờ khai GTGT quý 4/2026 trước 31/01/2027</b>, ghi số 0. Hết năm, công ty nộp quyết toán TNDN và báo cáo tài chính năm 2026, thể hiện khoản lỗ này.</p>"
+     "html": "<p>Công ty bị lỗ nên không có lợi nhuận để tính thuế TNDN, thuế phải nộp là 0 đồng. Nhưng công ty vẫn phải nộp <b>tờ khai GTGT quý 4/2026 trước 31/01/2027</b>, ghi số 0. Hết năm, công ty nộp quyết toán thuế TNDN và báo cáo tài chính năm 2026, trong đó ghi khoản lỗ này.</p>"
     },
     {
      "type": "photo",
@@ -241,8 +224,8 @@
   {
    "id": "tinh-trang",
    "eyebrow": "Xác định tình trạng",
-   "title": "Công ty bạn đang ở trường hợp nào: hoạt động, tạm ngừng cả kỳ hay tạm ngừng giữa kỳ?",
-   "intro": "Câu trả lời cho tất cả các mục trên phụ thuộc vào đây. Từ 01/07/2026, việc khai thuế theo Luật Quản lý thuế 2025, được Nghị định 252/2026/NĐ-CP và Thông tư 89/2026/TT-BTC hướng dẫn.",
+   "title": "Công ty bạn đang hoạt động hay đã tạm ngừng?",
+   "intro": "Câu trả lời của cả bài phụ thuộc vào điểm này. Từ 01/07/2026, việc khai thuế theo Luật Quản lý thuế 2025, hướng dẫn bởi Nghị định 252/2026/NĐ-CP và Thông tư 89/2026/TT-BTC.",
    "blocks": [
     {
      "type": "svg_tree",
@@ -251,11 +234,11 @@
      "root": "Công ty không phát sinh doanh thu trong kỳ",
      "items": [
       {
-       "when": "Đang hoạt động, chưa bán được hàng",
-       "then": "Vẫn nộp tờ khai (số 0)"
+       "when": "Công ty còn hoạt động, chỉ là chưa bán được hàng",
+       "then": "Vẫn nộp tờ khai (ghi số 0)"
       },
       {
-       "when": "Đã tạm ngừng kinh doanh trọn tháng, quý, năm",
+       "when": "Đã làm thủ tục tạm ngừng, ngừng trọn tháng, quý hoặc năm",
        "then": "Không phải khai kỳ đó"
       },
       {
@@ -267,14 +250,14 @@
     {
      "type": "callout",
      "kind": "info",
-     "title": "Tạm ngừng nghĩa là gì:",
-     "text": "Tạm ngừng kinh doanh là công ty đã làm thủ tục thông báo tạm ngừng theo quy định, mỗi lần thông báo không quá 12 tháng. Công ty chưa bán được hàng nhưng chưa làm thủ tục này vẫn thuộc trường hợp đầu tiên: đang hoạt động."
+     "title": "Tạm ngừng là gì?",
+     "text": "Công ty đã làm thủ tục thông báo tạm ngừng kinh doanh, mỗi lần không quá 12 tháng. Chưa làm thủ tục này thì công ty vẫn đang hoạt động, dù chưa bán được hàng."
     },
     {
      "type": "callout",
      "kind": "info",
-     "title": "Ví dụ tạm ngừng giữa kỳ:",
-     "text": "Công ty tạm ngừng từ 15/02. Quý 1 chỉ ngừng được một phần quý, nên vẫn phải nộp tờ khai của quý 1 cho phần thời gian còn hoạt động (từ 01/01 đến 14/02). Chỉ khi ngừng trọn một tháng, một quý hoặc một năm mới được bỏ tờ khai của kỳ đó."
+     "title": "Ví dụ ngừng giữa kỳ:",
+     "text": "Công ty tạm ngừng từ 15/02. Quý 1 chỉ ngừng được một phần, nên vẫn phải nộp tờ khai quý 1 cho thời gian còn hoạt động (từ 01/01 đến 14/02)."
     },
     {
      "type": "xemthem",
@@ -299,19 +282,19 @@
  "faq": [
   {
    "q": "Công ty mới thành lập chưa có doanh thu có phải nộp tờ khai thuế không?",
-   "a": "Có, nếu công ty chưa làm thủ tục tạm ngừng. Công ty vẫn nộp tờ khai GTGT số 0 đúng hạn mỗi kỳ, cuối năm nộp quyết toán TNDN và báo cáo tài chính. Công ty mới thành lập chưa bán hàng vẫn được tính là đang hoạt động."
+   "a": "Có, nếu chưa làm thủ tục tạm ngừng. Công ty vẫn nộp tờ khai GTGT ghi số 0 đúng hạn, cuối năm nộp quyết toán thuế TNDN và báo cáo tài chính. Công ty mới lập chưa bán hàng vẫn được tính là đang hoạt động."
   },
   {
    "q": "Công ty không phát sinh doanh thu có phải nộp tờ khai TNDN theo quý không?",
-   "a": "Từ 01/07/2026 không phải nộp tờ khai TNDN theo quý. Công ty tự xác định số thuế tạm nộp của quý, quý nào có thuế thì nộp tiền đúng hạn. Quyết toán TNDN cả năm vẫn phải nộp, kể cả khi doanh thu bằng 0."
+   "a": "Từ 01/07/2026 thì không phải nộp tờ khai TNDN theo quý. Công ty tự tính tiền thuế nộp trước của quý, quý nào có thuế thì nộp tiền đúng hạn. Quyết toán thuế cả năm vẫn phải nộp, kể cả khi doanh thu bằng 0."
   },
   {
    "q": "Công ty tạm ngừng kinh doanh có phải nộp tờ khai thuế không?",
-   "a": "Tạm ngừng trọn tháng, quý hoặc năm thì không phải nộp hồ sơ khai thuế của thời gian đó. Tạm ngừng giữa kỳ thì vẫn phải khai phần thời gian còn hoạt động trong kỳ. Nếu không ngừng trọn năm thì vẫn phải nộp quyết toán năm; ngừng trọn cả năm dương lịch thì không phải quyết toán năm đó."
+   "a": "Ngừng đủ một tháng, một quý hoặc một năm thì không phải nộp tờ khai của thời gian đó. Ngừng giữa kỳ thì vẫn khai phần thời gian còn hoạt động. Ngừng đủ cả năm dương lịch thì không phải quyết toán năm đó."
   },
   {
-   "q": "Nộp tờ khai thuế GTGT số 0 chậm có bị phạt không?",
-   "a": "Có thể bị phạt. Dù số thuế bằng 0, nộp tờ khai trễ vẫn có thể bị phạt. Mức phạt tính theo số ngày nộp chậm, theo Nghị định 310/2025/NĐ-CP có hiệu lực từ 16/01/2026."
+   "q": "Nộp tờ khai thuế GTGT số 0 trễ có bị phạt không?",
+   "a": "Có thể bị phạt, dù tiền thuế bằng 0. Mức phạt tính theo số ngày nộp trễ, theo Nghị định 310/2025/NĐ-CP có hiệu lực từ 16/01/2026."
   },
   {
    "q": "Hưng Phúc làm tờ khai cho công ty chưa có doanh thu giá bao nhiêu?",
