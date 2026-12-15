@@ -72,3 +72,5 @@
 | 15/12/2026 | Bài công ty không phát sinh doanh thu (WP 2235) | chủ bỏ qua vì không cần thiết; giữ nháp WP, không đăng, không làm clip | BỎ QUA | - | - | - | - |
 
 | 15/12/2026 | Tạm dừng tác vụ lượt trưa bài hướng dẫn theo từ khóa dài (trig_01Y3Cseowg3YhpceBgx8MoBN) theo ý chủ; chỉ còn lượt sáng và tối cho bài tin chính sách | - | ĐÃ TẠM DỪNG | - | - | - | - |
+
+| 15/12/2026 | Ghi Lệnh 110 mục 0L: tạm ngưng bài viết theo từ khóa dài (chủ đồng ý) | - | ĐÃ GHI | - | - | - | - |
