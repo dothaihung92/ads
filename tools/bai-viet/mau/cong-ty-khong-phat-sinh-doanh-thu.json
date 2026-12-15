@@ -30,12 +30,12 @@
       {
        "icon": "file",
        "title": "1. Mỗi kỳ nộp tờ khai thuế GTGT",
-       "text": "Kỳ là một tháng hoặc một quý, tùy công ty khai theo tháng hay theo quý. Chưa mua bán gì thì ghi số 0 và nộp đúng hạn."
+       "text": "Mỗi tháng hoặc mỗi quý, công ty nộp một tờ khai thuế GTGT. Công ty bạn khai theo tháng hay theo quý được ghi khi đăng ký thuế, không chắc thì hỏi kế toán. Chưa mua bán gì thì ghi số 0 và nộp đúng hạn."
       },
       {
        "icon": "chart",
        "title": "2. Cuối năm nộp quyết toán thuế và báo cáo tài chính",
-       "text": "Quyết toán là tổng kết thuế của cả năm. Báo cáo tài chính là bảng tổng kết tiền và tài sản của công ty. Công ty chưa bán hàng cũng phải làm."
+       "text": "Quyết toán thuế là bản chốt số thuế của cả năm. Báo cáo tài chính là bảng tóm tắt tiền, tài sản, doanh thu và chi phí của công ty trong năm. Công ty chưa bán hàng cũng phải làm cả hai."
       },
       {
        "icon": "building",
@@ -48,7 +48,7 @@
      "type": "callout",
      "kind": "warn",
      "title": "Hay nhầm:",
-     "text": "Nhiều người nghĩ không có tiền thuế phải nộp thì khỏi nộp tờ khai. Không đúng. Số thuế bằng 0 không làm tờ khai hết hạn nộp."
+     "text": "Nhiều người nghĩ không có tiền thuế phải nộp thì khỏi nộp tờ khai. Không đúng. Dù số thuế phải nộp là 0 đồng, công ty vẫn phải nộp tờ khai đúng hạn."
     }
    ]
   },
@@ -69,12 +69,12 @@
       [
        "Tờ khai thuế GTGT",
        "PHẢI nộp",
-       "GTGT là thuế giá trị gia tăng, gắn với hàng hóa, dịch vụ mua vào và bán ra. Chưa có mua bán thì ghi số 0 và đánh dấu vào ô không phát sinh hoạt động trên tờ khai."
+       "GTGT là thuế giá trị gia tăng, gắn với hàng hóa, dịch vụ công ty mua và bán. Nếu trong kỳ không mua, không bán gì thì ghi số 0 và đánh dấu ô không phát sinh hoạt động trên tờ khai."
       ],
       [
        "Tờ khai thuế TNDN theo quý",
        "KHÔNG phải nộp (từ 01/07/2026)",
-       "TNDN là thuế thu nhập doanh nghiệp, đánh trên lợi nhuận. Công ty tự tính tiền thuế tạm nộp của quý (nộp trước, cuối năm tính lại). Quý có thuế thì nộp tiền đúng hạn. Quý không có thuế thì không phải nộp gì."
+       "TNDN là thuế thu nhập doanh nghiệp, đánh trên lợi nhuận. Từ 01/07/2026, công ty không còn nộp tờ khai TNDN mỗi quý, chỉ tự tính số thuế của quý (nộp tạm trước, cuối năm tính lại cả năm). Quý nào có thuế phải nộp thì nộp tiền đúng hạn. Quý không có thuế thì không phải nộp gì."
       ],
       [
        "Quyết toán thuế TNDN cả năm",
@@ -135,7 +135,7 @@
       {
        "when": "Thường cuối tháng 3 năm sau",
        "title": "Quyết toán thuế TNDN và báo cáo tài chính",
-       "text": "Với công ty tính năm từ 01/01 đến 31/12. Ngày chính xác thì hỏi kế toán hoặc cơ quan thuế."
+       "text": "Với công ty tính năm từ 01/01 đến 31/12. Ngày chính xác thì hỏi kế toán hoặc cơ quan thuế quản lý công ty."
       }
      ]
     },
@@ -164,7 +164,7 @@
    "id": "ca-thuc-te",
    "eyebrow": "Một ví dụ",
    "title": "Công ty mới lập tháng 10/2026, quý 4 chưa bán hàng: thuế ra sao?",
-   "intro": "Giả sử công ty TNHH lập tháng 10/2026. Quý 4 chưa bán được hàng, chỉ tốn 30.000.000 đồng thuê văn phòng và dịch vụ. Số tiền này được tính vào chi phí khi tính thuế.",
+   "intro": "Giả sử một công ty được lập tháng 10/2026. Quý 4 chưa bán được hàng, chỉ tốn 30.000.000 đồng thuê văn phòng và dịch vụ. Số tiền này được tính vào chi phí khi tính thuế.",
    "blocks": [
     {
      "type": "svg_equation",
@@ -232,8 +232,8 @@
     {
      "type": "svg_tree",
      "alt": "Sơ đồ chọn cách xử lý tờ khai thuế cho công ty không phát sinh doanh thu: công ty đang hoạt động thì vẫn nộp tờ khai GTGT số 0; tạm ngừng trọn tháng, quý hoặc năm thì không phải khai kỳ đó; tạm ngừng giữa kỳ thì khai phần thời gian còn hoạt động",
-     "caption": "Công ty chưa có doanh thu thuộc trường hợp nào?",
-     "root": "Công ty không có doanh thu",
+     "caption": "Công ty chưa có doanh thu thì thuộc trường hợp nào? Nếu chưa làm thủ tục tạm ngừng thì vẫn phải làm đủ ba việc ở đầu bài.",
+     "root": "Công ty chưa có doanh thu",
      "items": [
       {
        "when": "Chưa làm thủ tục tạm ngừng (chỉ chưa bán được hàng)",
