@@ -1,4 +1,4 @@
-# Bản đọc nhanh: Luật 53/2026/QH16, nộp hồ sơ BHXH chậm (NHÁP WP 2231, 15/12/2026)
+# Bản đọc nhanh: Luật 53/2026/QH16, nộp hồ sơ BHXH chậm (NHÁP WP 2231, đã sửa khung hình ví dụ to hơn và thêm mục phạt tiền, 15/12/2026)
 
 ---
 
@@ -21,9 +21,10 @@ Cả hai đều xuất phát từ việc nộp muộn. Giải trình là việc 
 Nộp muộn thì giải trình. Nộp muộn gây thiệt hại thì thêm bồi thường.
 Ai là người hưởng? Là người được nhận chế độ từ quỹ BHXH, thường là chính người lao động; các trường hợp khác bài không nêu. Luật loại trừ trường hợp lỗi thuộc về người hưởng. Vì vậy công ty nên giữ bằng chứng ngày nhận giấy tờ của người lao động.
 Nộp hồ sơ BHXH chậm 15 ngày trông như thế nào trong thực tế?
-Đây là ví dụ minh họa với ngày tự đặt, không phải hạn thật. Hạn nộp thật của từng chế độ bạn tra theo quy định hiện hành hoặc hỏi cơ quan BHXH. Số ngày muộn tính từ ngày hạn đó.Ví dụ giả định: hạn nộp hồ sơ 10/03/2027, công ty nộp ngày 25/03/2027, như vậy nộp muộn 15 ngày nên phải kèm văn bản giải trìnhHạn nộp (giả định)Ngày10/03/2027→Ngày công ty nộpNgày25/03/2027→Kết quảNộp muộn15 ngàyPhải làmKèm văn bản giải trìnhVí dụ giả định: hạn nộp hồ sơ 10/03/2027, công ty nộp ngày 25/03/2027, như vậy nộp muộn 15 ngày nên phải kèm văn bản giải trìnhHạn nộp (giả định)Ngày10/03/2027→Ngày công ty nộpNgày25/03/2027→Kết quảNộp muộn15 ngàyPhải làmKèm văn bản giải trình
+Đây là ví dụ minh họa với ngày tự đặt, không phải hạn thật. Hạn nộp thật của từng chế độ bạn tra theo quy định hiện hành hoặc hỏi cơ quan BHXH. Số ngày muộn tính từ ngày hạn đó.Ví dụ giả định: hạn nộp hồ sơ 10/03/2027, công ty nộp ngày 25/03/2027, như vậy nộp muộn 15 ngày nên phải kèm văn bản giải trìnhHạn nộp (giả định)Ngày10/03/2027→Ngày công ty nộpNgày25/03/2027→Kết quảNộp muộn15 ngàyPhải làmKèm văn bảngiải trình gửicơ quan BHXHVí dụ giả định: hạn nộp hồ sơ 10/03/2027, công ty nộp ngày 25/03/2027, như vậy nộp muộn 15 ngày nên phải kèm văn bản giải trìnhHạn nộp (giả định)Ngày10/03/2027→Ngày công ty nộpNgày25/03/2027→Kết quảNộp muộn15 ngàyPhải làmKèm văn bản giải trình gửi cơquan BHXH
 Giả sử hạn nộp là 10/03/2027 và công ty nộp ngày 25/03/2027.
 Nếu vì 15 ngày đó mà người lao động nhận tiền chế độ trễ và bị thiệt hại, công ty phải bồi thường, trừ khi lỗi thuộc về người hưởng. Cách tính mức bồi thường không được nêu trong bài này, bạn nên hỏi cơ quan BHXH hoặc kế toán phụ trách khi gặp tình huống thật.
+Nộp hồ sơ chậm có bị phạt tiền không? Với trường hợp nộp hồ sơ chậm, Luật 53/2026/QH16 nêu hai việc công ty phải làm: giải trình bằng văn bản, và bồi thường nếu người hưởng bị thiệt hại. Đừng nhầm với đóng BHXH chậm, là việc khác: đơn vị đóng chậm phải nộp thêm 0,03% mỗi ngày trên số tiền và số ngày chậm (Nghị định 274/2025/NĐ-CP, áp dụng từ 30/11/2025).
 Xem thêm bài viết: Thủ tục báo giảm và chốt sổ BHXH · Cập nhật mức đóng BHXH tháng 7/2026 chi tiết cho người lao động
 Kế toán và nhân sự nên chuẩn bị gì trước 01/03/2027?
 Bốn việc dưới đây là gợi ý của Hưng Phúc để công ty ít rơi vào nộp muộn và có sẵn hồ sơ khi cần giải trình. Đây không phải quy định bắt buộc.Bốn việc nên làm trước 01/03/2027: lập sổ theo dõi hạn nộp hồ sơ BHXH, giao một người phụ trách và một người kiểm tra, soạn sẵn mẫu văn bản giải trình, lưu bằng chứng ngày nhận giấy tờ và ngày nộp hồ sơ1Lập sổ theo dõi hạn nộphồ sơ BHXH2Giao 1 người nộp, 1người kiểm tra3Soạn sẵn mẫu văn bảngiải trình4Lưu bằng chứng ngàynhận giấy tờ và ngàynộp
@@ -44,6 +45,8 @@ Người lao động nộp giấy tờ trễ cho công ty thì ai chịu trách 
 Luật loại trừ trường hợp lỗi thuộc về người hưởng. Công ty nên lưu bằng chứng ngày nhận giấy tờ của người lao động và ngày nộp hồ sơ.
 Văn bản ủy quyền thực hiện BHXH còn giới hạn 12 tháng không?
 Từ 01/03/2027, luật bỏ giới hạn hiệu lực tối đa 12 tháng của văn bản ủy quyền thực hiện BHXH.
+Nộp hồ sơ BHXH chậm có bị phạt tiền không?
+Luật 53/2026/QH16 nêu hai việc cho trường hợp nộp hồ sơ chậm: giải trình bằng văn bản và bồi thường nếu người hưởng bị thiệt hại, trừ khi lỗi thuộc về người hưởng. Đóng BHXH chậm là việc khác: đơn vị phải nộp thêm 0,03% mỗi ngày trên số tiền và số ngày chậm theo Nghị định 274/2025/NĐ-CP.
 Cần theo dõi hạn nộp hồ sơ BHXH cho công ty?
 Hưng Phúc lập sổ theo dõi hạn nộp và soạn hồ sơ BHXH giúp bạn. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí.
 Gọi 098.688.3137Nhắn Zalo

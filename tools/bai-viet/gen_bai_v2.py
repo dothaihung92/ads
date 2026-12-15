@@ -93,25 +93,45 @@ def svg_block(t, b):
             y = y2 + 18 + ht + 22
         return two(g, W, H, gm, Wm, y - 10)
     if t == "svg_equation":
-        it = b["items"]; n = len(it); rows_max = max(len(x["rows"]) for x in it)
-        def card(x, x0, y0, cw, rh=32, fs=14.5):
-            acc = x.get("accent"); ch = 46 + len(x["rows"]) * rh + 6; hc = "var(--a)" if acc else "var(--dk)"
-            o = '<rect x="%.1f" y="%d" width="%.1f" height="%d" rx="12" style="fill:var(--ti);stroke:%s;stroke-width:%s"/>' % (x0, y0, cw, ch, "var(--a)" if acc else "var(--ln)", "3" if acc else "1.5")
-            o += '<rect x="%.1f" y="%d" width="%.1f" height="38" rx="12" style="fill:%s"/><rect x="%.1f" y="%d" width="%.1f" height="16" style="fill:%s"/>' % (x0, y0, cw, hc, x0, y0 + 22, cw, hc)
-            o += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:#fff;font-size:%s;font-weight:800">%s</text>' % (x0 + cw / 2, y0 + 25, fs + 1, _esc(x["title"]))
+        it = b["items"]; n = len(it)
+        def rows_layout(x, cw, fs):
+            """Mỗi dòng: nếu nhãn + giá trị không vừa một hàng thì xếp giá trị xuống dòng dưới (tự ngắt dòng), không bao giờ đè chữ."""
+            out = []; cpl = lambda f: max(8, int((cw - 24) / (f * 0.56)))
             for k, (lb, vl) in enumerate(x["rows"]):
-                y = y0 + 68 + k * rh; last = (k == len(x["rows"]) - 1) and x.get("bold_last", True)
-                o += '<text x="%.1f" y="%d" style="fill:var(--tx);font-size:%s;%s">%s</text><text x="%.1f" y="%d" text-anchor="end" style="fill:var(--ink);font-size:%s;font-weight:%s">%s</text>' % (x0 + 12, y, fs - 1, "font-weight:700;" if last else "", _esc(lb), x0 + cw - 12, y, fs, "800" if last else "600", _esc(vl))
-                if k < len(x["rows"]) - 1: o += '<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" style="stroke:var(--ln);stroke-width:1"/>' % (x0 + 10, y + 11, x0 + cw - 10, y + 11)
+                one = (len(lb) * (fs - 1) * 0.56 + len(vl) * fs * 0.62 + 20) <= (cw - 24)
+                if one: out.append(dict(lb=lb, vl=[vl], one=True, h=int(fs * 2.0)))
+                else:
+                    vls = _wrap(vl, int((cw - 24) / (fs * 0.62)))
+                    out.append(dict(lb=lb, vl=vls, one=False, h=int(fs * 1.4 + fs * 1.45 * len(vls) + 10)))
+            return out
+        def card_h(x, cw, fs): return 56 + sum(r["h"] for r in rows_layout(x, cw, fs)) + 8
+        def card(x, x0, y0, cw, fs, hh=None):
+            acc = x.get("accent"); hc = "var(--a)" if acc else "var(--dk)"; R = rows_layout(x, cw, fs); ch = hh or card_h(x, cw, fs)
+            o = '<rect x="%.1f" y="%d" width="%.1f" height="%d" rx="12" style="fill:var(--ti);stroke:%s;stroke-width:%s"/>' % (x0, y0, cw, ch, "var(--a)" if acc else "var(--ln)", "3" if acc else "1.5")
+            o += '<rect x="%.1f" y="%d" width="%.1f" height="46" rx="12" style="fill:%s"/><rect x="%.1f" y="%d" width="%.1f" height="20" style="fill:%s"/>' % (x0, y0, cw, hc, x0, y0 + 26, cw, hc)
+            tl = _wrap(x["title"], max(10, int((cw - 16) / ((fs + 2) * 0.5))))[:2]
+            for q, ln in enumerate(tl): o += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:#fff;font-size:%s;font-weight:800">%s</text>' % (x0 + cw / 2, y0 + 30 + q * 0 if len(tl) == 1 else y0 + 21 + q * 19, fs + 2, _esc(ln))
+            y = y0 + 56
+            for k, r in enumerate(R):
+                last = (k == len(R) - 1) and x.get("bold_last", True)
+                if r["one"]:
+                    yy = y + int(fs * 1.35)
+                    o += '<text x="%.1f" y="%d" style="fill:var(--tx);font-size:%s;%s">%s</text><text x="%.1f" y="%d" text-anchor="end" style="fill:var(--ink);font-size:%s;font-weight:%s">%s</text>' % (x0 + 12, yy, fs - 1, "font-weight:700;" if last else "", _esc(r["lb"]), x0 + cw - 12, yy, fs, "800" if last else "700", _esc(r["vl"][0]))
+                else:
+                    yy = y + int(fs * 1.1)
+                    o += '<text x="%.1f" y="%d" style="fill:var(--tx);font-size:%s;font-weight:700">%s</text>' % (x0 + 12, yy, fs - 1, _esc(r["lb"]))
+                    for m, ln in enumerate(r["vl"]): o += '<text x="%.1f" y="%d" style="fill:var(--ink);font-size:%s;font-weight:800">%s</text>' % (x0 + 12, yy + int(fs * 1.5) * (m + 1), fs + 1, _esc(ln))
+                y += r["h"]
+                if k < len(R) - 1: o += '<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" style="stroke:var(--ln);stroke-width:1"/>' % (x0 + 10, y - 4, x0 + cw - 10, y - 4)
             return o, ch
-        W = 720; gap = 44; cw = (W - gap * (n - 1)) / n; g = ""; chd = 0
+        W = 720; gap = 44; cw = (W - gap * (n - 1)) / n; fsd = 19 if n >= 3 else 20; chd = max(card_h(x, cw, fsd) for x in it); g = ""
         for i, x in enumerate(it):
-            o, chd = card(x, i * (cw + gap), 8, cw); g += o
+            o, _ = card(x, i * (cw + gap), 8, cw, fsd, chd); g += o
             if i < n - 1:
                 ox = i * (cw + gap) + cw + gap / 2; g += '<circle cx="%.1f" cy="%d" r="18" style="fill:var(--a2)"/><text x="%.1f" y="%d" text-anchor="middle" style="fill:#fff;font-size:22px;font-weight:800">%s</text>' % (ox, 8 + chd // 2, ox, 8 + chd // 2 + 8, _esc(x.get("op", "+")))
         Wm = 360; gm = ""; y = 6
         for i, x in enumerate(it):
-            o, ch = card(x, 6, y, Wm - 12, 34, 16); gm += o; y += ch
+            o, ch = card(x, 6, y, Wm - 12, 17); gm += o; y += ch
             if i < n - 1:
                 gm += '<circle cx="180" cy="%d" r="17" style="fill:var(--a2)"/><text x="180" y="%d" text-anchor="middle" style="fill:#fff;font-size:22px;font-weight:800">%s</text>' % (y + 20, y + 28, _esc(x.get("op", "+"))); y += 40
         return two(g, W, chd + 16, gm, Wm, y + 6)

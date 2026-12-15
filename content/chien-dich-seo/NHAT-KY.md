@@ -54,3 +54,5 @@
 | 14/12/2026 | Facebook cho bài Lương tối thiểu vùng 2027 (WP 2228) | clip-luong-toi-thieu-vung-2027 (75,8 giây) | ĐÃ ĐĂNG sau khi chủ gõ duyệt clip | - | - | clip-luong-toi-thieu-vung-2027 | Hưng Phúc: video 3161446607529170; Group Kế Toán HCM: video 2126005531362900 |
 
 | 15/12/2026 (sáng) | Luật 53/2026/QH16 sửa Luật BHXH: nộp hồ sơ BHXH chậm phải giải trình và bồi thường (mục 3C; không có tin mới trong đêm) | WP ID 2231, slug nop-ho-so-bhxh-cham-boi-thuong, bố cục hoi-dap-chat, khung: ba tình huống (đúng hạn, muộn, muộn gây thiệt hại) trước, rồi giải trình khác bồi thường, ví dụ ngày giả định, việc cần làm, thay đổi khác; vì sao: người tìm tiêu đề này cần biết "phải làm gì khi nộp chậm" trước | NHÁP, chờ chủ duyệt; nguồn thuvienphapluat.vn, luatvietnam.vn, dantri.com.vn, vietnamplus.vn; không đọc được toàn văn | xem kiem-chung/2026-12-15-sang.md | 16/16 | chưa làm | chưa đăng |
+
+| 15/12/2026 | Nộp hồ sơ BHXH chậm (nháp WP 2231): sửa khung hình ví dụ to và không đè chữ, thêm mục có bị phạt tiền không | hoi-dap-chat | NHÁP chờ chủ duyệt; 16/16 | - | 16/16 | chưa làm | chưa đăng |
