@@ -60,3 +60,5 @@
 | 15/12/2026 | Nộp hồ sơ BHXH chậm (WP 2231) | slug nop-ho-so-bhxh-cham-boi-thuong | ĐÃ ĐĂNG 15/12/2026 sau khi chủ gõ duyệt bài; sau đăng HTTP 200, canonical đúng, 1 H1, FAQ schema có | xem kiem-chung/2026-12-15-sang.md | 16/16 | đang làm clip | chưa đăng |
 
 | 15/12/2026 | Clip BHXH nộp chậm (WP 2231) | clip-nop-ho-so-bhxh-cham (84,7 giây, khung chat hỏi đáp) | chờ chủ duyệt clip | - | - | - | chưa đăng |
+
+| 15/12/2026 | Facebook cho bài Nộp hồ sơ BHXH chậm (WP 2231) | clip-nop-ho-so-bhxh-cham (84,7 giây) | ĐÃ ĐĂNG sau khi chủ gõ duyệt clip | - | - | clip-nop-ho-so-bhxh-cham | Hưng Phúc: video 1674753071016228; Group Kế Toán HCM: video 1435901378318932 |
