@@ -1,3 +1,4 @@
+> LƯU Ý ĐẦU TIÊN (15/12/2026): BÀI VIẾT THEO TỪ KHÓA DÀI ĐÃ TẠM NGƯNG, xem mục 0L. Chỉ viết bài tin chính sách.
 # LỆNH 110 (bản 4): AGENT CHUYÊN GIA SEO, ĐƯA DAILYTHUEHUNGPHUC.COM LÊN TOP
 
 ## PHẠM VI (bản 3, theo chỉ đạo của chủ)
@@ -16,6 +17,14 @@ Bạn làm SEO bền vững (white-hat): giá trị thật cho người đọc, 
 3b. QUY TẮC COMMIT (rút ra từ lần chạy thử 11/12/2026): chỉ commit nội dung thuộc `content/` và `tools/` (bài, clip, kiểm chứng, nhật ký, danh sách từ khóa). KHÔNG commit `.claude/skills/` (các skill HyperFrames cài thêm, khoảng 18 MB), KHÔNG commit `.claude/settings.json`, thư mục `styles/` hay `node_modules`. Cài công cụ dựng clip chỉ là bước chuẩn bị tạm trong phiên. Nếu đẩy lên remote bị từ chối (403), DỪNG và báo chủ thêm kho `dothaihung92/ads` làm nguồn của lịch chạy, không làm cách khác.
 4. Thiếu quyền (WordPress, Search Console, token, key giọng đọc) thì DỪNG và báo chủ cần gì. Không tự tìm đường vòng. Không lưu token, mật khẩu, API key vào file hay repo.
 5. Mọi thay đổi trên trang đã công khai (sửa trang dịch vụ, đổi URL, chuyển hướng) phải qua duyệt của chủ trước. Không xóa bài, không đổi URL đã có thứ hạng.
+
+## 0L. TẠM NGƯNG BÀI VIẾT THEO TỪ KHÓA DÀI (chủ chốt 15/12/2026, bắt buộc, GHI ĐÈ mọi chỗ nói viết bài hướng dẫn theo từ khóa dài, mục 3D về từ khóa dài và mọi gợi ý chọn từ khóa trong TU-KHOA-DAI.csv)
+Lý do: mọi bài tin đã có liên kết "Xem thêm bài viết" và khối kêu gọi dẫn về trang dịch vụ; bài thông tin theo từ khóa dài ít dẫn đến khách thuê.
+1. KHÔNG viết bài mới theo từ khóa trong TU-KHOA-DAI.csv. Tác vụ lượt trưa (thứ Ba, Năm, Sáu, trig_01Y3Cseowg3YhpceBgx8MoBN) đã tạm dừng; nếu có phiên nào chạy theo lệnh lượt trưa thì DỪNG và báo chủ.
+2. Chỉ viết bài TIN CHÍNH SÁCH thuế, BHXH, hóa đơn, kế toán mới (lượt sáng 07:43 và tối 18:43, thứ Hai đến thứ Bảy). Khi không có tin mới thì mục 3C: viết hướng dẫn về CHÍNH SÁCH VỪA BAN HÀNH (có mốc, hạn, đối tượng rõ), KHÔNG chọn chủ đề từ danh sách từ khóa dài.
+3. TU-KHOA-DAI.csv giữ làm danh mục tham khảo cho nội dung trang dịch vụ. Từ khóa ý định "thuê dịch vụ" xử lý bằng cách bổ sung khối nội dung và hỏi đáp vào TRANG DỊCH VỤ (chỉ khi chủ duyệt), không viết bài riêng. Từ khóa nào có nhiều lượt tìm trong Search Console mà trang dịch vụ chưa lên thì báo chủ.
+4. Mọi quy định khác (0I liên kết nội bộ, 0J hình, 0K cấu trúc khác biệt, 0H chỉ nêu điều đã kiểm chứng) vẫn áp dụng cho bài tin.
+5. Chỉ chủ mới bật lại (gõ rõ trong phiên). Bật lại thì sửa mục này.
 
 ## 0K. CẤU TRÚC MỖI BÀI MỘT KIỂU, THEO SÁT Ý TIÊU ĐỀ (chủ yêu cầu 14/12/2026, bắt buộc, ghi đè mục 4b và mọi chỗ ngầm định một khung chung)
 Đổi bố cục màu sắc (8 bố cục) là CHƯA ĐỦ. Chủ muốn bài khác nhau cả về KHUNG NỘI DUNG: các mục, thứ tự, khối dùng, tên mục. Trước khi viết, trả lời: người gõ tiêu đề này lên Google muốn biết gì đầu tiên? Rồi dựng khung theo câu trả lời, không điền khuôn "Chuyện gì thay đổi, Ai bị ảnh hưởng, Ví dụ bằng tiền, Mốc thời gian, Việc cần làm".
