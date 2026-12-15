@@ -68,3 +68,5 @@
 | 15/12/2026 | Nháp WP 2235 (công ty không phát sinh doanh thu): dựng lại khung: dẫn bài kiểu dap-an ("CÓ."), mở bằng ba hiểu lầm, lịch cả năm dạng timeline, ca thực tế, mục cuối là tình trạng công ty; kiem_tra_khac_biet 11/11, kiem_tra_seo 16/16 | tap-chi | NHÁP chờ chủ duyệt | - | 16/16 | chưa làm | chưa đăng |
 
 | 15/12/2026 | Nháp WP 2235: viết lại bằng lời đơn giản theo chủ báo khó hiểu: mở bằng ba việc, giải thích từng từ chuyên môn, đưa số văn bản xuống đoạn nhỏ cuối bài, bỏ câu hỏi giá; người đọc thử 2 vòng (cùng điểm dễ hiểu 2/5 từ người đọc khó tính, đã sửa các chỗ nêu); kiem_tra_khac_biet 11/11, kiem_tra_seo 16/16 | tap-chi | NHÁP chờ chủ duyệt | - | 16/16 | chưa làm | chưa đăng |
+
+| 15/12/2026 | Bài công ty không phát sinh doanh thu (WP 2235) | chủ bỏ qua vì không cần thiết; giữ nháp WP, không đăng, không làm clip | BỎ QUA | - | - | - | - |
