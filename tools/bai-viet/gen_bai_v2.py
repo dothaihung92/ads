@@ -197,6 +197,25 @@ def css_for(P, pid):
     if d: s = s.replace(".%s th{background:var(--dk)" % pid, ".%s th{background:var(--a)" % pid)
     return "<style>" + s + "</style>"
 
+def lead_html(spec):
+    """Phần dẫn bài. Nhiều KIỂU dẫn khác nhau (spec["lead_kieu"]) để các bài không mở đầu giống nhau:
+    thuong (đoạn văn), dap-an (chữ to trả lời ngay, ví dụ CÓ / KHÔNG / 5.700.000), tinh-huong (tình huống như lời kể), cau-hoi (câu hỏi lớn rồi trả lời), con-so (con số lớn kèm lời giải thích).
+    spec["lead_big"] là chữ hoặc số lớn (dap-an, con-so), spec["lead_q"] là câu hỏi (cau-hoi). spec["cap_nhat"] là dòng ngày cập nhật nhỏ bên dưới."""
+    kieu = spec.get("lead_kieu", "thuong"); t = spec["lead"]; big = _h.escape(spec.get("lead_big", "")); W = "max-width:1180px;margin:0 auto 14px;padding:0 24px"
+    base = "font-size:18px;font-weight:600;line-height:1.5"
+    if kieu == "dap-an":
+        out = '<div style="%s;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center"><div style="font-size:clamp(54px,9vw,96px);font-weight:900;line-height:1;color:#d1180b;letter-spacing:-.02em">%s</div><p style="flex:1 1 320px;margin:0;%s">%s</p></div>' % (W, big, base, t)
+    elif kieu == "con-so":
+        out = '<div style="%s;display:flex;flex-wrap:wrap;gap:8px 26px;align-items:flex-end"><div style="font-size:clamp(48px,8vw,88px);font-weight:900;line-height:1;color:#0b5fd6">%s</div><p style="flex:1 1 320px;margin:0;%s">%s</p></div>' % (W, big, base, t)
+    elif kieu == "tinh-huong":
+        out = '<blockquote style="%s;border-left:6px solid #d1180b;padding-left:22px;font-style:italic;font-size:19px;font-weight:500;line-height:1.6;color:#222">%s</blockquote>' % (W, t)
+    elif kieu == "cau-hoi":
+        out = '<div style="%s"><div style="font-size:clamp(24px,3.6vw,36px);font-weight:900;line-height:1.25;margin-bottom:10px">%s</div><p style="margin:0;%s">%s</p></div>' % (W, _h.escape(spec.get("lead_q", "")), base, t)
+    else:
+        out = '<p style="%s;%s">%s</p>' % (W, base, t)
+    if spec.get("cap_nhat"): out += '\n<p style="max-width:1180px;margin:0 auto 14px;padding:0 24px;font-size:14px;color:#6b7280">%s</p>' % _h.escape(spec["cap_nhat"])
+    return out + "\n"
+
 def render(spec, bo_cuc=None):
     name = bo_cuc or spec.get("bo_cuc", "tap-chi"); P = PRESETS[name]; pid = "hp5 hp5-" + name
     sel = ".hp5-" + name; css = css_for(P, "hp5-" + name)
@@ -319,7 +338,7 @@ def render(spec, bo_cuc=None):
         return '<section id="ket-luan" style="border-top:4px solid var(--a);padding-top:18px"><h2 style="font-size:clamp(24px,3vw,34px);margin-bottom:8px">Tóm lại</h2><p style="font-size:18px">%s</p></section>' % c if c else ""
     parts = {"h": hero(), "q": quick(), "s": "\n".join(sec(i, s) for i, s in enumerate(secs)), "f": faqsec(), "c": ctasec(), "l": linksec()}
     body = "\n\n".join(parts[ch] for ch in spec.get("thu_tu", P["order"]) if ch in parts) + "\n\n" + concl()
-    lead = '<p style="max-width:1180px;margin:0 auto 14px;padding:0 24px;font-size:18px;font-weight:600;line-height:1.5">%s</p>\n' % spec["lead"]
+    lead = lead_html(spec)
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq]}
     page = lead + css + '\n<div class="%s">\n%s\n</div>' % (pid, body)
     if faq: page += '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n"
