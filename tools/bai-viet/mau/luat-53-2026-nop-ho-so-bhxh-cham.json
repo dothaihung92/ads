@@ -1,0 +1,182 @@
+{
+ "bo_cuc": "hoi-dap-chat",
+ "thu_tu": "hsfcl",
+ "keyword": "nộp hồ sơ BHXH chậm",
+ "title": "Nộp hồ sơ BHXH chậm phải giải trình và bồi thường từ 01/03/2027: doanh nghiệp cần làm gì",
+ "kicker": "Tin bảo hiểm xã hội, Luật số 53/2026/QH16",
+ "lead": "Từ 01/03/2027, công ty nộp hồ sơ BHXH chậm (hồ sơ hưởng chế độ của người lao động) phải gửi kèm văn bản giải trình cho cơ quan BHXH, và nếu việc nộp muộn làm người lao động thiệt hại thì công ty phải bồi thường. Trách nhiệm của doanh nghiệp NẶNG HƠN, không phải nhẹ đi. Luật số 53/2026/QH16 sửa Luật BHXH 2024 (số 41/2024/QH15) theo hướng này. Bài giải thích bằng lời thường, kèm việc kế toán và nhân sự nên chuẩn bị từ bây giờ. Cập nhật ngày 15/12/2026 từ Đại Lý Thuế Hưng Phúc.",
+ "summary": "Luật BHXH sửa đổi số 53/2026/QH16 có hiệu lực 01/03/2027: doanh nghiệp nộp hồ sơ hưởng chế độ BHXH muộn phải giải trình bằng văn bản và bồi thường nếu gây thiệt hại cho người lao động. Việc cần làm cho kế toán, nhân sự.",
+ "hero_q": "Công ty nộp hồ sơ BHXH chậm từ 01/03/2027 thì sao?",
+ "hero_a": "Phải gửi kèm văn bản giải trình lý do nộp muộn. Nếu người lao động bị thiệt hại vì nộp muộn thì công ty phải bồi thường, trừ khi lỗi thuộc về chính người lao động.",
+ "chips": [
+  "Từ 01/03/2027",
+  "Luật số 53/2026/QH16",
+  "Nộp muộn: giải trình bằng văn bản",
+  "Gây thiệt hại: bồi thường"
+ ],
+ "image_alt": "Nộp hồ sơ BHXH chậm: kế toán Hưng Phúc rà soát hạn nộp hồ sơ bảo hiểm xã hội cho doanh nghiệp",
+ "quick_title": "Hiểu nhanh",
+ "quick": [],
+ "sections": [
+  {
+   "id": "tinh-huong",
+   "eyebrow": "Ba tình huống",
+   "title": "Công ty nộp hồ sơ BHXH đúng hạn, nộp muộn, nộp muộn gây thiệt hại: mỗi trường hợp phải làm gì?",
+   "intro": "Hồ sơ hưởng chế độ BHXH là bộ giấy tờ để người lao động được nhận tiền chế độ từ quỹ BHXH. Công ty là bên nộp hồ sơ cho cơ quan BHXH. Luật mới bổ sung khoản 2a vào Điều 13 của Luật BHXH 2024 (Điều quy định trách nhiệm của người sử dụng lao động), chia thành ba tình huống như bảng dưới.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": ["Tình huống", "Công ty phải làm gì từ 01/03/2027"],
+     "rows": [
+      ["Nộp hồ sơ đúng hạn", "Làm như bình thường, không cần giải trình."],
+      ["Nộp hồ sơ muộn", "Gửi kèm văn bản giải trình lý do nộp muộn cho cơ quan BHXH khi nộp hồ sơ."],
+      ["Nộp muộn và người lao động bị thiệt hại", "Bồi thường cho người lao động, trừ khi lỗi thuộc về chính người lao động."]
+     ]
+    },
+    {
+     "type": "svg_tree",
+     "alt": "Sơ đồ xử lý hồ sơ BHXH từ 01/03/2027: nộp đúng hạn thì không cần giải trình; nộp muộn thì kèm văn bản giải trình; nộp muộn gây thiệt hại cho người lao động thì bồi thường, trừ khi lỗi thuộc về người lao động",
+     "caption": "Hồ sơ nộp muộn thì xử lý theo nhánh nào.",
+     "root": "Hồ sơ hưởng chế độ BHXH của người lao động đến hạn nộp",
+     "items": [
+      {"when": "Nộp đúng hạn", "then": "Không cần giải trình"},
+      {"when": "Nộp muộn", "then": "Kèm văn bản giải trình gửi cơ quan BHXH"},
+      {"when": "Nộp muộn, người lao động bị thiệt hại", "then": "Bồi thường, trừ khi lỗi thuộc về người lao động"}
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warn",
+     "title": "Hướng thay đổi:",
+     "text": "Đây là siết trách nhiệm của doanh nghiệp. Cơ quan BHXH cũng phải bồi thường nếu giải quyết hồ sơ chậm gây thiệt hại cho người hưởng. Nghĩa là trách nhiệm được nêu cho cả hai bên, không chỉ công ty."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {"text": "Mức đóng BHXH 2027: tổng 31,8% từ 01/02/2027, quỹ tai nạn lao động giảm còn 0,3%", "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "van-ban",
+   "eyebrow": "Giải trình và bồi thường",
+   "title": "Văn bản giải trình khác gì với bồi thường, và hai việc này giống nhau ở đâu?",
+   "intro": "Giải trình là việc phải làm mỗi khi nộp muộn, dù người lao động có bị thiệt hại hay không. Bồi thường chỉ xuất hiện khi có thiệt hại.",
+   "blocks": [
+    {
+     "type": "svg_docs",
+     "alt": "Hai việc công ty phải làm khi nộp hồ sơ BHXH muộn: gửi văn bản giải trình kèm hồ sơ; và nếu người lao động bị thiệt hại thì bồi thường, trừ khi lỗi thuộc về người hưởng",
+     "caption": "Nộp muộn thì giải trình. Nộp muộn gây thiệt hại thì thêm bồi thường.",
+     "left": {"title": "Nộp muộn", "doc1": "Hồ sơ nộp muộn", "doc2": "Văn bản giải trình", "note": "Gửi kèm khi nộp hồ sơ"},
+     "right": {"title": "Có thiệt hại", "doc1": "Hồ sơ nộp muộn", "doc2": "Bồi thường người lao động", "note": "Trừ khi lỗi thuộc về người hưởng"}
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Ai là người hưởng?",
+     "text": "Là người được nhận chế độ từ quỹ BHXH, thường là chính người lao động. Luật loại trừ trường hợp lỗi thuộc về người hưởng. Vì vậy công ty nên giữ bằng chứng ngày nhận giấy tờ của người lao động."
+    }
+   ]
+  },
+  {
+   "id": "vi-du",
+   "eyebrow": "Ví dụ giả định",
+   "title": "Nộp hồ sơ BHXH chậm 15 ngày trông như thế nào trong thực tế?",
+   "intro": "Ví dụ dưới đây dùng ngày giả định để dễ hình dung. Hạn nộp thật của từng loại chế độ bạn tra theo quy định hiện hành hoặc hỏi cơ quan BHXH.",
+   "blocks": [
+    {
+     "type": "svg_equation",
+     "alt": "Ví dụ giả định: hạn nộp hồ sơ 10/03/2027, công ty nộp ngày 25/03/2027, như vậy nộp muộn 15 ngày nên phải kèm văn bản giải trình",
+     "caption": "Giả sử hạn nộp là 10/03/2027 và công ty nộp ngày 25/03/2027.",
+     "items": [
+      {"title": "Hạn nộp (giả định)", "rows": [["Ngày", "10/03/2027"]], "op": "→"},
+      {"title": "Ngày công ty nộp", "rows": [["Ngày", "25/03/2027"]], "op": "→"},
+      {"title": "Kết quả", "accent": true, "rows": [["Nộp muộn", "15 ngày"], ["Phải làm", "Kèm văn bản giải trình"]]}
+     ]
+    },
+    {
+     "type": "text",
+     "html": "Nếu vì 15 ngày đó mà người lao động nhận tiền chế độ trễ và bị thiệt hại, công ty phải bồi thường, trừ khi lỗi thuộc về người lao động. Cách tính mức bồi thường không được nêu trong bài này, bạn nên hỏi cơ quan BHXH hoặc kế toán phụ trách khi gặp tình huống thật."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {"text": "Thủ tục báo giảm và chốt sổ BHXH", "href": "https://dailythuehungphuc.com/thu-tuc-bao-giam-va-chot-so-bhxh/"},
+      {"text": "Cập nhật mức đóng BHXH tháng 7/2026 chi tiết cho người lao động", "href": "https://dailythuehungphuc.com/cap-nhat-muc-dong-bhxh-thang-7-2026/"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lam-gi",
+   "eyebrow": "Việc cần làm",
+   "title": "Kế toán và nhân sự nên chuẩn bị gì trước 01/03/2027?",
+   "intro": "Bốn việc dưới đây là gợi ý của Hưng Phúc để công ty ít rơi vào nộp muộn và có sẵn hồ sơ khi cần giải trình. Đây không phải quy định bắt buộc.",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "alt": "Bốn việc nên làm trước 01/03/2027: lập sổ theo dõi hạn nộp hồ sơ BHXH, giao một người phụ trách và một người kiểm tra, soạn sẵn mẫu văn bản giải trình, lưu bằng chứng ngày nhận giấy tờ và ngày nộp hồ sơ",
+     "items": [
+      {"title": "Lập sổ theo dõi hạn nộp hồ sơ BHXH"},
+      {"title": "Giao 1 người nộp, 1 người kiểm tra"},
+      {"title": "Soạn sẵn mẫu văn bản giải trình"},
+      {"title": "Lưu bằng chứng ngày nhận giấy tờ và ngày nộp"}
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": {"src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg", "alt": "Nộp hồ sơ BHXH chậm: kế toán Hưng Phúc rà soát hạn nộp hồ sơ bảo hiểm xã hội cho doanh nghiệp", "w": 600, "h": 523},
+     "caption": "Kế toán Hưng Phúc theo dõi hạn nộp hồ sơ BHXH để công ty không nộp muộn."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {"text": "Dịch vụ kế toán trọn gói cho công ty", "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khac",
+   "eyebrow": "Thay đổi khác",
+   "title": "Luật 53/2026/QH16 còn thay đổi gì đáng biết?",
+   "intro": "Luật chỉ có 2 điều, được Quốc hội thông qua ngày 21/11/2026 và có hiệu lực từ 01/03/2027. Ngoài trách nhiệm nộp hồ sơ, doanh nghiệp và người lao động nên biết thêm một điểm sau.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": ["Nội dung", "Trước 01/03/2027", "Từ 01/03/2027"],
+     "rows": [
+      ["Hiệu lực của văn bản ủy quyền thực hiện BHXH (ví dụ nhờ người khác nhận lương hưu, trợ cấp)", "Tối đa 12 tháng", "Không còn giới hạn tối đa 12 tháng"]
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "Từ 01/03/2027 công ty nộp hồ sơ BHXH muộn thì phải làm gì?", "a": "Gửi kèm văn bản giải trình lý do nộp muộn cho cơ quan BHXH khi nộp hồ sơ. Nếu việc nộp muộn gây thiệt hại cho người lao động thì phải bồi thường, trừ khi lỗi thuộc về chính người lao động."},
+  {"q": "Luật số 53/2026/QH16 có hiệu lực từ khi nào?", "a": "Từ ngày 01/03/2027. Luật được Quốc hội thông qua ngày 21/11/2026, gồm 2 điều, sửa đổi Luật BHXH 2024 (số 41/2024/QH15)."},
+  {"q": "Cơ quan BHXH giải quyết chậm thì sao?", "a": "Cơ quan BHXH cũng phải bồi thường nếu giải quyết chậm so với thời hạn quy định và gây thiệt hại cho người hưởng, trừ khi lỗi thuộc về người hưởng."},
+  {"q": "Người lao động nộp giấy tờ trễ cho công ty thì ai chịu trách nhiệm?", "a": "Luật loại trừ trường hợp lỗi thuộc về người hưởng. Công ty nên lưu bằng chứng ngày nhận giấy tờ của người lao động và ngày nộp hồ sơ."},
+  {"q": "Văn bản ủy quyền thực hiện BHXH còn giới hạn 12 tháng không?", "a": "Từ 01/03/2027, luật bỏ giới hạn hiệu lực tối đa 12 tháng của văn bản ủy quyền thực hiện BHXH."}
+ ],
+ "conclusion": "Nhớ ba ý: từ 01/03/2027 nộp hồ sơ BHXH chậm thì phải kèm văn bản giải trình; nộp muộn gây thiệt hại cho người lao động thì công ty phải bồi thường, trừ khi lỗi thuộc về người lao động; việc nên làm ngay là lập sổ theo dõi hạn nộp và lưu bằng chứng ngày nhận giấy tờ.",
+ "cta": {
+  "title": "Cần theo dõi hạn nộp hồ sơ BHXH cho công ty?",
+  "text": "Hưng Phúc lập sổ theo dõi hạn nộp và soạn hồ sơ BHXH giúp bạn. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí."
+ },
+ "seo": {
+  "focus_keyword": "nộp hồ sơ BHXH chậm",
+  "secondary_keywords": ["Luật số 53/2026/QH16", "bồi thường BHXH", "văn bản giải trình BHXH", "Luật BHXH sửa đổi 2026"],
+  "title": "Nộp Hồ Sơ BHXH Chậm Phải Bồi Thường Từ 01/03/2027",
+  "description": "Nộp hồ sơ BHXH chậm từ 01/03/2027 phải giải trình bằng văn bản và bồi thường nếu gây thiệt hại (Luật 53/2026), kèm việc cần làm. Gọi Hưng Phúc.",
+  "slug": "nop-ho-so-bhxh-cham-boi-thuong"
+ },
+ "links": [
+  {"text": "Mức đóng BHXH 2027", "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"},
+  {"text": "Thủ tục báo giảm và chốt sổ BHXH", "href": "https://dailythuehungphuc.com/thu-tuc-bao-giam-va-chot-so-bhxh/"},
+  {"text": "Dịch vụ kế toán trọn gói", "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"},
+  {"text": "Luật số 53/2026/QH16 trên luatvietnam.vn", "href": "https://luatvietnam.vn/lao-dong-tien-luong/luat-53-2026-qh16-quoc-hoi-460156-d1.html", "ext": true},
+  {"text": "Luật sửa đổi Luật BHXH 2026 và điểm mới từ 01/3/2027 trên thuvienphapluat.vn", "href": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/luat-sua-doi-luat-bao-hiem-xa-hoi-2026-va-diem-moi-tu-0132027-51491.html", "ext": true}
+ ]
+}
