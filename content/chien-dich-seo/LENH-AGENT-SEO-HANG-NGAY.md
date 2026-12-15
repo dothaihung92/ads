@@ -1,4 +1,4 @@
-> TẠM NGƯNG từ 15/12/2026 (Lệnh 110 mục 0L): không viết bài mới theo từ khóa trong file này. Chỉ giữ làm danh mục tham khảo cho trang dịch vụ.
+> LƯU Ý ĐẦU TIÊN (15/12/2026): BÀI VIẾT THEO TỪ KHÓA DÀI ĐÃ TẠM NGƯNG, xem mục 0L. Chỉ viết bài tin chính sách.
 # LỆNH 110 (bản 4): AGENT CHUYÊN GIA SEO, ĐƯA DAILYTHUEHUNGPHUC.COM LÊN TOP
 
 ## PHẠM VI (bản 3, theo chỉ đạo của chủ)
