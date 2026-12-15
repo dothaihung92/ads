@@ -1,0 +1,396 @@
+{
+ "bo_cuc": "so-lieu",
+ "thu_tu": "hsfcl",
+ "keyword": "giảm trừ gia cảnh 2026",
+ "title": "Giảm trừ gia cảnh 2026: 15,5 triệu cho bản thân, 6,2 triệu cho mỗi người phụ thuộc, kế toán tính thuế TNCN thế nào",
+ "kicker": "Thuế thu nhập cá nhân, Nghị quyết 110/2025/UBTVQH15",
+ "lead_kieu": "con-so",
+ "lead_big": "15,5 triệu",
+ "lead": "là mức giảm trừ gia cảnh 2026 cho chính người nộp thuế mỗi tháng khi tính thuế thu nhập cá nhân (TNCN), tăng từ 11 triệu. Mỗi người phụ thuộc được trừ 6,2 triệu mỗi tháng, tăng từ 4,4 triệu. \"Giảm trừ gia cảnh\" là khoản tiền được trừ khỏi thu nhập trước khi tính thuế, nên người lao động nộp ít thuế hơn. Công ty khấu trừ thuế thay cho nhân viên nên kế toán phải tính theo mức mới.",
+ "cap_nhat": "Cập nhật ngày 15/12/2026",
+ "summary": "Giảm trừ gia cảnh 2026 tăng lên 15,5 triệu đồng mỗi tháng cho bản thân và 6,2 triệu đồng cho mỗi người phụ thuộc theo Nghị quyết 110/2025/UBTVQH15. Có bảng trước và sau, ví dụ tính thuế, việc cho kế toán.",
+ "hero_q": "Giảm trừ gia cảnh năm 2026 là bao nhiêu?",
+ "hero_a": "Bản thân 15,5 triệu đồng mỗi tháng (186 triệu đồng mỗi năm), mỗi người phụ thuộc 6,2 triệu đồng mỗi tháng. Trước đó là 11 triệu và 4,4 triệu.",
+ "chips": [
+  "Bản thân: 11 → 15,5 triệu/tháng",
+  "Người phụ thuộc: 4,4 → 6,2 triệu/tháng",
+  "Áp dụng từ kỳ tính thuế 2026",
+  "Công ty nộp hồ sơ quyết toán trước 31/03/2027"
+ ],
+ "image_alt": "Giảm trừ gia cảnh 2026: kế toán Hưng Phúc tính thuế thu nhập cá nhân theo mức giảm trừ mới cho nhân viên công ty",
+ "quick_title": "Hiểu nhanh",
+ "quick": [],
+ "sections": [
+  {
+   "id": "muc-moi",
+   "eyebrow": "Con số mới",
+   "title": "Giảm trừ gia cảnh 2026 mỗi tháng là bao nhiêu: cho bản thân và cho mỗi người phụ thuộc?",
+   "intro": "Cả hai mức đều TĂNG khoảng 40,9% so với trước. Người lao động có lợi: thu nhập bị tính thuế ít đi, tiền thuế TNCN giảm hoặc về 0. Công ty không phải đóng thêm gì, chỉ phải khấu trừ thuế đúng mức mới.",
+   "blocks": [
+    {
+     "type": "svg_beforeafter",
+     "alt": "Mức giảm trừ gia cảnh cho bản thân tăng từ 11 triệu đồng lên 15,5 triệu đồng mỗi tháng, tăng 4,5 triệu đồng",
+     "caption": "Giảm trừ cho bản thân mỗi tháng (triệu đồng). Mỗi người phụ thuộc cũng tăng từ 4,4 lên 6,2 triệu đồng.",
+     "before": {
+      "label": "Trước năm 2026",
+      "value": 11,
+      "show": "11 triệu"
+     },
+     "after": {
+      "label": "Từ kỳ tính thuế 2026",
+      "value": 15.5,
+      "show": "15,5 triệu"
+     },
+     "delta": "Tăng 4,5 triệu mỗi tháng"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Khoản được trừ",
+      "Trước (kỳ tính thuế 2025)",
+      "Từ kỳ tính thuế 2026",
+      "Tăng thêm"
+     ],
+     "rows": [
+      [
+       "Bản thân, mỗi tháng",
+       "11.000.000 đồng",
+       "15.500.000 đồng",
+       "4.500.000 đồng"
+      ],
+      [
+       "Bản thân, cả năm",
+       "132.000.000 đồng",
+       "186.000.000 đồng",
+       "54.000.000 đồng"
+      ],
+      [
+       "Mỗi người phụ thuộc, mỗi tháng",
+       "4.400.000 đồng",
+       "6.200.000 đồng",
+       "1.800.000 đồng"
+      ],
+      [
+       "Mỗi người phụ thuộc, cả năm",
+       "52.800.000 đồng",
+       "74.400.000 đồng",
+       "21.600.000 đồng"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Văn bản quy định:",
+     "text": "Nghị quyết số 110/2025/UBTVQH15 của Ủy ban Thường vụ Quốc hội, thông qua ngày 17/10/2025. Nghị quyết thay cho Nghị quyết 954/2020/UBTVQH14 (mức 11 triệu và 4,4 triệu)."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Công cụ tính thuế TNCN",
+       "href": "https://dailythuehungphuc.com/cong-cu-tinh-thue-tncn/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vi-du",
+   "eyebrow": "Tính thử",
+   "title": "Nhân viên lương 20 triệu: thuế TNCN mỗi tháng giảm từ 440.000 xuống còn 120.000 đồng?",
+   "intro": "Giả sử một nhân viên lương 20.000.000 đồng mỗi tháng, đóng bảo hiểm bắt buộc 10,5% lương, không có người phụ thuộc. Toàn bộ lương chịu thuế, không có khoản miễn thuế nào khác. Chỉ có mức giảm trừ đổi, các thứ còn lại giữ nguyên.",
+   "blocks": [
+    {
+     "type": "svg_equation",
+     "alt": "Ví dụ giả định: lương 20 triệu, bảo hiểm bắt buộc 2,1 triệu, còn 17,9 triệu. Trừ 11 triệu thì thu nhập tính thuế 6,9 triệu và thuế 440.000 đồng. Trừ 15,5 triệu thì thu nhập tính thuế 2,4 triệu và thuế 120.000 đồng",
+     "caption": "Giả sử lương 20.000.000 đồng, không có người phụ thuộc (tiền Việt Nam đồng).",
+     "items": [
+      {
+       "title": "Phần lương còn lại",
+       "rows": [
+        [
+         "Lương",
+         "20.000.000"
+        ],
+        [
+         "Trừ bảo hiểm 10,5%",
+         "2.100.000"
+        ],
+        [
+         "Còn lại",
+         "17.900.000"
+        ]
+       ],
+       "op": "→"
+      },
+      {
+       "title": "Cách cũ: trừ 11 triệu",
+       "rows": [
+        [
+         "Thu nhập tính thuế",
+         "6.900.000"
+        ],
+        [
+         "Thuế TNCN",
+         "440.000"
+        ]
+       ],
+       "op": "→"
+      },
+      {
+       "title": "Cách mới: trừ 15,5 triệu",
+       "accent": true,
+       "rows": [
+        [
+         "Thu nhập tính thuế",
+         "2.400.000"
+        ],
+        [
+         "Thuế TNCN",
+         "120.000"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "svg_beforeafter",
+     "alt": "Thuế TNCN mỗi tháng của nhân viên lương 20 triệu không có người phụ thuộc giảm từ 440.000 đồng xuống 120.000 đồng",
+     "caption": "Thuế TNCN mỗi tháng của nhân viên trong ví dụ (nghìn đồng).",
+     "before": {
+      "label": "Mức giảm trừ cũ",
+      "value": 440,
+      "show": "440.000"
+     },
+     "after": {
+      "label": "Mức giảm trừ mới",
+      "value": 120,
+      "show": "120.000"
+     },
+     "delta": "Giảm 320.000 đồng mỗi tháng"
+    },
+    {
+     "type": "text",
+     "html": "<p>Cách tính cũ: 17.900.000 − 11.000.000 = 6.900.000 đồng thu nhập tính thuế. Biểu thuế cũ tính 5% cho 5 triệu đầu và 10% cho phần còn lại: 5.000.000 × 5% + 1.900.000 × 10% = 250.000 + 190.000 = 440.000 đồng. Cách mới: 17.900.000 − 15.500.000 = 2.400.000 đồng, tính 5% ra 120.000 đồng.</p>"
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Nếu có một người phụ thuộc:",
+     "text": "Giảm trừ lúc này là 15.500.000 + 6.200.000 = 21.700.000 đồng, lớn hơn 17.900.000 đồng thu nhập còn lại. Thu nhập tính thuế bằng 0 nên thuế TNCN là 0 đồng. Theo mức cũ thì giảm trừ chỉ 11.000.000 + 4.400.000 = 15.400.000 đồng, và nhân viên này vẫn phải nộp thuế."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Mức đóng BHXH 2027: tổng 31,8% từ 01/02/2027 (phần người lao động đóng 10,5%)",
+       "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khac",
+   "eyebrow": "Cùng năm 2026",
+   "title": "Giảm trừ gia cảnh và biểu thuế khác nhau thế nào, biểu thuế có đổi không?",
+   "intro": "Hai chuyện hay bị nhầm. Giảm trừ gia cảnh là khoản được trừ khỏi thu nhập TRƯỚC khi tính thuế. Biểu thuế là các mức phần trăm áp dụng SAU đó.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Biểu thuế cũng đổi:",
+     "text": "Luật Thuế TNCN số 109/2025/QH15 đổi biểu thuế lũy tiến cho tiền lương từ 7 bậc xuống 5 bậc, áp dụng từ kỳ tính thuế 2026. Bài này chỉ nói về giảm trừ gia cảnh. Ví dụ ở trên chỉ cần mức thuế đầu tiên là 5%, mức này giống nhau ở biểu cũ và biểu mới."
+    }
+   ]
+  },
+  {
+   "id": "nguoi-phu-thuoc",
+   "eyebrow": "Người phụ thuộc",
+   "title": "Người phụ thuộc có tự động được trừ 6,2 triệu không?",
+   "intro": "Không tự động. Người phụ thuộc là người mà người lao động nuôi dưỡng, ví dụ con nhỏ hay cha mẹ già. Muốn được trừ 6,2 triệu cho người đó, người lao động phải đăng ký người phụ thuộc với cơ quan thuế kèm hồ sơ chứng minh.",
+   "blocks": [
+    {
+     "type": "svg_docs",
+     "alt": "Hai bên cùng liên quan người phụ thuộc: người lao động đăng ký người phụ thuộc và nộp hồ sơ chứng minh; công ty dùng thông tin đã đăng ký để trừ 6,2 triệu đồng mỗi tháng khi khấu trừ thuế",
+     "caption": "Người lao động đăng ký, công ty mới có cơ sở để trừ khi tính thuế.",
+     "left": {
+      "title": "Người lao động",
+      "doc1": "Đăng ký người phụ thuộc",
+      "doc2": "Hồ sơ chứng minh",
+      "note": "Nộp để được tính giảm trừ"
+     },
+     "right": {
+      "title": "Công ty",
+      "doc1": "Danh sách người phụ thuộc",
+      "doc2": "Trừ 6,2 triệu mỗi người",
+      "note": "Khi tính thuế TNCN mỗi tháng"
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "warn",
+     "title": "Một người, một nơi:",
+     "text": "Mỗi người phụ thuộc chỉ được tính giảm trừ cho một người nộp thuế trong một năm. Vợ chồng cùng nuôi một đứa con thì chọn một người để tính, không tính hai lần."
+    }
+   ]
+  },
+  {
+   "id": "moc",
+   "eyebrow": "Mốc ngày",
+   "title": "Từ ngày nào áp dụng, và công ty nộp hồ sơ quyết toán năm 2026 chậm nhất khi nào?",
+   "intro": "Mức giảm trừ gia cảnh 2026 tính cho cả năm 2026, từ tháng 1, không phải chỉ từ tháng ban hành. Quyết toán là việc tính lại thuế cả năm của từng người rồi đối chiếu với số đã khấu trừ.",
+   "blocks": [
+    {
+     "type": "timeline",
+     "items": [
+      {
+       "when": "17/10/2025",
+       "title": "Thông qua nghị quyết",
+       "text": "Ủy ban Thường vụ Quốc hội thông qua Nghị quyết 110/2025/UBTVQH15."
+      },
+      {
+       "when": "01/01/2026",
+       "title": "Có hiệu lực",
+       "text": "Mức 15,5 triệu và 6,2 triệu áp dụng từ kỳ tính thuế 2026, tính cho cả năm."
+      },
+      {
+       "when": "31/03/2027",
+       "title": "Hạn nộp hồ sơ quyết toán của công ty",
+       "text": "Công ty trả thu nhập và đã khấu trừ thuế cho nhân viên nộp hồ sơ quyết toán thuế TNCN năm 2026 chậm nhất ngày này."
+      }
+     ]
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Dịch vụ quyết toán thuế và báo cáo tài chính",
+       "href": "https://dailythuehungphuc.com/dich-vu-quyet-toan-thue/"
+      },
+      {
+       "text": "Mức phạt chậm nộp tờ khai thuế",
+       "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-to-khai-thue/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viec",
+   "eyebrow": "Phòng kế toán và nhân sự",
+   "title": "Bốn việc nên làm để thuế TNCN năm 2026 của nhân viên đúng mức mới",
+   "intro": "Kế toán và nhân sự làm chung. Một danh sách người phụ thuộc đầy đủ và một phần mềm lương đúng mức là hai thứ quyết định thuế tính có đúng hay không.",
+   "blocks": [
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Quy định mới về khai bổ sung tờ khai thuế từ 01/07/2026",
+       "href": "https://dailythuehungphuc.com/quy-dinh-moi-khai-bo-sung-to-khai-thue-tu-ngay-01-07-2026/"
+      }
+     ]
+    },
+    {
+     "type": "svg_steps",
+     "alt": "Bốn việc: rà danh sách người phụ thuộc, cập nhật mức giảm trừ 15,5 triệu và 6,2 triệu trong phần mềm lương, tính lại thuế cả năm 2026, nộp hồ sơ quyết toán trước 31/03/2027",
+     "caption": "Làm theo thứ tự từ trái sang phải.",
+     "items": [
+      {
+       "title": "Rà danh sách người phụ thuộc"
+      },
+      {
+       "title": "Đặt mức 15,5 và 6,2 triệu trong phần mềm lương"
+      },
+      {
+       "title": "Tính lại thuế cả năm 2026 từng người"
+      },
+      {
+       "title": "Nộp hồ sơ quyết toán trước 31/03/2027"
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Giảm trừ gia cảnh 2026: kế toán Hưng Phúc tính lại thuế thu nhập cá nhân cả năm và lập hồ sơ quyết toán cho công ty",
+      "w": 600,
+      "h": 523
+     },
+     "caption": "Tính lại thuế cả năm theo mức mới là bước nhiều công ty dễ bỏ sót."
+    },
+    {
+     "type": "callout",
+     "kind": "warn",
+     "title": "Dễ sót:",
+     "text": "Nhân viên vào hoặc nghỉ giữa năm, hoặc có người phụ thuộc mới đăng ký giữa năm, là những trường hợp cần tính lại kỹ nhất khi quyết toán."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Mức giảm trừ gia cảnh năm 2026 là bao nhiêu?",
+   "a": "Giảm trừ cho bản thân là 15,5 triệu đồng mỗi tháng (186 triệu đồng mỗi năm). Mỗi người phụ thuộc là 6,2 triệu đồng mỗi tháng. Trước đó là 11 triệu và 4,4 triệu đồng."
+  },
+  {
+   "q": "Giảm trừ gia cảnh 15,5 triệu áp dụng từ khi nào?",
+   "a": "Nghị quyết 110/2025/UBTVQH15 có hiệu lực từ 01/01/2026 và áp dụng từ kỳ tính thuế 2026, nên mức mới dùng để tính thuế cả năm 2026, kể cả khi quyết toán."
+  },
+  {
+   "q": "Người phụ thuộc có tự được trừ 6,2 triệu không?",
+   "a": "Không. Người lao động phải đăng ký người phụ thuộc với cơ quan thuế kèm hồ sơ chứng minh. Mỗi người phụ thuộc chỉ được tính giảm trừ cho một người nộp thuế trong một năm."
+  },
+  {
+   "q": "Công ty phải nộp hồ sơ quyết toán thuế TNCN năm 2026 khi nào?",
+   "a": "Công ty trả thu nhập và khấu trừ thuế cho nhân viên nộp hồ sơ quyết toán chậm nhất ngày 31/03/2027."
+  },
+  {
+   "q": "Giảm trừ gia cảnh tăng thì công ty có phải đóng thêm gì không?",
+   "a": "Không. Mức giảm trừ chỉ làm thu nhập tính thuế của người lao động thấp đi. Công ty không đóng thêm tiền, chỉ phải khấu trừ thuế TNCN theo mức mới."
+  }
+ ],
+ "cta": {
+  "title": "Cần tính lại thuế TNCN và lập hồ sơ quyết toán cho nhân viên?",
+  "text": "Hưng Phúc tính thuế TNCN, rà danh sách người phụ thuộc và lập hồ sơ quyết toán cho công ty, từ 900.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "giảm trừ gia cảnh 2026",
+  "secondary_keywords": [
+   "giảm trừ gia cảnh 15,5 triệu",
+   "người phụ thuộc 6,2 triệu",
+   "thuế thu nhập cá nhân 2026",
+   "quyết toán thuế TNCN 2026",
+   "Nghị quyết 110/2025/UBTVQH15"
+  ],
+  "title": "Giảm Trừ Gia Cảnh 2026: 15,5 Triệu Và 6,2 Triệu",
+  "description": "Giảm trừ gia cảnh 2026 tăng lên 15,5 triệu/tháng cho bản thân và 6,2 triệu cho người phụ thuộc, có ví dụ tính thuế TNCN và việc kế toán. Gọi Hưng Phúc.",
+  "slug": "giam-tru-gia-canh-2026"
+ },
+ "links": [
+  {
+   "text": "Công cụ tính thuế TNCN",
+   "href": "https://dailythuehungphuc.com/cong-cu-tinh-thue-tncn/"
+  },
+  {
+   "text": "Dịch vụ quyết toán thuế",
+   "href": "https://dailythuehungphuc.com/dich-vu-quyet-toan-thue/"
+  },
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Nghị quyết 110/2025/UBTVQH15 trên thuvienphapluat.vn",
+   "href": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Nghi-quyet-110-2025-UBTVQH15-muc-giam-tru-gia-canh-thue-thu-nhap-ca-nhan-665865.aspx",
+   "ext": true
+  },
+  {
+   "text": "Nghị quyết 110/2025/UBTVQH15 trên luatvietnam.vn",
+   "href": "https://luatvietnam.vn/tin-van-ban-moi/chinh-thuc-nang-muc-giam-tru-gia-canh-len-155-trieu-thang-ap-dung-tu-ky-tinh-thue-2026-186-104778-article.html",
+   "ext": true
+  }
+ ]
+}
