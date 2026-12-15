@@ -76,3 +76,5 @@
 | 15/12/2026 | Ghi Lệnh 110 mục 0L: tạm ngưng bài viết theo từ khóa dài (chủ đồng ý) | - | ĐÃ GHI | - | - | - | - |
 
 | 15/12/2026 (tối) | Giảm trừ gia cảnh 2026 (Nghị quyết 110/2025/UBTVQH15; mục 3C, không có tin mới đủ điều kiện; Thông tư 177/2026/TT-BTC bị loại vì chưa chắc mức lệ phí mới; thuế GTGT 2% đã có bài 2187) | WP ID 2239, slug giam-tru-gia-canh-2026, bố cục so-lieu. Khung: bảng mức trước và sau trước, ví dụ lương 20 triệu, phân biệt giảm trừ và biểu thuế, người phụ thuộc, mốc ngày, bốn việc. Vì sao: người tìm tiêu đề này cần biết "bao nhiêu" trước | NHÁP, chờ chủ duyệt; nguồn thuvienphapluat.vn, luatvietnam.vn, tuoitre.vn, EY, misa.vn; không đọc được toàn văn | xem kiem-chung/2026-12-15-toi.md | kiem_tra_seo 16/16; kiem_tra_khac_biet 11/11; người đọc thử 2 vòng (dễ hiểu 3 rồi 3/5) | chưa làm | chưa đăng |
+
+| 15/12/2026 | Nháp WP 2239 (giảm trừ gia cảnh 2026): bỏ dẫn bài số lớn, dùng kiểu câu hỏi; sửa hình cột bị cắt chữ; bỏ kiểu con-so khỏi bộ dựng | so-lieu | NHÁP chờ chủ duyệt; 16/16, 11/11 | - | 16/16 | chưa làm | chưa đăng |

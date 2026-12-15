@@ -43,14 +43,15 @@ def svg_block(t, b):
                 g += '<rect x="%d" y="%d" width="14" height="14" rx="3" style="fill:%s"/><text x="%d" y="%d" style="fill:var(--tx);font-size:13px">%s</text>' % (lx, H - 18, _COL.get(sg["c"], "var(--a)"), lx + 20, H - 6, _esc(sg["name"])); lx += 40 + 8 * len(sg["name"])
         return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
     if t == "svg_beforeafter":
-        W, H = 560, 330; B, A = b["before"], b["after"]; mx = max(B["value"], A["value"]); base = 270; top = 70
+        W, H = 560, 330; B, A = b["before"], b["after"]; mx = max(B["value"], A["value"]); base = 270; top = 98
         hb = (base - top) * B["value"] / mx; ha = (base - top) * A["value"] / mx
         g = '<line x1="30" y1="%d" x2="%d" y2="%d" style="stroke:var(--ln);stroke-width:2"/>' % (base, W - 30, base)
         g += '<rect x="90" y="%.1f" width="160" height="%.1f" rx="6" style="fill:var(--mu)"/><rect x="310" y="%.1f" width="160" height="%.1f" rx="6" style="fill:var(--a)"/>' % (base - hb, hb, base - ha, ha)
         g += '<text x="170" y="%.1f" text-anchor="middle" style="fill:var(--ink);font-size:24px;font-weight:800">%s</text><text x="390" y="%.1f" text-anchor="middle" style="fill:var(--ink);font-size:24px;font-weight:800">%s</text>' % (base - hb - 10, _esc(B.get("show", B["value"])), base - ha - 10, _esc(A.get("show", A["value"])))
         for cx, d in ((170, B), (390, A)):
             for k, ln in enumerate(_wrap(d["label"], 22)[:2]): g += '<text x="%d" y="%d" text-anchor="middle" style="fill:var(--tx);font-size:14px">%s</text>' % (cx, base + 22 + k * 18, _esc(ln))
-        if b.get("delta"): g += '<g><rect x="215" y="14" width="130" height="34" rx="17" style="fill:var(--a2)"/><text x="280" y="37" text-anchor="middle" style="fill:#fff;font-size:15px;font-weight:800">%s</text></g>' % _esc(b["delta"])
+        if b.get("delta"):
+            pw = max(130, int(len(str(b["delta"])) * 9.6 + 34)); g += '<g><rect x="%d" y="14" width="%d" height="34" rx="17" style="fill:var(--a2)"/><text x="280" y="37" text-anchor="middle" style="fill:#fff;font-size:15px;font-weight:800">%s</text></g>' % (280 - pw // 2, pw, _esc(b["delta"]))
         return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
     if t == "svg_steps":
         it = b["items"]; n = len(it); W = 720; step = (W - 80) / max(1, n - 1) if n > 1 else 0; g = '<line x1="40" y1="46" x2="%d" y2="46" style="stroke:var(--ln);stroke-width:4;stroke-dasharray:8 6"/>' % (W - 40); H = 150
@@ -199,14 +200,12 @@ def css_for(P, pid):
 
 def lead_html(spec):
     """Phần dẫn bài. Nhiều KIỂU dẫn khác nhau (spec["lead_kieu"]) để các bài không mở đầu giống nhau:
-    thuong (đoạn văn), dap-an (chữ to trả lời ngay, ví dụ CÓ / KHÔNG / 5.700.000), tinh-huong (tình huống như lời kể), cau-hoi (câu hỏi lớn rồi trả lời), con-so (con số lớn kèm lời giải thích).
-    spec["lead_big"] là chữ hoặc số lớn (dap-an, con-so), spec["lead_q"] là câu hỏi (cau-hoi). spec["cap_nhat"] là dòng ngày cập nhật nhỏ bên dưới."""
+    thuong (đoạn văn), dap-an (CHỈ một chữ ngắn CÓ. hoặc KHÔNG. rồi câu đầy đủ), tinh-huong (tình huống như lời kể), cau-hoi (câu hỏi lớn rồi trả lời). Đã bỏ kiểu con-so (số lớn bên cạnh) vì chủ thấy xấu (15/12/2026).
+    spec["lead_big"] là chữ ngắn CÓ./KHÔNG. (chỉ dap-an), spec["lead_q"] là câu hỏi (cau-hoi). spec["cap_nhat"] là dòng ngày cập nhật nhỏ bên dưới."""
     kieu = spec.get("lead_kieu", "thuong"); t = spec["lead"]; big = _h.escape(spec.get("lead_big", "")); W = "max-width:1180px;margin:0 auto 14px;padding:0 24px"
     base = "font-size:18px;font-weight:600;line-height:1.5"
     if kieu == "dap-an":
         out = '<div style="%s;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center"><div style="font-size:clamp(54px,9vw,96px);font-weight:900;line-height:1;color:#d1180b;letter-spacing:-.02em">%s</div><p style="flex:1 1 320px;margin:0;%s">%s</p></div>' % (W, big, base, t)
-    elif kieu == "con-so":
-        out = '<div style="%s;display:flex;flex-wrap:wrap;gap:8px 26px;align-items:flex-end"><div style="font-size:clamp(48px,8vw,88px);font-weight:900;line-height:1;color:#0b5fd6">%s</div><p style="flex:1 1 320px;margin:0;%s">%s</p></div>' % (W, big, base, t)
     elif kieu == "tinh-huong":
         out = '<blockquote style="%s;border-left:6px solid #d1180b;padding-left:22px;font-style:italic;font-size:19px;font-weight:500;line-height:1.6;color:#222">%s</blockquote>' % (W, t)
     elif kieu == "cau-hoi":

@@ -1,9 +1,9 @@
-# Bản đọc nhanh (NHÁP, chờ duyệt): Giảm trừ gia cảnh 2026
+# Bản đọc nhanh: Giảm trừ gia cảnh 2026 (NHÁP WP 2239, đã đổi cách dẫn bài theo ý chủ, 15/12/2026)
 
-WordPress nháp ID 2239, slug giam-tru-gia-canh-2026, bố cục so-lieu, 15/12/2026 (lượt tối). Văn bản thuần của bài, chữ [Hình: ...] là mô tả hình tự vẽ.
+---
 
-15,5 triệu
-là mức giảm trừ gia cảnh 2026 cho bản thân người nộp thuế mỗi tháng, tăng từ 11 triệu. Mỗi người phụ thuộc được trừ 6,2 triệu mỗi tháng, tăng từ 4,4 triệu. "Giảm trừ gia cảnh" là khoản tiền được trừ khỏi thu nhập trước khi tính thuế thu nhập cá nhân (TNCN), nên người lao động nộp ít thuế hơn. Công ty khấu trừ thuế thay nhân viên, tức là trừ thuế từ lương rồi nộp cho cơ quan thuế, nên kế toán phải tính theo mức mới. "Kỳ tính thuế 2026" là cả năm dương lịch 2026.
+Giảm trừ gia cảnh 2026: mỗi người được trừ bao nhiêu tiền trước khi tính thuế thu nhập cá nhân?
+Mỗi tháng, người nộp thuế được trừ 15,5 triệu đồng cho bản thân (trước đó 11 triệu) và 6,2 triệu đồng cho mỗi người phụ thuộc (trước đó 4,4 triệu). Khoản được trừ này gọi là giảm trừ gia cảnh: số tiền được bớt khỏi thu nhập trước khi tính thuế thu nhập cá nhân (TNCN), nên người lao động nộp ít thuế hơn. Công ty khấu trừ thuế thay nhân viên (trừ thuế từ lương rồi nộp cho cơ quan thuế), vì vậy kế toán phải tính theo mức mới. Kỳ tính thuế 2026 là cả năm dương lịch 2026.
 Cập nhật ngày 15/12/2026
 Thuế thu nhập cá nhân, Nghị quyết 110/2025/UBTVQH15
 Giảm trừ gia cảnh 2026: 15,5 triệu cho bản thân, 6,2 triệu cho mỗi người phụ thuộc, kế toán tính thuế TNCN thế nào
