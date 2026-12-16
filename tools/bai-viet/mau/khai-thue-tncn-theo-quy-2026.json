@@ -122,7 +122,7 @@
     },
     {
      "type": "text",
-     "html": "<p>Lưu ý: bài này nói về hạn nộp <b>tờ khai</b>. Hạn nộp <b>tiền thuế</b> bạn hỏi kế toán hoặc cơ quan thuế quản lý công ty. Tờ khai theo quý dùng mẫu <b>05/KK-TNCN</b> (tên mẫu tờ khai).</p>"
+     "html": "<p>Lưu ý: bài này nói về hạn nộp <b>tờ khai</b>. Hạn nộp <b>tiền thuế</b> bạn hỏi kế toán hoặc cơ quan thuế quản lý công ty. Tờ khai theo quý dùng mẫu <b>05/KK-TNCN</b>, bạn cần chắc phần mềm kê khai đã có mẫu này.</p>"
     }
    ]
   },
@@ -154,7 +154,7 @@
    "blocks": [
     {
      "type": "text",
-     "html": "<ul><li><b>Nhầm hạn tờ khai với hạn nộp tiền.</b> Hai việc này có thể có hạn khác nhau, cần hỏi cơ quan thuế quản lý công ty.</li><li><b>Quên dời hạn khi trùng ngày nghỉ.</b> Tính hạn bằng lịch thật, đừng tính nhẩm.</li><li><b>Chọn nhầm kỳ khai là tháng</b> trong phần mềm vì đã quen từ trước.</li><li><b>Nghĩ khai theo quý thì khỏi quyết toán.</b> Quyết toán cuối năm vẫn phải làm.</li></ul><p>Nộp trễ tờ khai có thể bị xử phạt.</p><p><small>Dành cho kế toán tra cứu (người không làm kế toán không cần đọc): quy định mới nằm trong Thông tư 89/2026/TT-BTC, có hiệu lực từ 01/7/2026 và thay quy định cũ; hạn nộp theo Nghị định 252/2026/NĐ-CP.</small></p>"
+     "html": "<ul><li><b>Nhầm hạn tờ khai với hạn nộp tiền.</b> Hai việc này có thể có hạn khác nhau, cần hỏi cơ quan thuế quản lý công ty.</li><li><b>Quên dời hạn khi trùng ngày nghỉ.</b> Hạn dời cả khi trùng ngày lễ, nên hãy tính hạn bằng lịch nghỉ chính thức, đừng tính nhẩm.</li><li><b>Chọn nhầm kỳ khai là tháng</b> trong phần mềm vì đã quen từ trước.</li><li><b>Nghĩ khai theo quý thì khỏi quyết toán.</b> Quyết toán cuối năm vẫn phải làm.</li></ul><p>Nộp trễ tờ khai có thể bị xử phạt.</p><p><small>Dành cho kế toán tra cứu (người không làm kế toán không cần đọc): quy định mới nằm trong Thông tư 89/2026/TT-BTC, có hiệu lực từ 01/7/2026 và thay quy định cũ; hạn nộp theo Nghị định 252/2026/NĐ-CP.</small></p>"
     },
     {
      "type": "xemthem",
@@ -182,8 +182,8 @@
    "a": "Chậm nhất thứ Hai, 01/02/2027. Hạn gốc là 31/01/2027 nhưng ngày này là Chủ nhật nên dời sang ngày làm việc kế tiếp."
   },
   {
-   "q": "Trước 01/7/2026 ai được khai thuế TNCN từ lương theo quý?",
-   "a": "Công ty chỉ được khai theo quý nếu đủ điều kiện khai thuế GTGT theo quý. Từ 01/7/2026, công ty nào trả lương cũng khai theo quý."
+   "q": "Hạn nộp tờ khai thuế TNCN theo quý tính thế nào?",
+   "a": "Là ngày cuối cùng của tháng đầu tiên của quý sau. Nếu ngày đó trùng ngày nghỉ (thứ Bảy, Chủ nhật hoặc ngày lễ) thì dời sang ngày làm việc kế tiếp."
   },
   {
    "q": "Quyết toán thuế TNCN cuối năm còn phải làm không?",
