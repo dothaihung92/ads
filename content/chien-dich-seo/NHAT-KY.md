@@ -84,3 +84,5 @@
 | 15/12/2026 | Sửa trang dịch vụ kế toán (post 514): thêm mục "Dịch vụ báo cáo thuế trọn gói và dịch vụ kế toán uy tín" (chỉ nêu điều chủ đã xác nhận) cho từ khóa điểm chất lượng 3; soạn lệnh cho agent Ads (phủ định đã sửa, tạm dừng nhóm tìm hiểu hoàn thuế, thêm RSA mới 4 nhóm) | dich-vu-ke-toan | ĐÃ LÀM phần trang; lệnh Ads chờ chủ dán | - | - | - | - |
 
 | 16/12/2026 (sáng) | Hồ sơ hoàn thuế GTGT từ 01/7/2026 (TT 89/2026/TT-BTC; mục 3C vì không có tin mới) | WP ID 2242, slug ho-so-hoan-thue-gtgt-2026, bố cục lo-trinh. Khung: các bước làm là xương sống, bảng hồ sơ theo trường hợp, dự án đầu tư, rà soát. Vì sao: người tìm tiêu đề này cần biết hồ sơ gồm gì trước | NHÁP chờ chủ duyệt | xem kiem-chung/2026-12-16-sang.md | 16/16, 11/11 | chưa làm | chưa đăng |
+
+| 16/12/2026 | Hồ sơ hoàn thuế GTGT từ 01/7/2026 (WP 2242) | slug ho-so-hoan-thue-gtgt-2026 | ĐÃ ĐĂNG 16/12/2026 sau khi chủ gõ duyệt bài; HTTP 200, canonical đúng, 1 H1, FAQ schema có | xem kiem-chung/2026-12-16-sang.md | 16/16 | đang làm clip | chưa đăng |
