@@ -37,7 +37,7 @@
    "blocks": [
     {
      "type": "text",
-     "html": "<p>Điều thay đổi chỉ là <b>kỳ khai</b>. Trước 01/7/2026, công ty khai mỗi tháng, một năm có 12 tờ khai. Từ 01/7/2026, công ty khai mỗi quý, một năm chỉ còn 4 tờ khai. Cuối năm công ty vẫn làm quyết toán thuế như trước, việc này không đổi.</p><p>Trước đây, công ty chỉ được khai theo quý khi đủ điều kiện khai thuế giá trị gia tăng (GTGT) theo quý. Nay công ty nào trả lương cũng khai theo quý.</p>"
+     "html": "<p>Điều thay đổi chỉ là <b>kỳ khai</b>, tức khoảng thời gian mà một tờ khai tính đến (một tháng hoặc một quý). Trước 01/7/2026, công ty khai mỗi tháng, một năm có 12 tờ khai. Từ 01/7/2026, công ty khai mỗi quý, một năm chỉ còn 4 tờ khai. Cuối năm công ty vẫn làm quyết toán thuế như trước. Quyết toán là bản tổng kết số thuế của cả năm, việc này không đổi.</p><p>Lưu ý: bài này nói về hạn nộp <b>tờ khai</b>. Hạn nộp <b>tiền thuế</b> bạn hỏi kế toán hoặc cơ quan thuế quản lý công ty.</p>"
     },
     {
      "type": "table",
@@ -84,7 +84,7 @@
   {
    "id": "lich-2027",
    "title": "Cả năm 2027 nộp vào những ngày nào?",
-   "intro": "Cùng cách tính: ngày cuối tháng đầu tiên của quý sau, dời sang ngày làm việc kế tiếp nếu trùng ngày nghỉ.",
+   "intro": "Hạn của mỗi quý là ngày cuối cùng của tháng đầu tiên của quý sau. Ví dụ quý 1 (tháng 1, 2, 3) có hạn là 30/04. Nếu hạn rơi vào thứ Bảy hoặc Chủ nhật thì dời sang thứ Hai.",
    "blocks": [
     {
      "type": "table",
@@ -125,7 +125,7 @@
    "blocks": [
     {
      "type": "text",
-     "html": "<p>Mỗi tháng công ty giữ lại 5 triệu đồng thuế TNCN của nhân viên. Ba tháng 10, 11, 12 là 5 + 5 + 5 = 15 triệu đồng. Tờ khai quý 4 ghi tổng <b>15 triệu đồng</b> thuế đã giữ lại, và nộp trước 01/02/2027.</p><p>Tờ khai thuế TNCN theo quý của công ty trả lương dùng mẫu <b>05/KK-TNCN</b>.</p>"
+     "html": "<p>Mỗi tháng công ty giữ lại 5 triệu đồng thuế TNCN của nhân viên. Ba tháng 10, 11, 12 là 5 + 5 + 5 = 15 triệu đồng. Tờ khai quý 4 ghi tổng <b>15 triệu đồng</b> thuế đã giữ lại, và phải nộp chậm nhất ngày 01/02/2027.</p><p>Tờ khai thuế TNCN theo quý của công ty trả lương dùng mẫu <b>05/KK-TNCN</b> (đây là tên mẫu tờ khai, phần mềm kê khai phải có mẫu này).</p>"
     },
     {
      "type": "photo",
@@ -135,7 +135,7 @@
       "w": 600,
       "h": 523
      },
-     "caption": "Kế toán Hưng Phúc làm tờ khai thuế thu nhập cá nhân theo quý cho công ty."
+     "caption": "Số thuế đã giữ lại của từng tháng được chốt trước khi lập tờ khai quý."
     }
    ]
   },
@@ -146,7 +146,7 @@
    "blocks": [
     {
      "type": "text",
-     "html": "<ul><li>Đặt nhắc lịch ngày 01/02/2027, nhắc trước một tuần.</li><li>Cuối tháng 12, chốt bảng lương và số thuế đã giữ lại của tháng 10, 11, 12.</li><li>Kiểm tra phần mềm kê khai đã có mẫu 05/KK-TNCN chưa.</li><li>Khi lập tờ khai, chọn kỳ khai là quý, không chọn tháng.</li><li>Lưu số liệu từng tháng để làm quyết toán thuế năm 2026.</li></ul><p>Nộp trễ tờ khai có thể bị xử phạt.</p><p><small>Dành cho kế toán tra cứu: Thông tư 89/2026/TT-BTC có hiệu lực từ 01/7/2026, thay Thông tư 80/2021/TT-BTC; hạn nộp theo Nghị định 252/2026/NĐ-CP.</small></p>"
+     "html": "<ul><li>Đặt nhắc lịch ngày 01/02/2027, nhắc trước một tuần.</li><li>Cuối tháng 12, chốt bảng lương và số thuế đã giữ lại của tháng 10, 11, 12.</li><li>Kiểm tra phần mềm kê khai đã có mẫu 05/KK-TNCN chưa.</li><li>Khi lập tờ khai, chọn kỳ khai là quý, không chọn tháng.</li><li>Lưu số liệu từng tháng để làm quyết toán thuế năm 2026.</li></ul><p>Nộp trễ tờ khai có thể bị xử phạt.</p><p><small>Dành cho kế toán tra cứu (bạn không cần đọc): quy định mới này nằm trong Thông tư 89/2026/TT-BTC, có hiệu lực từ 01/7/2026 và thay quy định cũ; hạn nộp theo Nghị định 252/2026/NĐ-CP.</small></p>"
     },
     {
      "type": "xemthem",
