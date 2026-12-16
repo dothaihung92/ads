@@ -1,11 +1,8 @@
-# NHÁP: Khai thuế TNCN từ tiền lương theo quý từ 01/7/2026: hạn nộp quý IV/2026 là ngày nào?
-
-Nháp WordPress ID 2244, slug khai-thue-tncn-theo-quy, bố cục so-sanh, lượt tối 16/12/2026. Chờ chủ gõ 'duyệt bài'.
+# Bản đọc nhanh: Khai thuế TNCN theo quý (NHÁP WP 2244, đã bỏ kiểu dẫn bài chữ to theo ý chủ, 16/12/2026)
 
 ---
 
-KHÔNG.
-Công ty có còn khai thuế thu nhập cá nhân (TNCN) từ tiền lương theo tháng không? Không còn nữa. Từ 01/7/2026, theo Thông tư 89/2026/TT-BTC, công ty khai thuế TNCN theo quý và quyết toán theo năm. Tờ khai quý IV/2026 có hạn ngày 31/01/2027; ngày này là Chủ nhật nên hạn thực tế là thứ Hai 01/02/2027.
+Công ty không còn khai thuế thu nhập cá nhân (TNCN) từ tiền lương theo tháng. Từ 01/7/2026, theo Thông tư 89/2026/TT-BTC, công ty khai thuế TNCN theo quý và quyết toán theo năm. Tờ khai quý IV/2026 có hạn ngày 31/01/2027; ngày này là Chủ nhật nên hạn thực tế là thứ Hai 01/02/2027.
 Cập nhật ngày 16/12/2026
 Thuế thu nhập cá nhân, Thông tư 89/2026/TT-BTC
 Khai thuế TNCN từ tiền lương theo quý từ 01/7/2026: hạn nộp quý IV/2026 là ngày nào?
@@ -15,7 +12,7 @@ Khai theo tháng
 VS
 Từ 01/7/2026
 Khai theo quý
-Mốc ngày
+Hạn quý IV/2026
 Tờ khai thuế TNCN từ lương của quý IV/2026 nộp chậm nhất ngày nào?
 Quý IV/2026 gồm tháng 10, 11 và 12. Hạn nộp tờ khai quý là ngày cuối cùng của tháng đầu tiên sau khi quý kết thúc. Quý IV kết thúc vào tháng 12, nên hạn là ngày cuối tháng 1 năm sau, tức 31/01/2027. Ngày đó là Chủ nhật, nên hạn chuyển sang ngày làm việc kế tiếp là thứ Hai 01/02/2027.
 Trước 01/7/2026

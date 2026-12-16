@@ -200,12 +200,12 @@ def css_for(P, pid):
 
 def lead_html(spec):
     """Phần dẫn bài. Nhiều KIỂU dẫn khác nhau (spec["lead_kieu"]) để các bài không mở đầu giống nhau:
-    thuong (đoạn văn), dap-an (CHỈ một chữ ngắn CÓ. hoặc KHÔNG. rồi câu đầy đủ), tinh-huong (tình huống như lời kể), cau-hoi (câu hỏi lớn rồi trả lời). Đã bỏ kiểu con-so (số lớn bên cạnh) vì chủ thấy xấu (15/12/2026).
-    spec["lead_big"] là chữ ngắn CÓ./KHÔNG. (chỉ dap-an), spec["lead_q"] là câu hỏi (cau-hoi). spec["cap_nhat"] là dòng ngày cập nhật nhỏ bên dưới."""
+    thuong (đoạn văn), tinh-huong (tình huống như lời kể), cau-hoi (câu hỏi lớn rồi trả lời). Đã bỏ kiểu con-so (số lớn bên cạnh) vì chủ thấy xấu (15/12/2026).
+    (đã bỏ kiểu dap-an chữ to theo ý chủ 16/12/2026), spec["lead_q"] là câu hỏi (cau-hoi). spec["cap_nhat"] là dòng ngày cập nhật nhỏ bên dưới."""
     kieu = spec.get("lead_kieu", "thuong"); t = spec["lead"]; big = _h.escape(spec.get("lead_big", "")); W = "max-width:1180px;margin:0 auto 14px;padding:0 24px"
     base = "font-size:18px;font-weight:600;line-height:1.5"
-    if kieu == "dap-an":
-        out = '<div style="%s;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center"><div style="font-size:clamp(54px,9vw,96px);font-weight:900;line-height:1;color:#d1180b;letter-spacing:-.02em">%s</div><p style="flex:1 1 320px;margin:0;%s">%s</p></div>' % (W, big, base, t)
+    if False:
+        pass
     elif kieu == "tinh-huong":
         out = '<blockquote style="%s;border-left:6px solid #d1180b;padding-left:22px;font-style:italic;font-size:19px;font-weight:500;line-height:1.6;color:#222">%s</blockquote>' % (W, t)
     elif kieu == "cau-hoi":
