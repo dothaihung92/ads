@@ -88,3 +88,5 @@
 | 16/12/2026 | Hồ sơ hoàn thuế GTGT từ 01/7/2026 (WP 2242) | slug ho-so-hoan-thue-gtgt-2026 | ĐÃ ĐĂNG 16/12/2026 sau khi chủ gõ duyệt bài; HTTP 200, canonical đúng, 1 H1, FAQ schema có | xem kiem-chung/2026-12-16-sang.md | 16/16 | đang làm clip | chưa đăng |
 
 | 16/12/2026 | Clip bài hồ sơ hoàn thuế GTGT (WP 2242) | dừng, chủ báo không cần; giữ lời đọc, giọng và bản dựng trong content/clip-ho-so-hoan-thue-gtgt, không dựng video, không đăng Facebook | KHÔNG LÀM CLIP | - | - | - | - |
+
+| 16/12/2026 | Soạn lệnh agent trình duyệt thu thập gợi ý Google, danh sách TU-KHOA-GOI-Y-GOOGLE.md, sửa mục 0L (chỉ viết từ danh sách đã lọc); lượt trưa vẫn tạm dừng | - | ĐÃ SOẠN, chờ chủ chạy agent trình duyệt | - | - | - | - |

@@ -18,13 +18,14 @@ Bạn làm SEO bền vững (white-hat): giá trị thật cho người đọc, 
 4. Thiếu quyền (WordPress, Search Console, token, key giọng đọc) thì DỪNG và báo chủ cần gì. Không tự tìm đường vòng. Không lưu token, mật khẩu, API key vào file hay repo.
 5. Mọi thay đổi trên trang đã công khai (sửa trang dịch vụ, đổi URL, chuyển hướng) phải qua duyệt của chủ trước. Không xóa bài, không đổi URL đã có thứ hạng.
 
-## 0L. TẠM NGƯNG BÀI VIẾT THEO TỪ KHÓA DÀI (chủ chốt 15/12/2026, bắt buộc, GHI ĐÈ mọi chỗ nói viết bài hướng dẫn theo từ khóa dài, mục 3D về từ khóa dài và mọi gợi ý chọn từ khóa trong TU-KHOA-DAI.csv)
-Lý do: mọi bài tin đã có liên kết "Xem thêm bài viết" và khối kêu gọi dẫn về trang dịch vụ; bài thông tin theo từ khóa dài ít dẫn đến khách thuê.
-1. KHÔNG viết bài mới theo từ khóa trong TU-KHOA-DAI.csv. Tác vụ lượt trưa (thứ Ba, Năm, Sáu, trig_01Y3Cseowg3YhpceBgx8MoBN) đã tạm dừng; nếu có phiên nào chạy theo lệnh lượt trưa thì DỪNG và báo chủ.
-2. Chỉ viết bài TIN CHÍNH SÁCH thuế, BHXH, hóa đơn, kế toán mới (lượt sáng 07:43 và tối 18:43, thứ Hai đến thứ Bảy). Khi không có tin mới thì mục 3C: viết hướng dẫn về CHÍNH SÁCH VỪA BAN HÀNH (có mốc, hạn, đối tượng rõ), KHÔNG chọn chủ đề từ danh sách từ khóa dài.
-3. TU-KHOA-DAI.csv giữ làm danh mục tham khảo cho nội dung trang dịch vụ. Từ khóa ý định "thuê dịch vụ" xử lý bằng cách bổ sung khối nội dung và hỏi đáp vào TRANG DỊCH VỤ (chỉ khi chủ duyệt), không viết bài riêng. Từ khóa nào có nhiều lượt tìm trong Search Console mà trang dịch vụ chưa lên thì báo chủ.
-4. Mọi quy định khác (0I liên kết nội bộ, 0J hình, 0K cấu trúc khác biệt, 0H chỉ nêu điều đã kiểm chứng) vẫn áp dụng cho bài tin.
-5. Chỉ chủ mới bật lại (gõ rõ trong phiên). Bật lại thì sửa mục này.
+## 0L. BÀI THEO TỪ KHÓA DÀI: CHỈ VIẾT TỪ DANH SÁCH GỢI Ý GOOGLE ĐÃ LỌC (chủ chốt 15/12/2026, sửa 16/12/2026; GHI ĐÈ mọi chỗ nói chọn từ khóa trong TU-KHOA-DAI.csv)
+Lý do: bài thông tin chung theo từ khóa tự nghĩ ít dẫn đến khách thuê (bài "công ty không phát sinh doanh thu" chủ đã bỏ). Chủ muốn chọn từ khóa theo cách người dùng thật tìm trên Google (gợi ý khi gõ, "Mọi người cũng hỏi", "Mọi người cũng tìm kiếm").
+1. Tác vụ lượt trưa (trig_01Y3Cseowg3YhpceBgx8MoBN) đang TẠM DỪNG cho đến khi chủ bật lại. Nếu phiên nào chạy theo lệnh lượt trưa khi chưa có chủ bật lại thì DỪNG và báo chủ. KHÔNG viết bài từ TU-KHOA-DAI.csv.
+2. Nguồn từ khóa duy nhất: content/chien-dich-seo/TU-KHOA-GOI-Y-GOOGLE.md, do agent trình duyệt của chủ thu thập (LENH-AGENT-TRINH-DUYET-TU-KHOA-GOI-Y.md). Agent viết bài KHÔNG tự bịa cụm, không lấy cụm ngoài danh sách này.
+3. Bộ lọc chọn cụm (đạt cả bốn mới viết): (a) người gõ là kế toán hoặc chủ công ty (doanh nghiệp), không phải hộ kinh doanh hay cá nhân; (b) cụm hẹp, nói rõ việc cụ thể (tên mẫu, chỉ tiêu, thủ tục, tình huống), ít nhất 4 chữ; (c) chưa có bài trên web (đối chiếu TRANG-THAI-BAI.csv và NHAT-KY.md); (d) quy định kiểm chứng được từ ít nhất 2 nguồn (mục 0H), nếu quy định mới đổi từ 01/7/2026 thì phải theo văn bản mới. Ưu tiên cụm gần dịch vụ hoàn thuế, kế toán trọn gói, quyết toán, hóa đơn.
+4. Chọn tối đa 1 cụm mỗi lượt, đổi trạng thái trong danh sách thành "đã viết" kèm ID bài, và ghi lý do chọn trong báo cáo. Cụm chủ đã bỏ ghi "chủ bỏ qua".
+5. Mọi quy định khác (0H, 0I, 0J, 0K, 0G, quy trình duyệt 3 bước) vẫn áp dụng. Lượt sáng và tối vẫn chỉ viết bài tin chính sách; khi không có tin mới thì hướng dẫn về chính sách vừa ban hành.
+6. Chỉ chủ mới bật lại lượt trưa (gõ rõ trong phiên).
 
 ## 0K. CẤU TRÚC MỖI BÀI MỘT KIỂU, THEO SÁT Ý TIÊU ĐỀ (chủ yêu cầu 14/12/2026, bắt buộc, ghi đè mục 4b và mọi chỗ ngầm định một khung chung)
 Đổi bố cục màu sắc (8 bố cục) là CHƯA ĐỦ. Chủ muốn bài khác nhau cả về KHUNG NỘI DUNG: các mục, thứ tự, khối dùng, tên mục. Trước khi viết, trả lời: người gõ tiêu đề này lên Google muốn biết gì đầu tiên? Rồi dựng khung theo câu trả lời, không điền khuôn "Chuyện gì thay đổi, Ai bị ảnh hưởng, Ví dụ bằng tiền, Mốc thời gian, Việc cần làm".
