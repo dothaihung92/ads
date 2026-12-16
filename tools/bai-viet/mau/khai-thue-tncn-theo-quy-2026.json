@@ -6,7 +6,7 @@
  "kicker": "Thuế thu nhập cá nhân, Thông tư 89/2026/TT-BTC",
  "lead_kieu": "dap-an",
  "lead_big": "KHÔNG.",
- "lead": "Công ty trả lương không còn khai thuế thu nhập cá nhân (TNCN) từ tiền lương theo tháng nữa. Từ 01/7/2026, theo Thông tư 89/2026/TT-BTC, công ty khai thuế TNCN theo quý và quyết toán theo năm. Tờ khai quý IV/2026 có hạn ngày 31/01/2027; ngày này là Chủ nhật nên hạn thực tế là thứ Hai 01/02/2027.",
+ "lead": "Công ty có còn khai thuế thu nhập cá nhân (TNCN) từ tiền lương theo tháng không? Không còn nữa. Từ 01/7/2026, theo Thông tư 89/2026/TT-BTC, công ty khai thuế TNCN theo quý và quyết toán theo năm. Tờ khai quý IV/2026 có hạn ngày 31/01/2027; ngày này là Chủ nhật nên hạn thực tế là thứ Hai 01/02/2027.",
  "cap_nhat": "Cập nhật ngày 16/12/2026",
  "summary": "Khai thuế TNCN theo quý từ 01/7/2026 theo Thông tư 89/2026/TT-BTC: công ty trả lương khai theo quý, hạn quý IV/2026 là 01/02/2027, quyết toán vẫn theo năm.",
  "hero_q": "Từ 01/7/2026 công ty còn khai thuế TNCN từ lương theo tháng không?",
@@ -24,12 +24,12 @@
    "id": "han-nop",
    "eyebrow": "Mốc ngày",
    "title": "Tờ khai thuế TNCN từ lương của quý IV/2026 nộp chậm nhất ngày nào?",
-   "intro": "Quý IV/2026 gồm tháng 10, 11 và 12. Hạn nộp tờ khai quý là ngày cuối cùng của tháng đầu tiên của quý sau, tức 31/01/2027. Ngày đó là Chủ nhật, nên hạn chuyển sang ngày làm việc kế tiếp là thứ Hai 01/02/2027.",
+   "intro": "Quý IV/2026 gồm tháng 10, 11 và 12. Hạn nộp tờ khai quý là ngày cuối cùng của tháng đầu tiên sau khi quý kết thúc. Quý IV kết thúc vào tháng 12, nên hạn là ngày cuối tháng 1 năm sau, tức 31/01/2027. Ngày đó là Chủ nhật, nên hạn chuyển sang ngày làm việc kế tiếp là thứ Hai 01/02/2027.",
    "blocks": [
     {
      "type": "timeline",
      "items": [
-      {"when": "Trước 01/7/2026", "title": "Khai theo tháng", "text": "Công ty trả lương khai thuế TNCN từ tiền lương theo tháng. Chỉ công ty đủ điều kiện khai thuế GTGT theo quý mới được khai TNCN theo quý."},
+      {"when": "Trước 01/7/2026", "title": "Khai theo tháng", "text": "Công ty trả lương khai thuế TNCN từ tiền lương theo tháng. Công ty chỉ được khai TNCN theo quý nếu đủ điều kiện khai thuế giá trị gia tăng (GTGT) theo quý."},
       {"when": "01/7/2026", "title": "Thông tư 89/2026/TT-BTC có hiệu lực", "text": "Tổ chức, cá nhân trả thu nhập từ tiền lương, tiền công khai số thuế đã khấu trừ theo quý."},
       {"when": "31/01/2027 (Chủ nhật)", "title": "Hạn gốc của quý IV/2026", "text": "Ngày cuối cùng của tháng đầu tiên của quý sau, theo Nghị định 252/2026/NĐ-CP."},
       {"when": "01/02/2027 (thứ Hai)", "title": "Hạn thực tế của quý IV/2026", "text": "Hạn rơi vào ngày nghỉ thì chuyển sang ngày làm việc kế tiếp."}
@@ -38,7 +38,7 @@
     {
      "type": "xemthem",
      "items": [
-      {"text": "Giảm trừ gia cảnh 2026: 15,5 triệu cho bản thân, 6,2 triệu cho mỗi người phụ thuộc", "href": "https://dailythuehungphuc.com/giam-tru-gia-canh-2026/"}
+      {"text": "Quy định mới về khai bổ sung tờ khai thuế từ ngày 01/07/2026", "href": "https://dailythuehungphuc.com/quy-dinh-moi-khai-bo-sung-to-khai-thue-tu-ngay-01-07-2026/"}
      ]
     }
    ]
@@ -54,7 +54,7 @@
      "head": ["Điểm so sánh", "Trước 01/7/2026", "Từ 01/7/2026"],
      "rows": [
       ["Kỳ khai thuế TNCN từ tiền lương", "Theo tháng; được khai theo quý nếu đủ điều kiện khai GTGT theo quý", "Theo quý"],
-      ["Số tờ khai trong một năm đủ 12 tháng (công ty từng khai theo tháng)", "12 tờ khai", "4 tờ khai"],
+      ["Số tờ khai TNCN từ lương trong một năm (công ty từng khai theo tháng)", "12 tờ khai", "4 tờ khai"],
       ["Quyết toán thuế", "Theo năm", "Theo năm, không đổi"],
       ["Văn bản", "Thông tư 80/2021/TT-BTC", "Thông tư 89/2026/TT-BTC"]
      ]
@@ -70,7 +70,6 @@
     {
      "type": "xemthem",
      "items": [
-      {"text": "Quy định mới về khai bổ sung tờ khai thuế từ ngày 01/07/2026", "href": "https://dailythuehungphuc.com/quy-dinh-moi-khai-bo-sung-to-khai-thue-tu-ngay-01-07-2026/"},
       {"text": "Công cụ tính thuế TNCN theo quy định mới", "href": "https://dailythuehungphuc.com/cong-cu-tinh-thue-tncn/"}
      ]
     }
@@ -80,11 +79,11 @@
    "id": "lich-2027",
    "eyebrow": "Lịch cả năm",
    "title": "Năm 2027 công ty nộp tờ khai thuế TNCN từ lương vào những ngày nào?",
-   "intro": "Áp dụng cùng quy tắc ngày cuối của tháng đầu quý sau, và chuyển sang thứ Hai khi hạn rơi vào Thứ Bảy hoặc Chủ nhật. Bảng dưới là lịch của bốn quý năm 2027.",
+   "intro": "Áp dụng cùng quy tắc ngày cuối của tháng đầu quý sau, và chuyển sang ngày làm việc kế tiếp khi hạn rơi vào ngày nghỉ, ở đây là thứ Bảy hoặc Chủ nhật. Bảng dưới là lịch của bốn quý năm 2027.",
    "blocks": [
     {
      "type": "table",
-     "head": ["Quý", "Gồm các tháng", "Ngày cuối của tháng đầu quý sau", "Hạn thực tế"],
+     "head": ["Quý", "Gồm các tháng", "Hạn gốc (ngày cuối tháng đầu quý sau)", "Hạn thực tế"],
      "rows": [
       ["Quý I/2027", "1, 2, 3", "30/04/2027 (thứ Sáu)", "30/04/2027"],
       ["Quý II/2027", "4, 5, 6", "31/07/2027 (thứ Bảy)", "02/08/2027 (thứ Hai)"],
@@ -135,7 +134,7 @@
       "Đặt nhắc lịch hạn nộp quý IV/2026 là thứ Hai 01/02/2027, nhắc trước một tuần",
       "Cuối tháng 12/2026 chốt bảng lương và số thuế TNCN đã khấu trừ của tháng 10, 11 và 12",
       "Kiểm tra phần mềm kê khai đã có mẫu 05/KK-TNCN theo Thông tư 89/2026/TT-BTC",
-      "Chọn kỳ khai là quý, không chọn kỳ tháng khi lập tờ khai",
+      "Khi lập tờ khai trong phần mềm, chọn loại kỳ khai là quý, không chọn tháng",
       "Lưu số liệu theo từng tháng để làm quyết toán thuế năm 2026"
      ]
     },

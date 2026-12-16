@@ -90,3 +90,5 @@
 | 16/12/2026 | Clip bài hồ sơ hoàn thuế GTGT (WP 2242) | dừng, chủ báo không cần; giữ lời đọc, giọng và bản dựng trong content/clip-ho-so-hoan-thue-gtgt, không dựng video, không đăng Facebook | KHÔNG LÀM CLIP | - | - | - | - |
 
 | 16/12/2026 | Soạn lệnh agent trình duyệt thu thập gợi ý Google, danh sách TU-KHOA-GOI-Y-GOOGLE.md, sửa mục 0L (chỉ viết từ danh sách đã lọc); lượt trưa vẫn tạm dừng | - | ĐÃ SOẠN, chờ chủ chạy agent trình duyệt | - | - | - | - |
+
+| 16/12/2026 (tối) | Khai thuế TNCN từ lương theo quý từ 01/7/2026 (TT 89/2026/TT-BTC; mục 3C, không có tin mới ban hành trong ngày) | WP ID 2244, slug khai-thue-tncn-theo-quy, bố cục so-sanh. Khung: mốc ngày và hạn quý IV/2026 đứng đầu, bảng trước và sau, lịch 4 quý 2027, ví dụ thẻ số, việc cần làm. Vì sao: người tìm tiêu đề này cần biết "hạn là ngày nào" trước | NHÁP, chờ chủ duyệt; nguồn luatvietnam.vn, thuvienphapluat.vn, acac.vn, misa.vn; không đọc được toàn văn | xem kiem-chung/2026-12-16-toi.md | kiem_tra_seo 16/16; kiem_tra_khac_biet 11/11; người đọc thử 1 vòng (dễ hiểu 3/5, đã sửa dẫn bài, công thức hạn, giải thích GTGT, tên cột, link xem thêm) | chưa làm | chưa đăng |
