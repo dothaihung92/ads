@@ -19,10 +19,10 @@ Xem thêm bài viết: Quy định mới về khai bổ sung tờ khai thuế t�
 Hạn nộp tờ khai thuế TNCN theo quý: cách tính nhanh và lịch cả năm 2027
 Hạn của mỗi quý là ngày cuối cùng của tháng đầu tiên của quý sau. Quý 4/2026 kết thúc tháng 12, nên hạn gốc là 31/01/2027. Ngày này là Chủ nhật, hạn rơi vào ngày nghỉ thì dời sang ngày làm việc kế tiếp, nên công ty nộp chậm nhất thứ Hai, 01/02/2027.
 Quý | Gồm các tháng | Nộp chậm nhất ngày | 
-Quý 1 năm 2027 | 1, 2, 3 | 30/04/2027 (thứ Sáu) | 
+Quý 1 năm 2027 | 1, 2, 3 | Hạn gốc 30/04/2027 trùng ngày lễ, nên dời sang ngày làm việc đầu tiên sau kỳ nghỉ lễ 30/4 và 1/5 (xem lịch nghỉ chính thức) | 
 Quý 2 năm 2027 | 4, 5, 6 | 02/08/2027 (thứ Hai, vì 31/07 là thứ Bảy) | 
 Quý 3 năm 2027 | 7, 8, 9 | 01/11/2027 (thứ Hai, vì 31/10 là Chủ nhật) | 
-Quý 4 năm 2027 | 10, 11, 12 | 31/01/2028 (thứ Hai) | 
+Quý 4 năm 2027 | 10, 11, 12 | Hạn gốc 31/01/2028 (thứ Hai); nếu trùng kỳ nghỉ Tết thì dời sang ngày làm việc đầu tiên sau Tết (xem lịch nghỉ chính thức) | 
 Lưu ý: bài này nói về hạn nộp tờ khai. Hạn nộp tiền thuế bạn hỏi kế toán hoặc cơ quan thuế quản lý công ty. Tờ khai theo quý dùng mẫu 05/KK-TNCN, bạn cần chắc phần mềm kê khai đã có mẫu này.
 Cách làm trong tháng 12 để không trễ hạn
 Đây là cách làm theo kinh nghiệm của kế toán, không phải quy định bắt buộc.

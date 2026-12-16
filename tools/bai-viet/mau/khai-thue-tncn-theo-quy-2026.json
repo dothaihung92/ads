@@ -101,7 +101,7 @@
       [
        "Quý 1 năm 2027",
        "1, 2, 3",
-       "30/04/2027 (thứ Sáu)"
+       "Hạn gốc 30/04/2027 trùng ngày lễ, nên dời sang ngày làm việc đầu tiên sau kỳ nghỉ lễ 30/4 và 1/5 (xem lịch nghỉ chính thức)"
       ],
       [
        "Quý 2 năm 2027",
@@ -116,7 +116,7 @@
       [
        "Quý 4 năm 2027",
        "10, 11, 12",
-       "31/01/2028 (thứ Hai)"
+       "Hạn gốc 31/01/2028 (thứ Hai); nếu trùng kỳ nghỉ Tết thì dời sang ngày làm việc đầu tiên sau Tết (xem lịch nghỉ chính thức)"
       ]
      ]
     },
