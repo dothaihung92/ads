@@ -1,0 +1,329 @@
+{
+ "bo_cuc": "lo-trinh",
+ "thu_tu": "hsfcl",
+ "keyword": "hồ sơ hoàn thuế GTGT",
+ "title": "Hồ sơ hoàn thuế GTGT từ 01/7/2026: nộp những gì, phụ lục 01-8/GTGT dùng ra sao?",
+ "kicker": "Hướng dẫn thuế GTGT, Thông tư 89/2026/TT-BTC",
+ "lead_kieu": "tinh-huong",
+ "lead": "Hình dung một kế toán công ty xuất khẩu mở tờ khai thuế GTGT (thuế giá trị gia tăng) và thấy thuế đầu vào, tức thuế GTGT đã trả khi mua hàng hóa, dịch vụ, vẫn chưa trừ hết. Công ty muốn xin nhà nước hoàn lại. Hồ sơ hoàn thuế GTGT gồm những gì? Quy định này đang áp dụng từ 01/7/2026: hồ sơ làm theo Thông tư 89/2026/TT-BTC (thay Thông tư 80/2021/TT-BTC), gồm tờ khai có khai chỉ tiêu đề nghị hoàn, tức dòng đề nghị hoàn thuế trên tờ khai, và kèm phụ lục mới 01-8/GTGT. Đây là thay đổi về mẫu biểu và cách lập hồ sơ, không phải thay đổi mức thuế.",
+ "cap_nhat": "Cập nhật ngày 16/12/2026",
+ "summary": "Hồ sơ hoàn thuế GTGT từ 01/7/2026 theo Thông tư 89/2026/TT-BTC: tờ khai có chỉ tiêu đề nghị hoàn kèm phụ lục 01-8/GTGT. Hồ sơ xuất khẩu, dự án đầu tư, thuế suất 5%.",
+ "hero_q": "Từ 01/7/2026 hồ sơ hoàn thuế GTGT gồm những gì?",
+ "hero_a": "Tờ khai thuế GTGT có khai chỉ tiêu đề nghị hoàn, nộp kèm phụ lục 01-8/GTGT. Dự án đầu tư thêm giấy tờ của dự án và khai riêng từng dự án.",
+ "chips": [
+  "Từ 01/7/2026",
+  "Thông tư 89/2026/TT-BTC",
+  "Phụ lục 01-8/GTGT",
+  "Kỳ khai từ tháng 7/2026"
+ ],
+ "image_alt": "Hồ sơ hoàn thuế GTGT: kế toán Hưng Phúc lập tờ khai và phụ lục 01-8/GTGT cho doanh nghiệp",
+ "quick_title": "Hiểu nhanh",
+ "quick": [],
+ "sections": [
+  {
+   "id": "cac-buoc",
+   "eyebrow": "Các bước",
+   "title": "Hồ sơ đề nghị hoàn thuế GTGT từ 01/7/2026 lập qua 5 bước nào?",
+   "intro": "Hoàn thuế GTGT là việc công ty xin nhà nước trả lại số thuế GTGT đầu vào đã nộp mà chưa khấu trừ hết (khấu trừ nghĩa là trừ thuế đầu vào khỏi thuế đầu ra). Năm bước: (1) xác định công ty thuộc trường hợp được hoàn nào; (2) khai chỉ tiêu đề nghị hoàn trên tờ khai; (3) lập phụ lục 01-8/GTGT; (4) nộp phụ lục cùng tờ khai; (5) bổ sung hồ sơ khi cơ quan thuế yêu cầu. Từ 01/7/2026, khi đề nghị hoàn phải nộp kèm phụ lục 01-8/GTGT.",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "alt": "5 bước lập hồ sơ hoàn thuế GTGT từ 01/7/2026: xác định trường hợp được hoàn, khai chỉ tiêu đề nghị hoàn trên tờ khai, lập phụ lục 01-8/GTGT, nộp hồ sơ cùng tờ khai, bổ sung khi cơ quan thuế yêu cầu",
+     "caption": "Phụ lục 01-8/GTGT nộp cùng hồ sơ khai thuế có chỉ tiêu đề nghị hoàn.",
+     "items": [
+      {
+       "title": "Xác định trường hợp được hoàn"
+      },
+      {
+       "title": "Khai chỉ tiêu đề nghị hoàn trên tờ khai"
+      },
+      {
+       "title": "Lập phụ lục 01-8/GTGT"
+      },
+      {
+       "title": "Nộp hồ sơ cùng tờ khai"
+      },
+      {
+       "title": "Bổ sung khi cơ quan thuế yêu cầu"
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "items": [
+      {
+       "when": "Trước 01/7/2026",
+       "title": "Theo Thông tư 80/2021/TT-BTC",
+       "text": "Hồ sơ hoàn thuế GTGT làm theo thông tư cũ."
+      },
+      {
+       "when": "01/7/2026",
+       "title": "Thông tư 89/2026/TT-BTC có hiệu lực",
+       "text": "Hồ sơ và mẫu biểu hoàn thuế GTGT theo thông tư mới, thay Thông tư 80/2021/TT-BTC."
+      },
+      {
+       "when": "Kỳ tính thuế tháng 7/2026 trở đi",
+       "title": "Nộp kèm phụ lục 01-8/GTGT",
+       "text": "Khi tờ khai có khai chỉ tiêu đề nghị hoàn, hồ sơ khai kèm phụ lục 01-8/GTGT. Kỳ tính thuế là tháng hoặc quý mà tờ khai nói đến; thông tư đã có hiệu lực từ 01/7/2026, nên phụ lục áp dụng cho kỳ tính thuế tháng 7/2026 và các kỳ sau."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Phụ lục 01-8/GTGT là gì?",
+     "text": "Là mẫu phụ lục mới trong bộ hồ sơ khai thuế GTGT, dùng khi công ty đề nghị hoàn thuế. Công ty nộp nó cùng tờ khai, không nộp riêng. Mẫu chi tiết xem trong Thông tư 89/2026/TT-BTC (liên kết cuối bài)."
+    }
+   ]
+  },
+  {
+   "id": "tung-truong-hop",
+   "eyebrow": "Từng trường hợp",
+   "title": "Công ty bạn xin hoàn theo trường hợp nào, hồ sơ gồm gì?",
+   "intro": "Thông tư 89/2026/TT-BTC nêu hồ sơ theo từng trường hợp hoàn thuế. Bảng dưới nêu ba trường hợp: xuất khẩu, dự án đầu tư và cơ sở sản xuất hàng hóa, dịch vụ chịu thuế suất 5%.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Trường hợp hoàn thuế",
+      "Tờ khai có chỉ tiêu đề nghị hoàn",
+      "Kèm theo"
+     ],
+     "rows": [
+      [
+       "Xuất khẩu hàng hóa, dịch vụ",
+       "Mẫu 01/GTGT",
+       "Phụ lục 01-8/GTGT"
+      ],
+      [
+       "Dự án đầu tư",
+       "Mẫu 02/GTGT",
+       "Phụ lục 01-8/GTGT và các giấy tờ liên quan của dự án"
+      ],
+      [
+       "Cơ sở sản xuất hàng hóa, dịch vụ chịu thuế suất 5%",
+       "Mẫu 01/GTGT",
+       "Phụ lục 01-8/GTGT (yêu cầu bổ sung mới cho trường hợp này)"
+      ]
+     ]
+    },
+    {
+     "type": "svg_docs",
+     "alt": "Hồ sơ hoàn thuế xuất khẩu gồm tờ khai 01/GTGT và phụ lục 01-8/GTGT; hồ sơ hoàn thuế dự án đầu tư gồm tờ khai 02/GTGT và phụ lục 01-8/GTGT cùng giấy tờ của dự án",
+     "caption": "Hồ sơ xuất khẩu gồm tờ khai 01/GTGT và phụ lục; hồ sơ dự án đầu tư dùng tờ khai 02/GTGT, phụ lục và giấy tờ dự án.",
+     "left": {
+      "title": "Xuất khẩu",
+      "doc1": "Tờ khai 01/GTGT",
+      "doc2": "Phụ lục 01-8/GTGT",
+      "note": "Tờ khai có chỉ tiêu đề nghị hoàn"
+     },
+     "right": {
+      "title": "Dự án đầu tư",
+      "doc1": "Tờ khai 02/GTGT",
+      "doc2": "Phụ lục 01-8/GTGT",
+      "note": "Thêm giấy tờ liên quan của dự án"
+     }
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Dịch vụ hoàn thuế GTGT (VAT) cho doanh nghiệp",
+       "href": "https://dailythuehungphuc.com/dich-vu-hoan-thue-vat/"
+      },
+      {
+       "text": "Kê khai điều chỉnh thuế GTGT",
+       "href": "https://dailythuehungphuc.com/ke-khai-dieu-chinh-gtgt/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "du-an",
+   "eyebrow": "Dự án đầu tư",
+   "title": "Công ty có dự án đầu tư thì khai hồ sơ hoàn thuế thế nào?",
+   "intro": "Với dự án đầu tư, công ty khai thuế GTGT của dự án tại cơ quan thuế quản lý trực tiếp công ty, và cơ quan này tiếp nhận, giải quyết hồ sơ. Công ty đang hoạt động mà có dự án đầu tư thuộc diện hoàn thuế thì lập hồ sơ khai riêng cho từng dự án, không gộp chung.",
+   "blocks": [
+    {
+     "type": "svg_tree",
+     "alt": "Sơ đồ chọn hồ sơ hoàn thuế GTGT: xuất khẩu dùng tờ khai 01/GTGT và phụ lục 01-8/GTGT; dự án đầu tư dùng tờ khai 02/GTGT, phụ lục 01-8/GTGT và giấy tờ dự án, khai riêng từng dự án; thuế suất 5% dùng tờ khai 01/GTGT và phụ lục 01-8/GTGT",
+     "caption": "Chọn bộ hồ sơ theo trường hợp của công ty.",
+     "root": "Công ty có thuế GTGT đầu vào chưa khấu trừ hết và muốn xin hoàn",
+     "items": [
+      {
+       "when": "Xuất khẩu",
+       "then": "Tờ khai 01/GTGT + phụ lục 01-8/GTGT"
+      },
+      {
+       "when": "Dự án đầu tư",
+       "then": "Tờ khai 02/GTGT + phụ lục 01-8/GTGT + giấy tờ dự án; khai riêng từng dự án"
+      },
+      {
+       "when": "Sản xuất hàng hóa, dịch vụ thuế suất 5%",
+       "then": "Tờ khai 01/GTGT + phụ lục 01-8/GTGT"
+      }
+     ]
+    },
+    {
+     "type": "svg_equation",
+     "alt": "Hồ sơ hoàn thuế xuất khẩu bằng tờ khai 01/GTGT có chỉ tiêu đề nghị hoàn cộng phụ lục 01-8/GTGT",
+     "caption": "Hồ sơ hoàn thuế xuất khẩu gồm hai phần: tờ khai 01/GTGT và phụ lục 01-8/GTGT.",
+     "items": [
+      {
+       "title": "Tờ khai",
+       "rows": [
+        [
+         "Mẫu",
+         "01/GTGT"
+        ],
+        [
+         "Chỉ tiêu",
+         "Đề nghị hoàn"
+        ]
+       ],
+       "op": "+"
+      },
+      {
+       "title": "Phụ lục",
+       "rows": [
+        [
+         "Mẫu",
+         "01-8/GTGT"
+        ],
+        [
+         "Nộp",
+         "Cùng tờ khai"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Hồ sơ hoàn",
+       "accent": true,
+       "rows": [
+        [
+         "Trường hợp",
+         "Xuất khẩu"
+        ],
+        [
+         "Từ",
+         "Kỳ tháng 7/2026"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warn",
+     "title": "Lưu ý chọn mẫu tờ khai:",
+     "text": "Hồ sơ dự án đầu tư dùng tờ khai mẫu 02/GTGT, khác với mẫu 01/GTGT của xuất khẩu và thuế suất 5%. Kế toán đối chiếu mẫu trước khi nộp."
+    }
+   ]
+  },
+  {
+   "id": "can-lam",
+   "eyebrow": "Trước kỳ khai tới",
+   "title": "Kế toán nên rà soát gì trước khi khai tờ khai có đề nghị hoàn thuế?",
+   "intro": "Từ kỳ tính thuế tháng 7/2026, tờ khai có chỉ tiêu đề nghị hoàn phải đi kèm phụ lục 01-8/GTGT. Phần mềm kê khai cần có mẫu này.",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      "Bước 1: xác định công ty thuộc trường hợp hoàn nào: xuất khẩu, dự án đầu tư hay thuế suất 5%",
+      "Bước 2: chọn đúng mẫu tờ khai có chỉ tiêu đề nghị hoàn: 01/GTGT hay 02/GTGT",
+      "Bước 3: lập phụ lục 01-8/GTGT bằng mẫu đã cập nhật trong phần mềm kê khai",
+      "Bước 4: nộp phụ lục cùng tờ khai; dự án đầu tư nộp riêng từng dự án kèm giấy tờ dự án",
+      "Bước 5: lưu hồ sơ đã nộp để bổ sung khi cơ quan thuế yêu cầu"
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Hồ sơ hoàn thuế GTGT: kế toán Hưng Phúc lập tờ khai và phụ lục 01-8/GTGT cho doanh nghiệp",
+      "w": 600,
+      "h": 523
+     },
+     "caption": "Đối chiếu mẫu tờ khai và phụ lục trước khi nộp hồ sơ hoàn thuế."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Mức xử phạt chậm nộp tờ khai thuế",
+       "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-to-khai-thue/"
+      },
+      {
+       "text": "Quy định mới khai bổ sung tờ khai thuế từ 01/07/2026",
+       "href": "https://dailythuehungphuc.com/quy-dinh-moi-khai-bo-sung-to-khai-thue-tu-ngay-01-07-2026/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Hồ sơ hoàn thuế GTGT từ 01/7/2026 theo văn bản nào?",
+   "a": "Theo Thông tư 89/2026/TT-BTC của Bộ Tài chính, có hiệu lực từ 01/7/2026 và thay Thông tư 80/2021/TT-BTC về hồ sơ hoàn thuế."
+  },
+  {
+   "q": "Phụ lục 01-8/GTGT dùng khi nào?",
+   "a": "Khi công ty khai chỉ tiêu đề nghị hoàn trên tờ khai thuế GTGT. Phụ lục nộp cùng hồ sơ khai thuế, từ kỳ tính thuế tháng 7/2026 trở đi."
+  },
+  {
+   "q": "Hồ sơ hoàn thuế xuất khẩu gồm những gì?",
+   "a": "Tờ khai thuế GTGT mẫu 01/GTGT có chỉ tiêu đề nghị hoàn và phụ lục 01-8/GTGT."
+  },
+  {
+   "q": "Dự án đầu tư khai hoàn thuế thế nào?",
+   "a": "Dùng tờ khai mẫu 02/GTGT có chỉ tiêu đề nghị hoàn, phụ lục 01-8/GTGT và các giấy tờ liên quan của dự án. Mỗi dự án lập hồ sơ khai riêng, khai tại cơ quan thuế quản lý trực tiếp."
+  },
+  {
+   "q": "Cơ sở sản xuất chịu thuế suất 5% nộp hồ sơ hoàn thuế gồm gì?",
+   "a": "Tờ khai thuế GTGT mẫu 01/GTGT có chỉ tiêu đề nghị hoàn và phụ lục 01-8/GTGT. Thông tư 89/2026/TT-BTC nêu yêu cầu này bổ sung cho trường hợp thuế suất 5%."
+  }
+ ],
+ "cta": {
+  "title": "Cần lập hồ sơ hoàn thuế GTGT cho công ty?",
+  "text": "Hưng Phúc lập tờ khai, phụ lục và theo dõi hồ sơ hoàn thuế GTGT giúp bạn. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí."
+ },
+ "seo": {
+  "focus_keyword": "hồ sơ hoàn thuế GTGT",
+  "secondary_keywords": [
+   "Thông tư 89/2026/TT-BTC",
+   "phụ lục 01-8/GTGT",
+   "hoàn thuế GTGT 2026",
+   "hoàn thuế xuất khẩu"
+  ],
+  "title": "Hồ Sơ Hoàn Thuế GTGT Từ 01/7/2026: Phụ Lục 01-8/GTGT",
+  "description": "Hồ sơ hoàn thuế GTGT từ 01/7/2026 theo Thông tư 89/2026/TT-BTC: tờ khai kèm phụ lục 01-8/GTGT cho xuất khẩu, dự án đầu tư. Gọi Hưng Phúc tư vấn miễn phí.",
+  "slug": "ho-so-hoan-thue-gtgt-2026"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ hoàn thuế VAT",
+   "href": "https://dailythuehungphuc.com/dich-vu-hoan-thue-vat/"
+  },
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Hóa đơn điều chỉnh GTGT",
+   "href": "https://dailythuehungphuc.com/hoa-don-dieu-chinh-gtgt/"
+  },
+  {
+   "text": "Thông tư 89/2026/TT-BTC trên thuvienphapluat.vn",
+   "href": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-89-2026-TT-BTC-huong-dan-Luat-Quan-ly-thue-va-Nghi-dinh-252-2026-ND-CP-714011.aspx",
+   "ext": true
+  },
+  {
+   "text": "Công văn 5746/CT-CS giới thiệu nội dung mới Thông tư 89/2026 trên luatvietnam.vn",
+   "href": "https://luatvietnam.vn/thue/cong-van-5746-ct-cs-2026-cua-cuc-thue-gioi-thieu-noi-dung-moi-tai-thong-tu-89-2026-tt-btc-443527-d6.html",
+   "ext": true
+  }
+ ]
+}
