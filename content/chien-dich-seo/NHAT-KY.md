@@ -94,3 +94,5 @@
 | 16/12/2026 (tối) | Khai thuế TNCN từ lương theo quý từ 01/7/2026 (TT 89/2026/TT-BTC; mục 3C, không có tin mới ban hành trong ngày) | WP ID 2244, slug khai-thue-tncn-theo-quy, bố cục so-sanh. Khung: mốc ngày và hạn quý IV/2026 đứng đầu, bảng trước và sau, lịch 4 quý 2027, ví dụ thẻ số, việc cần làm. Vì sao: người tìm tiêu đề này cần biết "hạn là ngày nào" trước | NHÁP, chờ chủ duyệt; nguồn luatvietnam.vn, thuvienphapluat.vn, acac.vn, misa.vn; không đọc được toàn văn | xem kiem-chung/2026-12-16-toi.md | kiem_tra_seo 16/16; kiem_tra_khac_biet 11/11; người đọc thử 1 vòng (dễ hiểu 3/5, đã sửa dẫn bài, công thức hạn, giải thích GTGT, tên cột, link xem thêm) | chưa làm | chưa đăng |
 
 | 16/12/2026 | Nháp WP 2244 (khai thuế TNCN theo quý): bỏ dẫn bài chữ to theo ý chủ (dùng đoạn văn thường), bỏ hẳn kiểu dap-an khỏi bộ dựng; kiểm tra thứ trong tuần: 31/01/2027 là Chủ nhật, 01/02/2027 là thứ Hai (đúng) | so-sanh | NHÁP chờ chủ duyệt; 16/16, 11/11 | - | 16/16 | chưa làm | chưa đăng |
+
+| 16/12/2026 | Thêm bố cục bai-bao (bài báo thường); dựng lại nháp WP 2244 theo bố cục này | bai-bao | NHÁP chờ chủ duyệt | - | 16/16 | chưa làm | chưa đăng |
