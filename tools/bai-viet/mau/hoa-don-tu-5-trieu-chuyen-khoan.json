@@ -1,0 +1,411 @@
+{
+ "bo_cuc": "hoi-dap-chat",
+ "thu_tu": "hsfcl",
+ "keyword": "hóa đơn từ 5 triệu",
+ "title": "Hóa đơn từ 5 triệu trả tiền mặt: mất khấu trừ GTGT, bị giảm chi phí TNDN",
+ "kicker": "Thuế GTGT và thuế TNDN, ngưỡng thanh toán không dùng tiền mặt",
+ "lead_kieu": "tinh-huong",
+ "lead_q": "Mua máy in 11 triệu đồng, nhân viên trả tiền mặt cho nhanh. Kế toán mất gì?",
+ "lead": "Giả sử công ty mua một máy in, hóa đơn 11 triệu đồng, trong đó có 1 triệu đồng thuế giá trị gia tăng (GTGT), và nhân viên trả tiền mặt cho người bán. Với hóa đơn từ 5 triệu đồng, trả tiền mặt làm công ty mất hai thứ. Thứ nhất, 1 triệu đồng thuế GTGT không được khấu trừ, tức là không được trừ vào số thuế phải nộp. Thứ hai, khoản chi này không được tính vào chi phí khi tính thuế thu nhập doanh nghiệp (TNDN), nên công ty phải nộp thêm thuế. Mức 5 triệu đồng có từ 01/7/2025 với thuế GTGT và từ 15/12/2025 với thuế TNDN. Trước đó mức này là 20 triệu đồng.",
+ "cap_nhat": "Cập nhật ngày 17/12/2026",
+ "summary": "Hóa đơn mua vào từ 5 triệu đồng phải thanh toán không dùng tiền mặt mới được khấu trừ GTGT và tính chi phí TNDN; mức cũ là 20 triệu đồng.",
+ "hero_q": "Hóa đơn từ 5 triệu trả tiền mặt thì sao?",
+ "hero_a": "Không được khấu trừ thuế GTGT, và công ty phải tự giảm khoản chi này khi tính thuế TNDN. Chuyển khoản qua ngân hàng thì đủ điều kiện.",
+ "chips": [
+  "Mức mới 5 triệu",
+  "Mức cũ 20 triệu",
+  "GTGT từ 01/7/2025",
+  "TNDN từ 15/12/2025"
+ ],
+ "image_alt": "Hóa đơn từ 5 triệu đồng phải chuyển khoản: kế toán Hưng Phúc đối chiếu hóa đơn mua vào với sao kê ngân hàng trước khi quyết toán thuế",
+ "quick_title": "",
+ "quick": [],
+ "sections": [
+  {
+   "id": "tree",
+   "title": "Hóa đơn của công ty rơi vào trường hợp nào?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_tree",
+     "alt": "Sơ đồ chọn cách xử lý hóa đơn mua vào: dưới 5 triệu đồng thì không cần chuyển khoản, trừ khi cộng cùng ngày đủ 5 triệu; từ 5 triệu đồng đã chuyển khoản qua ngân hàng thì đủ điều kiện; từ 5 triệu đồng trả tiền mặt thì mất khấu trừ thuế GTGT và phải giảm chi phí khi tính thuế TNDN",
+     "caption": "Cách đọc nhanh: nhìn giá trị hóa đơn rồi nhìn cách trả tiền.",
+     "root": "Hóa đơn mua vào (giá trị đã gồm thuế GTGT)",
+     "items": [
+      {
+       "when": "Dưới 5 triệu đồng",
+       "then": "Không cần chuyển khoản, trừ khi cộng cùng ngày đủ 5 triệu (mục dưới)"
+      },
+      {
+       "when": "Từ 5 triệu đồng, đã chuyển khoản qua ngân hàng",
+       "then": "Đủ điều kiện về thanh toán"
+      },
+      {
+       "when": "Từ 5 triệu đồng, trả tiền mặt",
+       "then": "Mất khấu trừ GTGT, giảm chi phí TNDN"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Chứng từ chứng minh đã chuyển khoản là giấy tờ ngân hàng: giấy ủy nhiệm chi (lệnh chuyển tiền của công ty gửi ngân hàng) hoặc bảng sao kê tài khoản có khoản tiền trả đúng người bán. Kế toán nên lưu cùng bộ chứng từ của từng hóa đơn.</p><p><b>Khấu trừ</b> là trừ thuế GTGT đã trả khi mua vào khỏi thuế GTGT phải nộp. <b>Quyết toán</b> là bản tính thuế thật của cả năm; <b>kỳ tính thuế</b> ở đây là năm 2026. <b>Chi phí được trừ</b> là khoản chi được tính để giảm lợi nhuận chịu thuế.</p>"
+    }
+   ]
+  },
+  {
+   "id": "muc",
+   "title": "Mức 5 triệu đồng áp dụng cho thuế nào, từ ngày nào?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Thanh toán không dùng tiền mặt là trả qua ngân hàng. Điều kiện này có ở <b>hai loại thuế</b>, mỗi loại một mốc ngày riêng:</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Thuế",
+      "Hóa đơn từ 5 triệu đồng mà trả tiền mặt thì",
+      "Áp dụng từ",
+      "Căn cứ"
+     ],
+     "rows": [
+      [
+       "Thuế GTGT",
+       "Thuế GTGT ghi trên hóa đơn không được khấu trừ",
+       "01/7/2025",
+       "Nghị định 181/2025/NĐ-CP"
+      ],
+      [
+       "Thuế TNDN",
+       "Phần chi không có chứng từ chuyển khoản không được tính vào chi phí được trừ, công ty tự kê khai giảm chi phí",
+       "15/12/2025",
+       "Điều 9 Nghị định 320/2025/NĐ-CP"
+      ]
+     ]
+    },
+    {
+     "type": "svg_beforeafter",
+     "alt": "Ngưỡng hóa đơn bắt buộc có chứng từ thanh toán không dùng tiền mặt hạ từ 20 triệu đồng xuống 5 triệu đồng, nghĩa là nhiều hóa đơn hơn phải chuyển khoản",
+     "caption": "Hóa đơn từ 5 triệu đồng trở lên (kể cả đúng 5 triệu) phải có chứng từ thanh toán không dùng tiền mặt. Mức cũ 20 triệu, nên nay nhiều hóa đơn hơn phải chuyển khoản. Thuế GTGT đổi từ 01/7/2025, thuế TNDN đổi từ 15/12/2025.",
+     "before": {
+      "label": "Mức cũ",
+      "value": 20,
+      "show": "20 triệu"
+     },
+     "after": {
+      "label": "Mức hiện nay",
+      "value": 5,
+      "show": "5 triệu"
+     },
+     "delta": "Ngưỡng hạ 15 triệu"
+    }
+   ]
+  },
+  {
+   "id": "nhieu",
+   "title": "Mua nhiều hóa đơn nhỏ trong cùng một ngày thì tính thế nào?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Ba hóa đơn, cùng ngày, cùng người bán",
+       "rows": [
+        [
+         "Hóa đơn 1",
+         "2.000.000 đ"
+        ],
+        [
+         "Hóa đơn 2",
+         "2.000.000 đ"
+        ],
+        [
+         "Hóa đơn 3",
+         "2.000.000 đ"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Cộng trong ngày",
+       "rows": [
+        [
+         "2 triệu x 3 hóa đơn",
+         "6.000.000 đ"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "So với mức 5 triệu",
+       "rows": [
+        [
+         "6 triệu từ 5 triệu trở lên",
+         "Phải chuyển khoản"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: ba hóa đơn 2 triệu đồng mua của cùng một người bán trong cùng một ngày cộng lại thành 6 triệu đồng, từ 5 triệu đồng trở lên nên phải có chứng từ thanh toán không dùng tiền mặt để được khấu trừ thuế GTGT",
+     "caption": "Ví dụ giả định để tính, không phải số của khách hàng nào."
+    },
+    {
+     "type": "text",
+     "html": "<p>Ngưỡng 5 triệu tính cho từng hóa đơn. Nhưng chia nhỏ hóa đơn để mỗi tờ dưới 5 triệu đồng, rồi trả tiền mặt, không tránh được điều kiện với thuế GTGT: nếu <b>trong một ngày</b>, các hóa đơn mua của <b>cùng một người bán</b> cộng lại từ 5 triệu đồng trở lên, thì vẫn cần chứng từ thanh toán không dùng tiền mặt mới được khấu trừ.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Cách xử lý chi phí không có hóa đơn đầu vào",
+       "href": "https://dailythuehungphuc.com/mua-hang-khong-co-hoa-don/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mat",
+   "title": "Trả tiền mặt thì công ty mất bao nhiêu tiền?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Công ty mất hai khoản, mỗi khoản tính riêng. Với <b>thuế GTGT</b>: hóa đơn máy in 11 triệu đồng gồm giá 10 triệu đồng và thuế 1 triệu đồng. Trả tiền mặt thì cả 1 triệu đồng thuế không được khấu trừ.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Hóa đơn máy in",
+       "rows": [
+        [
+         "Giá chưa thuế",
+         "10.000.000 đ"
+        ],
+        [
+         "Thuế GTGT",
+         "1.000.000 đ"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Trả tiền mặt",
+       "rows": [
+        [
+         "Hóa đơn 11 triệu, từ mức 5 triệu",
+         "Không khấu trừ"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Thuế GTGT không khấu trừ",
+       "rows": [
+        [
+         "Mất khoản thuế ghi trên hóa đơn",
+         "1.000.000 đ"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: hóa đơn máy in 11 triệu đồng gồm giá 10 triệu đồng và thuế GTGT 1 triệu đồng, trả bằng tiền mặt nên 1 triệu đồng thuế không được khấu trừ",
+     "caption": "Ví dụ giả định về thuế GTGT."
+    },
+    {
+     "type": "text",
+     "html": "<p>Với <b>thuế TNDN</b>, giả sử khoản chi bị loại khỏi chi phí là 10 triệu đồng và thuế suất là 20%. Khoản chi không còn làm giảm lợi nhuận tính thuế, nên công ty nộp thêm thuế.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Khoản chi bị loại",
+       "rows": [
+        [
+         "Giả định",
+         "10.000.000 đ"
+        ]
+       ],
+       "op": "x"
+      },
+      {
+       "title": "Thuế suất giả định",
+       "rows": [
+        [
+         "Thuế TNDN",
+         "20%"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Thuế TNDN phải nộp thêm",
+       "rows": [
+        [
+         "10 triệu x 20%",
+         "2.000.000 đ"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: khoản chi 10 triệu đồng bị loại khỏi chi phí, với thuế suất giả định 20% thì thuế TNDN phải nộp thêm 2 triệu đồng",
+     "caption": "Ví dụ giả định, 20% chỉ để minh họa; thuế suất thực tế của mỗi công ty có thể khác."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Cách xử lý các khoản chi phí không được trừ",
+       "href": "https://dailythuehungphuc.com/chi-phi-khong-duoc-tru/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soat",
+   "title": "Trước khi quyết toán năm 2026, kế toán soát những gì?",
+   "intro": "Thứ tự làm việc dưới đây là kinh nghiệm của kế toán.",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<ol><li><b>Lọc hóa đơn từ 5 triệu đồng</b> trong cả năm, cộng thêm các nhóm hóa đơn nhỏ mua của cùng người bán trong cùng ngày.</li><li><b>Đối chiếu từng hóa đơn với sao kê ngân hàng.</b> Hóa đơn nào có tiền ra đúng người bán thì đạt.</li><li><b>Tách các hóa đơn đã trả tiền mặt.</b> Nếu đã khấu trừ GTGT cho các hóa đơn này thì điều chỉnh lại bằng tờ khai bổ sung của kỳ đã khấu trừ.</li><li><b>Giảm chi phí tương ứng</b> trong kỳ tính thuế đã trả tiền mặt (với năm 2026 là tờ khai quyết toán TNDN năm) và tính lại thuế phải nộp.</li><li><b>Dặn bộ phận mua hàng:</b> từ nay hóa đơn từ 5 triệu đồng chỉ trả bằng chuyển khoản, và giữ sao kê.</li></ol>"
+    },
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Lọc hóa đơn từ 5 triệu"
+      },
+      {
+       "title": "Đối chiếu sao kê ngân hàng"
+      },
+      {
+       "title": "Tách hóa đơn trả tiền mặt"
+      },
+      {
+       "title": "Điều chỉnh GTGT và chi phí"
+      },
+      {
+       "title": "Dặn bộ phận mua hàng"
+      }
+     ],
+     "alt": "Năm việc theo thứ tự: lọc hóa đơn mua vào từ 5 triệu đồng, đối chiếu sao kê ngân hàng, tách hóa đơn đã trả tiền mặt, điều chỉnh thuế GTGT và giảm chi phí TNDN, dặn bộ phận mua hàng chuyển khoản",
+     "caption": "Năm việc theo thứ tự, làm xong trước khi lập tờ khai quyết toán."
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Hóa đơn từ 5 triệu đồng phải chuyển khoản: kế toán Hưng Phúc đối chiếu hóa đơn mua vào với sao kê ngân hàng",
+      "w": 600,
+      "h": 523
+     },
+     "caption": "Mỗi hóa đơn lớn cần một dòng tiền ra khỏi tài khoản ngân hàng khớp với nó."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Hướng dẫn cách kê khai bổ sung điều chỉnh thuế GTGT",
+       "href": "https://dailythuehungphuc.com/ke-khai-dieu-chinh-gtgt/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nham",
+   "title": "Ba chỗ kế toán hay hiểu nhầm về mức 5 triệu",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Hay hiểu nhầm",
+      "Thực tế"
+     ],
+     "rows": [
+      [
+       "Hai thuế đổi mức cùng một ngày",
+       "Thuế GTGT đổi từ 01/7/2025, thuế TNDN đổi từ 15/12/2025, cách nhau gần sáu tháng"
+      ],
+      [
+       "5 triệu là giá chưa gồm thuế",
+       "Với thuế GTGT, mức 5 triệu tính trên giá trị hóa đơn đã gồm thuế: giá 4,6 triệu cộng 10% thuế là 5,06 triệu đồng, đã vượt mức"
+      ],
+      [
+       "Chia nhỏ hóa đơn là xong",
+       "Hóa đơn nhỏ của cùng người bán trong cùng ngày được cộng lại, như ví dụ ở trên"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p><small>Dành cho kế toán tra cứu: thuế GTGT theo Nghị định 181/2025/NĐ-CP (Điều 26), thuế TNDN theo Nghị định 320/2025/NĐ-CP (Điều 9), có Công văn 1619/CT-CS của Cục Thuế hướng dẫn. Tổng hợp từ các nguồn ở mục Tìm hiểu thêm; xem văn bản chính thức khi áp dụng.</small></p>"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Hóa đơn từ 5 triệu đồng trả tiền mặt có được khấu trừ thuế GTGT không?",
+   "a": "Không. Hóa đơn mua vào từ 5 triệu đồng (giá trị đã gồm thuế) phải có chứng từ thanh toán không dùng tiền mặt thì mới được khấu trừ thuế GTGT đầu vào, quy định này có từ 01/7/2025."
+  },
+  {
+   "q": "Mức thanh toán không dùng tiền mặt hiện nay là bao nhiêu?",
+   "a": "Là 5 triệu đồng cho mỗi hóa đơn (hóa đơn nhỏ của cùng người bán trong cùng ngày được cộng lại với thuế GTGT). Trước đây mức này là 20 triệu đồng."
+  },
+  {
+   "q": "Hóa đơn từ 5 triệu đồng trả tiền mặt có tính vào chi phí thuế TNDN không?",
+   "a": "Không. Từ 15/12/2025, công ty phải tự kê khai giảm chi phí với phần không có chứng từ thanh toán không dùng tiền mặt, trong kỳ tính thuế phát sinh việc trả tiền mặt (Nghị định 320/2025/NĐ-CP)."
+  },
+  {
+   "q": "Mua nhiều hóa đơn dưới 5 triệu đồng trong một ngày có cần chuyển khoản không?",
+   "a": "Với thuế GTGT, nếu các hóa đơn mua của cùng một người bán trong cùng một ngày cộng lại từ 5 triệu đồng trở lên thì cần chứng từ thanh toán không dùng tiền mặt mới được khấu trừ."
+  },
+  {
+   "q": "Chứng từ thanh toán không dùng tiền mặt gồm những gì?",
+   "a": "Là giấy tờ ngân hàng như giấy ủy nhiệm chi hoặc sao kê có khoản chuyển đúng cho người bán. Với thuế TNDN, chứng từ cũng theo cách xác định của thuế GTGT: tiền ra từ tài khoản ngân hàng đúng người bán."
+  }
+ ],
+ "cta": {
+  "title": "Cần soát hóa đơn từ 5 triệu cho công ty trước quyết toán?",
+  "text": "Hưng Phúc đối chiếu hóa đơn với sao kê ngân hàng, điều chỉnh thuế GTGT và chi phí TNDN cho công ty, từ 900.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "hóa đơn từ 5 triệu",
+  "secondary_keywords": [
+   "thanh toán không dùng tiền mặt",
+   "khấu trừ thuế GTGT",
+   "chi phí được trừ thuế TNDN",
+   "chuyển khoản hóa đơn từ 5 triệu"
+  ],
+  "title": "Hóa Đơn Từ 5 Triệu Trả Tiền Mặt: Mất Gì Về Thuế?",
+  "description": "Hóa đơn từ 5 triệu trả tiền mặt không được khấu trừ GTGT và bị giảm chi phí TNDN. Ví dụ bằng tiền, cách soát hóa đơn. Gọi Hưng Phúc tư vấn miễn phí.",
+  "slug": "hoa-don-tu-5-trieu-chuyen-khoan"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "5 điểm mới Nghị định 320/2025/NĐ-CP về thuế TNDN trên luatvietnam.vn",
+   "href": "https://luatvietnam.vn/thue-phi-le-phi/diem-moi-nghi-dinh-320-2025-nd-cp-ve-thue-tndn-565-105990-article.html",
+   "ext": true
+  },
+  {
+   "text": "Công văn 1619/CT-CS về hóa đơn từ 5 triệu đồng phải thanh toán không dùng tiền mặt trên thuvienphapluat.vn",
+   "href": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/cong-van-1619ctcs-nam-2026-chinh-thuc-hoa-don-tu-5-trieu-dong-phai-thanh-toan-khong-dung-tien-mat-d-222570.html",
+   "ext": true
+  }
+ ]
+}
