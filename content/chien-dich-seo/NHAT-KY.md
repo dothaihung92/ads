@@ -96,3 +96,5 @@
 | 16/12/2026 | Nháp WP 2244 (khai thuế TNCN theo quý): bỏ dẫn bài chữ to theo ý chủ (dùng đoạn văn thường), bỏ hẳn kiểu dap-an khỏi bộ dựng; kiểm tra thứ trong tuần: 31/01/2027 là Chủ nhật, 01/02/2027 là thứ Hai (đúng) | so-sanh | NHÁP chờ chủ duyệt; 16/16, 11/11 | - | 16/16 | chưa làm | chưa đăng |
 
 | 16/12/2026 | Thêm bố cục bai-bao (bài báo thường); dựng lại nháp WP 2244 theo bố cục này | bai-bao | NHÁP chờ chủ duyệt | - | 16/16 | chưa làm | chưa đăng |
+
+| 17/12/2026 (sáng) | Quyết toán thuế TNDN năm 2026 (mục 3C; không có tin mới đêm 16 rạng 17/12; TT 158/2026/TT-BTC, thuế tối thiểu toàn cầu, GTGT 8% bị loại) | WP ID 2251, slug quyet-toan-thue-tndn-2026, bố cục bai-bao. Khung: ba mốc ngày dẫn đầu, tạm nộp 80% kèm ví dụ, tiền chậm nộp, hồ sơ, năm việc, chỗ dễ nhầm. Vì sao: người tìm cần biết hạn ngày nào và vì sao phải soát tháng 12 | NHÁP, chờ chủ duyệt; nguồn thứ cấp (baophapluat, fastca, misa, vnen, thuvienphapluat tư vấn, baochinhphu); không đọc được toàn văn | xem kiem-chung/2026-12-17-sang.md | 16/16, 11/11 | chưa làm | chưa đăng |

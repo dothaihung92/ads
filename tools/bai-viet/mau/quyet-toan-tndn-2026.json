@@ -1,0 +1,355 @@
+{
+ "bo_cuc": "bai-bao",
+ "thu_tu": "hsfcl",
+ "keyword": "quyết toán thuế TNDN năm 2026",
+ "title": "Quyết toán thuế TNDN năm 2026: hạn 31/3/2027, tạm nộp đủ 80% và việc chốt trước 31/12",
+ "kicker": "Thuế thu nhập doanh nghiệp, kỳ tính thuế năm 2026",
+ "lead_kieu": "cau-hoi",
+ "lead": "Năm tài chính là 12 tháng công ty dùng để tính thuế. Nếu công ty dùng năm từ 01/01 đến 31/12, thì phải nộp hồ sơ quyết toán thuế thu nhập doanh nghiệp (TNDN) năm 2026 chậm nhất thứ Tư, ngày 31/3/2027, cùng ngày nộp nốt số thuế còn thiếu. Nhưng chuyện tốn tiền thường nằm ở các lần tạm nộp trong năm (mỗi quý nộp trước một số tiền): bốn lần cộng lại phải đạt ít nhất 80% số thuế thật của cả năm, tức số thuế tính ra khi quyết toán. Ví dụ giả định: thuế thật 200 triệu đồng thì phải tạm nộp tối thiểu 160 triệu đồng (80% của 200). Mới nộp 150 triệu đồng thì còn thiếu 10 triệu đồng, và phần thiếu này bị tính tiền chậm nộp. Tháng 12 là lúc còn kịp nộp bổ sung.",
+ "cap_nhat": "Cập nhật ngày 17/12/2026",
+ "summary": "Quyết toán thuế TNDN năm 2026 hạn thứ Tư 31/3/2027; tạm nộp bốn quý phải đủ 80% thuế quyết toán; còn 14 ngày để chốt sổ năm.",
+ "hero_q": "Quyết toán thuế TNDN năm 2026 hạn ngày nào?",
+ "hero_a": "Công ty có năm tài chính trùng năm dương lịch nộp chậm nhất thứ Tư 31/3/2027, thuế còn thiếu nộp cùng hạn.",
+ "vs": {
+  "left": {
+   "label": "Tạm nộp mỗi quý",
+   "text": "Nộp trước, ước tính"
+  },
+  "right": {
+   "label": "Quyết toán năm",
+   "text": "Tính thuế thật, nộp bù"
+  }
+ },
+ "chips": [
+  "Hạn 31/3/2027",
+  "Tạm nộp đủ 80%",
+  "Mẫu 03/TNDN",
+  "Chốt sổ 31/12/2026"
+ ],
+ "image_alt": "Quyết toán thuế TNDN năm 2026: kế toán Hưng Phúc chốt số liệu và lập hồ sơ quyết toán thuế thu nhập doanh nghiệp",
+ "quick_title": "Hiểu nhanh",
+ "quick": [],
+ "sections": [
+  {
+   "id": "han",
+   "title": "Ba mốc ngày kế toán nên ghi vào lịch ngay hôm nay",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Thứ Năm 31/12/2026: hết năm, chốt sổ"
+      },
+      {
+       "title": "Cuối tháng 01/2027: hạn tạm nộp quý 4 (nên nộp trước 29/01)"
+      },
+      {
+       "title": "Thứ Tư 31/3/2027: hạn quyết toán"
+      }
+     ],
+     "alt": "Ba mốc ngày: thứ Năm 31/12/2026 hết năm và chốt sổ; cuối tháng 01/2027 là hạn tạm nộp thuế TNDN quý 4, nên nộp trước ngày 29/01/2027; thứ Tư 31/3/2027 là hạn nộp hồ sơ quyết toán thuế TNDN năm 2026.",
+     "caption": "Ba mốc của năm thuế 2026 đối với công ty có năm tài chính từ 01/01 đến 31/12."
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Quyết toán thuế TNDN</b> là bản tính thuế thật của cả năm: lấy doanh thu trừ chi phí hợp lệ ra lợi nhuận, rồi tính thuế phải nộp. <b>Tạm nộp</b> là số tiền công ty nộp trước theo từng quý, chưa phải số cuối cùng. Cuối năm so hai số này, thiếu thì nộp thêm, thừa thì được bù trừ hoặc đề nghị hoàn theo quy định.</p><p>Hạn nộp hồ sơ quyết toán là <b>ngày cuối cùng của tháng thứ ba</b> sau khi năm tài chính kết thúc. Công ty dùng năm tài chính từ 1/1 đến 31/12 thì hạn là <b>thứ Tư, 31/3/2027</b>. Số thuế còn thiếu cũng phải nộp chậm nhất đúng ngày đó.</p><p>Tạm nộp quý 4 chậm nhất vào ngày cuối của tháng 01/2027. Ngày 31/01/2027 là Chủ nhật và các nguồn tư vấn ghi ngày cụ thể khác nhau (30/01 hoặc dời sang thứ Hai 01/02). Vì vậy bài không chốt một ngày mà khuyên <b>nộp trước thứ Sáu 29/01/2027</b> cho chắc.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Quy định mới về khai bổ sung tờ khai thuế từ ngày 01/07/2026",
+       "href": "https://dailythuehungphuc.com/quy-dinh-moi-khai-bo-sung-to-khai-thue-tu-ngay-01-07-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tam-nop",
+   "title": "Tạm nộp bốn quý phải đạt ít nhất 80% thuế quyết toán: cách tự kiểm",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Quy định thường bị quên: tổng số thuế đã tạm nộp của bốn quý <b>không được thấp hơn 80%</b> số thuế phải nộp theo quyết toán năm. Thấp hơn thì phần thiếu bị tính tiền chậm nộp, tính từ ngày sau hạn nộp quý 4.</p><p>Cách tự kiểm trong tháng 12: ước tính số thuế cả năm 2026 rồi nhân 80%. Đến lúc này công ty mới nộp được ba quý đầu, quý 4 nộp vào tháng 01/2027. Hãy cộng ba quý đã nộp với số dự kiến nộp quý 4, rồi so với số vừa nhân 80%. Còn thiếu thì nộp quý 4 nhiều hơn dự kiến, trước hạn quý 4.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Thuế quyết toán cả năm",
+       "rows": [
+        [
+         "Giả định công ty nhỏ",
+         "200.000.000 đ"
+        ],
+        [
+         "Mức tối thiểu: 80%",
+         "160.000.000 đ"
+        ]
+       ],
+       "accent": true,
+       "op": "-"
+      },
+      {
+       "title": "Đã tạm nộp cả 4 quý",
+       "rows": [
+        [
+         "Tổng bốn quý",
+         "150.000.000 đ"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Phần thiếu so với 80%",
+       "rows": [
+        [
+         "160 triệu trừ 150 triệu",
+         "10.000.000 đ"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: thuế quyết toán 200 triệu đồng, mức tạm nộp tối thiểu 80% là 160 triệu đồng, công ty chỉ tạm nộp 150 triệu đồng nên thiếu 10 triệu đồng và bị tính tiền chậm nộp trên số này.",
+     "caption": "Ví dụ giả định để tính, không phải số của khách hàng nào."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Cách hạch toán tiền phạt chậm nộp thuế",
+       "href": "https://dailythuehungphuc.com/hach-toan-tien-phat-cham-nop-thue/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cham",
+   "title": "Nộp thiếu hoặc nộp trễ thì mất bao nhiêu tiền?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Tiền chậm nộp tính theo ngày với mức <b>0,03% mỗi ngày</b> trên số thuế nộp thiếu hoặc nộp trễ, đếm từ ngày sau hạn nộp đến ngày nộp đủ. Con số nghe nhỏ nhưng cộng dồn theo ngày. Ví dụ dưới đây là một khoản nộp trễ khác, không phải phần thiếu 10 triệu ở trên.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Thuế nộp trễ",
+       "rows": [
+        [
+         "Giả định",
+         "100.000.000 đ"
+        ],
+        [
+         "Mức mỗi ngày",
+         "0,03%"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Mỗi ngày trễ",
+       "rows": [
+        [
+         "100 triệu x 0,03%",
+         "30.000 đ"
+        ],
+        [
+         "Trễ 10 ngày",
+         "x 10"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Tiền chậm nộp",
+       "rows": [
+        [
+         "30.000 x 10 ngày",
+         "300.000 đ"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: nộp trễ 100 triệu đồng thuế trong 10 ngày, mỗi ngày tính 0,03% tức 30.000 đồng, tổng tiền chậm nộp là 300.000 đồng.",
+     "caption": "Ví dụ giả định: nộp trễ 100 triệu đồng trong 10 ngày. Tiền chậm nộp chưa gồm mức phạt nộp trễ hồ sơ nếu có."
+    },
+    {
+     "type": "text",
+     "html": "<p>Với công ty có doanh thu cả năm không quá 10 tỷ đồng, thuế TNDN phải nộp của năm 2026 và 2027 được giảm 30% theo Nghị quyết 43/2026/QH16 và Nghị định 398/2026/NĐ-CP. Công ty tự xác định phần giảm khi tạm nộp hằng quý. Công ty thuộc diện này tính số thuế cả năm sau khi trừ phần giảm rồi mới so với mức 80%.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Giảm 30% thuế thu nhập doanh nghiệp nhỏ áp dụng từ 2026 đến 2027",
+       "href": "https://dailythuehungphuc.com/giam-30-thue-thu-nhap-doanh-nghiep-nho-ap/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ho-so",
+   "title": "Hồ sơ quyết toán thuế TNDN năm 2026 gồm những gì?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Giấy tờ",
+      "Dùng để làm gì"
+     ],
+     "rows": [
+      [
+       "Tờ khai quyết toán thuế TNDN, mẫu 03/TNDN",
+       "Tính thuế thật cả năm, so với số đã tạm nộp"
+      ],
+      [
+       "Báo cáo tài chính năm 2026",
+       "Số liệu gốc của lợi nhuận, nên phải chốt xong trước khi lập tờ khai"
+      ],
+      [
+       "Các phụ lục kèm theo, chỉ khi công ty có ưu đãi thuế, chuyển lỗ hoặc giao dịch với bên liên kết",
+       "Khai riêng từng khoản ưu đãi, chuyển lỗ hoặc giao dịch liên kết nếu có"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Báo cáo tài chính năm là nền của tờ khai, nên thứ tự làm đúng là: chốt sổ, lập báo cáo tài chính, rồi mới lập tờ khai. Làm ngược lại dễ phải khai bổ sung vì số liệu đổi.</p>"
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Quyết toán thuế TNDN năm 2026: kế toán Hưng Phúc chốt số liệu và lập hồ sơ quyết toán thuế thu nhập doanh nghiệp",
+      "w": 600,
+      "h": 523
+     },
+     "caption": "Chốt sổ trước, báo cáo tài chính sau, tờ khai quyết toán cuối cùng."
+    }
+   ]
+  },
+  {
+   "id": "lam",
+   "title": "Năm việc theo thứ tự, từ tháng 12 đến hạn 31/3/2027",
+   "intro": "Đây là cách làm theo kinh nghiệm của kế toán, không phải quy định bắt buộc.",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Ước tính thuế cả năm"
+      },
+      {
+       "title": "Nhân 80%, so số đã tạm nộp"
+      },
+      {
+       "title": "Nộp bổ sung trước 29/01"
+      },
+      {
+       "title": "Chốt sổ, lập báo cáo tài chính"
+      },
+      {
+       "title": "Lập tờ khai 03/TNDN trước 31/3"
+      }
+     ],
+     "alt": "Năm việc theo thứ tự: ước tính thuế cả năm, nhân 80% và so với số đã tạm nộp, nộp bổ sung trước ngày 29/01/2027, chốt sổ và lập báo cáo tài chính, lập tờ khai 03/TNDN trước ngày 31/3/2027.",
+     "caption": "Năm việc theo thứ tự (khớp danh sách bên dưới)."
+    },
+    {
+     "type": "text",
+     "html": "<ol><li><b>Ước tính thuế cả năm</b> trong tháng 12. Công ty thuộc diện giảm 30% thì trừ phần giảm trước khi nhân 80%.</li><li><b>Nhân 80%</b> rồi so với số đã tạm nộp ba quý đầu cộng số dự kiến nộp quý 4.</li><li><b>Nộp quý 4 đủ mức</b> trước thứ Sáu 29/01/2027.</li><li><b>Chốt sổ năm 2026</b> (khóa sổ sách, không ghi thêm vào năm cũ), rà chi phí thiếu chứng từ vì có thể bị loại, rồi lập báo cáo tài chính. Hàng giao và dịch vụ xong trong năm 2026 ghi vào năm 2026.</li><li><b>Lập tờ khai 03/TNDN</b> và nộp hồ sơ cùng số thuế còn thiếu trước 31/3/2027.</li></ol>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Các khoản chi phí được trừ và 37 khoản chi phí không được trừ khi xác định thu nhập chịu thuế",
+       "href": "https://dailythuehungphuc.com/chi-phi-bi-loai/"
+      },
+      {
+       "text": "Dịch vụ kế toán trọn gói cho công ty",
+       "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nham",
+   "title": "Những chỗ kế toán dễ nhầm khi quyết toán",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<ul><li><b>Nhầm hạn nộp hồ sơ với hạn nộp tiền.</b> Với quyết toán năm, thuế còn thiếu nộp cùng hạn hồ sơ, 31/3/2027.</li><li><b>Chỉ nhìn số thuế quý 4.</b> Mức 80% tính trên tổng bốn quý, không phải riêng quý 4.</li><li><b>Chờ đến tháng 3 mới ước tính.</b> Lúc đó hạn tạm nộp quý 4 đã qua, không còn cách nộp bổ sung đúng hạn.</li><li><b>Công ty có năm tài chính khác năm dương lịch.</b> Hạn là ngày cuối tháng thứ ba sau khi năm tài chính kết thúc. Ví dụ năm tài chính kết thúc 30/6/2027 thì hạn là 30/9/2027, không phải 31/3.</li></ul><p><small>Dành cho kế toán tra cứu: hạn hồ sơ quyết toán theo Nghị định 252/2026/NĐ-CP; nguồn tư vấn thuế không thống nhất ngày hạn tạm nộp quý 4, nên bài khuyến nghị nộp sớm trước 29/01/2027.</small></p>"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quyết toán thuế TNDN năm 2026 hạn nộp ngày nào?",
+   "a": "Công ty có năm tài chính trùng năm dương lịch nộp chậm nhất thứ Tư, 31/3/2027. Số thuế còn thiếu nộp cùng hạn này."
+  },
+  {
+   "q": "Tạm nộp thuế TNDN bốn quý phải đạt bao nhiêu phần trăm?",
+   "a": "Tổng số tạm nộp bốn quý không được thấp hơn 80% số thuế phải nộp theo quyết toán năm. Phần thiếu bị tính tiền chậm nộp."
+  },
+  {
+   "q": "Hồ sơ quyết toán thuế TNDN gồm những gì?",
+   "a": "Tờ khai quyết toán mẫu 03/TNDN, báo cáo tài chính năm và các phụ lục kèm theo nếu công ty có phát sinh."
+  },
+  {
+   "q": "Công ty có năm tài chính khác năm dương lịch thì hạn là bao giờ?",
+   "a": "Ngày cuối cùng của tháng thứ ba kể từ khi năm tài chính của công ty kết thúc."
+  },
+  {
+   "q": "Doanh thu không quá 10 tỷ đồng có được giảm thuế TNDN năm 2026 không?",
+   "a": "Có, nếu doanh thu cả năm không quá 10 tỷ đồng. Thuế TNDN phải nộp của năm 2026 và 2027 được giảm 30% theo Nghị quyết 43/2026/QH16 và Nghị định 398/2026/NĐ-CP; công ty tự xác định phần giảm khi tạm nộp hằng quý."
+  }
+ ],
+ "cta": {
+  "title": "Cần quyết toán thuế TNDN năm 2026 cho công ty?",
+  "text": "Hưng Phúc ước tính thuế cuối năm, nhắc hạn tạm nộp và lập hồ sơ quyết toán cho công ty, từ 900.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "quyết toán thuế TNDN năm 2026",
+  "secondary_keywords": [
+   "hạn quyết toán thuế TNDN",
+   "tạm nộp thuế TNDN quý 4",
+   "mẫu 03/TNDN",
+   "tiền chậm nộp thuế"
+  ],
+  "title": "Quyết Toán Thuế TNDN Năm 2026: Hạn 31/3/2027",
+  "description": "Quyết toán thuế TNDN năm 2026: hạn 31/3/2027, tạm nộp đủ 80%, hồ sơ mẫu 03/TNDN và việc cần chốt trước 31/12. Gọi Hưng Phúc tư vấn miễn phí.",
+  "slug": "quyet-toan-thue-tndn-2026"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Hướng dẫn chi tiết giảm 30% thuế TNCN, TNDN theo Nghị định 398/2026 trên baochinhphu.vn",
+   "href": "https://baochinhphu.vn/huong-dan-chi-tiet-giam-30-so-thue-tncn-thue-tndn-phai-nop-tu-kinh-doanh-co-doanh-thu-khong-qua-10-ti-dong-102261030184541723.htm",
+   "ext": true
+  },
+  {
+   "text": "Bảng tra cứu thời hạn nộp hồ sơ khai thuế từ 01/7/2026 theo Nghị định 252/2026 trên thuvienphapluat.vn",
+   "href": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/117906/bang-tra-cuu-thoi-han-nop-ho-so-khai-thue-tu-01-7-2026-theo-nghi-dinh-252-2026",
+   "ext": true
+  }
+ ],
+ "lead_q": "Công ty phải nộp quyết toán thuế TNDN năm 2026 chậm nhất ngày nào, và vì sao tháng 12 là lúc cần soát số thuế đã tạm nộp?"
+}
