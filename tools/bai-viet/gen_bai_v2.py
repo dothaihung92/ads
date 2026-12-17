@@ -54,11 +54,11 @@ def svg_block(t, b):
             pw = max(130, int(len(str(b["delta"])) * 9.6 + 34)); g += '<g><rect x="%d" y="14" width="%d" height="34" rx="17" style="fill:var(--a2)"/><text x="280" y="37" text-anchor="middle" style="fill:#fff;font-size:15px;font-weight:800">%s</text></g>' % (280 - pw // 2, pw, _esc(b["delta"]))
         return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
     if t == "svg_steps":
-        it = b["items"]; n = len(it); W = 720; step = (W - 80) / max(1, n - 1) if n > 1 else 0; g = '<line x1="40" y1="46" x2="%d" y2="46" style="stroke:var(--ln);stroke-width:4;stroke-dasharray:8 6"/>' % (W - 40); H = 150
+        it = b["items"]; n = len(it); W = 720; step = (W - 200) / max(1, n - 1) if n > 1 else 0; g = '<line x1="100" y1="46" x2="%d" y2="46" style="stroke:var(--ln);stroke-width:4;stroke-dasharray:8 6"/>' % (W - 100); H = 150
         for i, x in enumerate(it):
-            cx = 40 + i * step if n > 1 else W / 2
+            cx = 100 + i * step if n > 1 else W / 2
             g += '<circle cx="%.1f" cy="46" r="26" style="fill:var(--a)"/><text x="%.1f" y="54" text-anchor="middle" style="fill:#fff;font-size:22px;font-weight:800">%d</text>' % (cx, cx, i + 1)
-            lines = _wrap(x["title"], max(10, int(step / 9))) [:3]
+            lines = _wrap(x["title"], max(10, int(min(step, 200) / 8.5))) [:3]
             for k, ln in enumerate(lines): g += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-weight:700">%s</text>' % (cx, 96 + k * 18, _esc(ln))
         return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
     CSS = '<style>.hpd{display:block}.hpm{display:none}@media(max-width:640px){.hpd{display:none}.hpm{display:block}}</style>'
@@ -158,6 +158,9 @@ def svg_block(t, b):
 def svg(n, s=24): return '<svg width="%d" height="%d" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>' % (s, s, ICONS.get(n, ICONS["check"]))
 GF = "https://fonts.googleapis.com/css2?family=%s&display=swap"
 PRESETS = {
+ "doc-sach": dict(fonts=["Be+Vietnam+Pro:wght@400;500;700;800"], head="'Be Vietnam Pro','Segoe UI',sans-serif", body="'Be Vietnam Pro','Segoe UI',sans-serif", bg="#FFFFFF", ink="#14202b", text="#2a3745", mute="#5f6e7d", a="#0f766e", a2="#b45309", dark="#14202b", tint="#ecf7f5", line="#d9e4e2", r=12, hero="none", sec="rule", quick="none", faq="plain", cta="plain", order="hsfcl", fs="18px", lh="1.8", maxw="760px"),
+ "sach-bao": dict(fonts=["Noto+Serif:wght@400;600;700"], head="'Noto Serif',Georgia,serif", body="'Noto Serif',Georgia,serif", bg="#FFFDF8", ink="#2b1d12", text="#3b2c20", mute="#7a6a5a", a="#9a3412", a2="#78350f", dark="#2b1d12", tint="#fbf0e4", line="#eadfce", r=4, hero="none", sec="rule", quick="none", faq="plain", cta="plain", order="hsfcl", fs="18px", lh="1.85", maxw="740px"),
+ "cam-nang": dict(fonts=["Be+Vietnam+Pro:wght@400;500;700;800"], head="'Be Vietnam Pro','Segoe UI',sans-serif", body="'Be Vietnam Pro','Segoe UI',sans-serif", bg="#F7F9FC", ink="#0f172a", text="#26324a", mute="#5b6980", a="#2563eb", a2="#ea580c", dark="#0f172a", tint="#e8f0ff", line="#d6e0f2", r=14, hero="none", sec="num", quick="none", faq="plain", cta="plain", order="hsfcl", fs="18px", lh="1.75", maxw="800px"),
  "bai-bao": dict(fonts=[], head="Georgia,'Times New Roman',serif", body="Georgia,'Times New Roman',serif", bg="#FFFFFF", ink="#111111", text="#222222", mute="#666666", a="#1a56b0", a2="#444444", dark="#111111", tint="#F5F5F5", line="#DDDDDD", r=2, hero="none", sec="plain", quick="none", faq="plain", cta="plain", order="hsfcl"),
  "tap-chi": dict(fonts=["Playfair+Display:wght@500;700;800", "Noto+Serif:wght@400;600"], head="'Playfair Display',Georgia,serif", body="'Noto Serif',Georgia,serif", bg="#FBF7EF", ink="#1B1A17", text="#3A3834", mute="#6D675C", a="#9B2C2C", a2="#C9A227", dark="#1B1A17", tint="#F2EADB", line="#D9CFBB", r=2, hero="masthead", sec="roman", quick="tldr", faq="dl", cta="note", order="hqsflc"),
  "han-chot": dict(fonts=["Barlow+Condensed:wght@600;700;800", "Lexend:wght@400;500;600"], head="'Barlow Condensed','Arial Narrow',sans-serif", body="Lexend,'Segoe UI',sans-serif", bg="#0B1220", ink="#F5F7FF", text="#C9D2E8", mute="#8EA0C4", a="#C6FF3D", a2="#FFB020", dark="#05080F", tint="#121B30", line="#24314F", r=14, hero="countdown", sec="date", quick="strip", faq="tabs", cta="float", order="hqscfl", dark_mode=True),
@@ -175,7 +178,7 @@ def css_for(P, pid):
     fonts = "".join('@import url("%s");' % (GF % f) for f in P["fonts"])
     s = fonts + """
 .%(id)s{--bg:%(bg)s;--ink:%(ink)s;--tx:%(text)s;--mu:%(mute)s;--a:%(a)s;--a2:%(a2)s;--dk:%(dark)s;--ti:%(tint)s;--ln:%(line)s;--r:%(r)spx;--card:%(card)s;
- background:var(--bg);%(grid)scolor:var(--tx);font-family:%(body)s;font-size:17px;line-height:1.7;padding:clamp(16px,3vw,36px);border-radius:calc(var(--r) + 8px);max-width:1180px;margin:0 auto;box-sizing:border-box}
+ background:var(--bg);%(grid)scolor:var(--tx);font-family:%(body)s;font-size:%(fs)s;line-height:%(lh)s;padding:clamp(16px,3vw,36px);border-radius:calc(var(--r) + 8px);max-width:%(maxw)s;margin:0 auto;box-sizing:border-box}
 .%(id)s *{box-sizing:border-box}
 .%(id)s h2,.%(id)s h3,.%(id)s h4{font-family:%(head)s!important;color:var(--ink);margin:0;line-height:1.15;letter-spacing:-.01em}
 .%(id)s p{margin:0 0 12px;color:var(--tx)}
@@ -195,7 +198,7 @@ def css_for(P, pid):
 .%(id)s .tl>div{position:relative;padding:0 0 20px 14px}.%(id)s .tl>div:before{content:"";position:absolute;left:-36px;top:6px;width:16px;height:16px;border-radius:50%%;background:var(--bg);border:4px solid var(--a)}
 .%(id)s .vs{display:grid;grid-template-columns:1fr 1fr;gap:0}@media(max-width:640px){.%(id)s .vs{grid-template-columns:1fr}.%(id)s .two2{grid-template-columns:1fr!important}}
 .%(id)s img{max-width:100%%;height:auto;display:block;border-radius:var(--r)}
-""" % dict(id=pid, card=card, grid=grid, btn=("#05080F" if d else "#FFFFFF"), thc=("#05080F" if d else "#FFFFFF"), **{k: P[k] for k in ("bg","ink","text","mute","a","a2","dark","tint","line","r","body","head")})
+""" % dict(id=pid, card=card, grid=grid, btn=("#05080F" if d else "#FFFFFF"), thc=("#05080F" if d else "#FFFFFF"), fs=P.get("fs","17px"), lh=P.get("lh","1.7"), maxw=P.get("maxw","1180px"), **{k: P[k] for k in ("bg","ink","text","mute","a","a2","dark","tint","line","r","body","head")})
     if d: s = s.replace(".%s th{background:var(--dk)" % pid, ".%s th{background:var(--a)" % pid)
     return "<style>" + s + "</style>"
 
@@ -203,8 +206,9 @@ def lead_html(spec):
     """Phần dẫn bài. Nhiều KIỂU dẫn khác nhau (spec["lead_kieu"]) để các bài không mở đầu giống nhau:
     thuong (đoạn văn), tinh-huong (tình huống như lời kể), cau-hoi (câu hỏi lớn rồi trả lời). Đã bỏ kiểu con-so (số lớn bên cạnh) vì chủ thấy xấu (15/12/2026).
     (đã bỏ kiểu dap-an chữ to theo ý chủ 16/12/2026), spec["lead_q"] là câu hỏi (cau-hoi). spec["cap_nhat"] là dòng ngày cập nhật nhỏ bên dưới."""
-    kieu = spec.get("lead_kieu", "thuong"); t = spec["lead"]; big = _h.escape(spec.get("lead_big", "")); W = "max-width:1180px;margin:0 auto 14px;padding:0 24px"
+    kieu = spec.get("lead_kieu", "thuong"); t = spec["lead"]; big = _h.escape(spec.get("lead_big", "")); W = "max-width:%s;margin:0 auto 14px;padding:0 24px" % spec.get("_maxw", "1180px")
     base = "font-size:18px;font-weight:600;line-height:1.5"
+    if spec.get("_maxw", "1180px") != "1180px": base = "font-size:19px;font-weight:400;line-height:1.8;color:#334155;font-family:%s" % PRESETS[spec["_bc"]]["body"].replace(chr(34), "")
     if False:
         pass
     elif kieu == "tinh-huong":
@@ -213,10 +217,11 @@ def lead_html(spec):
         out = '<div style="%s"><div style="font-size:clamp(24px,3.6vw,36px);font-weight:900;line-height:1.25;margin-bottom:10px">%s</div><p style="margin:0;%s">%s</p></div>' % (W, _h.escape(spec.get("lead_q", "")), base, t)
     else:
         out = '<p style="%s;%s">%s</p>' % (W, base, t)
-    if spec.get("cap_nhat"): out += '\n<p style="max-width:1180px;margin:0 auto 14px;padding:0 24px;font-size:14px;color:#6b7280">%s</p>' % _h.escape(spec["cap_nhat"])
+    if spec.get("cap_nhat"): out += '\n<p style="max-width:%s;margin:0 auto 14px;padding:0 24px;font-size:14px;color:#6b7280">%s</p>' % (spec.get("_maxw", "1180px"), _h.escape(spec["cap_nhat"]))
     return out + "\n"
 
 def render(spec, bo_cuc=None):
+    spec = dict(spec); spec["_bc"] = bo_cuc or spec.get("bo_cuc", "tap-chi"); spec["_maxw"] = PRESETS.get(bo_cuc or spec.get("bo_cuc", "tap-chi"), {}).get("maxw", "1180px")
     name = bo_cuc or spec.get("bo_cuc", "tap-chi"); P = PRESETS[name]; pid = "hp5 hp5-" + name
     sel = ".hp5-" + name; css = css_for(P, "hp5-" + name)
     kw = spec["keyword"]; secs = spec["sections"]
@@ -264,6 +269,8 @@ def render(spec, bo_cuc=None):
     def sec(i, s):
         sid = s.get("id", "muc-%d" % (i + 1)); k = P["sec"]; eb = s.get("eyebrow", "")
         h = '<h2 style="font-size:clamp(26px,3.4vw,40px)">%s</h2>' % s["title"]
+        if k == "rule": return '<section id="%s" style="margin:44px 0 10px"><h2 style="font-size:clamp(24px,3vw,32px);line-height:1.3;margin:0 0 6px;font-family:%s;color:var(--ink)">%s</h2><div style="width:56px;height:4px;background:var(--a);border-radius:2px;margin:0 0 16px"></div>%s%s</section>' % (sid, P["head"], s["title"], intro(s), body_of(s))
+        if k == "num": return '<section id="%s" style="margin:46px 0 10px;background:#fff;border:1px solid var(--ln);border-radius:var(--r);padding:clamp(18px,3vw,30px)"><div style="display:flex;gap:16px;align-items:center;margin-bottom:10px"><span style="flex:none;font-size:44px;font-weight:800;line-height:1;color:var(--a)">%02d</span><h2 style="font-size:clamp(22px,2.8vw,29px);line-height:1.3;margin:0;font-family:%s">%s</h2></div>%s%s</section>' % (sid, i + 1, P["head"], s["title"], intro(s), body_of(s))
         if k == "plain": return '<section id="%s" style="margin:28px 0 8px"><h2 style="font-size:clamp(22px,2.6vw,30px);margin:0 0 8px;font-family:%s">%s</h2>%s%s</section>' % (sid, P["head"], s["title"], intro(s), body_of(s))
         if k == "roman": return '<section id="%s"><div style="border-top:3px double var(--ink);padding-top:12px;margin-bottom:16px"><span style="font-family:%s;font-style:italic;color:var(--a);font-size:20px">&sect; %s &middot; %s</span>%s</div>%s%s</section>' % (sid, P["head"], ROM[i % 10], eb, h.replace('<h2 ', '<h2 style="margin-top:6px" ', 1) if False else h, intro(s), body_of(s))
         if k == "date": return '<section id="%s" style="display:grid;grid-template-columns:minmax(110px,150px) 1fr;gap:6px 26px"><div><div style="position:sticky;top:20px;background:var(--a);color:#05080F;border-radius:var(--r);padding:12px 14px;font-family:%s;font-weight:800;font-size:22px;line-height:1.1">M%02d<div style="font-size:13px;font-weight:600;letter-spacing:.05em;margin-top:4px">%s</div></div></div><div>%s%s%s</div></section>' % (sid, P["head"], i + 1, eb, h, intro(s), body_of(s))
