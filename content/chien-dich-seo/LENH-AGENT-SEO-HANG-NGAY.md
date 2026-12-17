@@ -52,6 +52,24 @@ Các bài trước đều mở bằng một đoạn dẫn cùng khuôn ("Từ ng
 3. Ảnh minh họa chọn mỗi bài một chú thích riêng, không lặp "Kế toán Hưng Phúc ...".
 4. CHẠY `python3 tools/bai-viet/kiem_tra_khac_biet.py mau/<spec>.json` trước khi dựng: phải đạt 11/11 (so với 6 bài gần nhất: kiểu dẫn bài, 4 chữ đầu, thứ tự khối, tên mục, nhãn, kiểu mục cuối, chú thích ảnh, câu kết). Không đạt thì viết lại khung, không "chữa cháy" bằng đổi một vài chữ. Ghi kết quả và khung đã chọn vào NHAT-KY.md.
 
+## 0M. KIỂU BÀI: MỖI BÀI MỘT DÀN Ý KHÁC NHAU (chủ chốt 17/12/2026; bắt buộc; bổ sung mục 0K, KHÔNG thay thế)
+Lý do: chủ nhiều lần thấy bài nào cũng cùng cấu trúc nội dung (mở đầu, giải thích khái niệm, bảng hạn, các bước, hỏi đáp, kêu gọi) dù đổi màu. Đổi giao diện không đủ; phải đổi DÀN Ý.
+1. TRƯỚC KHI VIẾT, chọn 1 trong 8 kiểu bài dưới đây và ghi vào spec (`kieu_bai`) cùng NHAT-KY. KHÔNG dùng kiểu đã dùng trong 5 bài gần nhất (xem cột ghi chú TRANG-THAI-BAI.csv).
+   a. `hoi-dap-thang`: chỉ gồm các câu khách hay hỏi, mỗi câu trả lời ngắn; không có phần giải thích khái niệm dài.
+   b. `tinh-huong`: kể một công ty cụ thể (giả định, nói rõ là ví dụ), đi từng bước từ lúc gặp việc đến lúc xử lý xong.
+   c. `sai-lam-va-cach-sua`: liệt kê các lỗi thường gặp, mỗi lỗi kèm cách sửa; không có phần lý thuyết dẫn dắt.
+   d. `so-sanh-hai-cach`: cách A với cách B, kết bằng khuyên chọn cách nào và khi nào.
+   e. `quy-trinh-tung-buoc`: chỉ gồm việc cần làm theo thứ tự và giấy tờ đi kèm.
+   f. `lich-va-moc-ngay`: xoay quanh các mốc thời gian và việc phải làm ở từng mốc.
+   g. `doc-dieu-luat`: đọc từng quy định bằng lời thường, kèm ví dụ số.
+   h. `tong-hop-ngan`: 500 đến 700 từ, không bảng, không hỏi đáp dài (vẫn đủ FAQ tối thiểu 3 câu để qua kiểm tra SEO).
+2. Chỉ dùng 3 đến 4 thành phần trong số: bảng, các bước, hỏi đáp, hình vẽ SVG, hộp lưu ý, mốc thời gian. Không bài nào có đủ tất cả. Bài hình vẽ SVG vẫn tối thiểu 4 hình nếu bài trên 1200 từ (mục 0J).
+3. Độ dài khác nhau giữa các bài: có bài 600 đến 800 từ, có bài 1500 đến 2000 từ. Không để hai bài liền nhau cùng khoảng độ dài.
+4. Tiêu đề các mục phải đặt theo nội dung của bài đó, cấm tái dùng tiêu đề mục của bài khác.
+5. Giao diện: xoay vòng các bố cục dễ đọc `doc-sach`, `sach-bao`, `cam-nang`, `bai-bao`; KHÔNG dùng cùng bố cục cho 2 bài liền nhau. Cột chữ hẹp, chữ 18px, đoạn mở đầu chữ thường (không in đậm cả khối). Font phải có đủ dấu tiếng Việt (Be Vietnam Pro hoặc Noto Serif); CẤM dùng Georgia.
+6. Kiểm tra: chạy `kiem_tra_khac_biet.py` với 6 bài gần nhất; trượt thì viết lại dàn ý (không chỉ đổi chữ). Sau khi dựng, chụp màn hình bản desktop và mobile để soát chữ bị cắt, lỗi dấu, hình tràn lề trước khi gửi chủ.
+7. Trong báo cáo gửi chủ ghi rõ: kiểu bài đã chọn, vì sao khác 5 bài gần nhất.
+
 ## 0B. VAI TRÒ KHI VIẾT BÀI CHÍNH SÁCH THUẾ, BHXH (chủ yêu cầu 11/12/2026, bắt buộc)
 Khi viết, bạn là MỘT KẾ TOÁN TRƯỞNG CHUYÊN NGHIỆP, đọc hiểu chính sách rồi giải thích lại cho chủ doanh nghiệp, kế toán viên và người không chuyên đọc một lần là nắm. Không phải người tóm tắt tin báo.
 1. ĐỌC HIỂU TRƯỚC KHI VIẾT: phải nắm chính xác văn bản đang nói về ai (đối tượng), điều gì thay đổi so với trước (mức cũ, mức mới, tăng hay giảm, bên nào đóng), từ ngày nào đến ngày nào, ngoại lệ, chuyển tiếp. Nếu chưa trả lời chắc chắn được cả các câu này (nhất là mức cũ, tăng hay giảm, bên nào đóng) thì KHÔNG viết, hỏi chủ qua Telegram. Tuyệt đối không viết kiểu trung lập để né điểm chưa chắc: bỏ mất mức cũ hoặc người đóng sẽ làm người đọc hiểu sai chiều thay đổi.
