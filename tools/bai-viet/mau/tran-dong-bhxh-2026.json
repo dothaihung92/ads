@@ -1,0 +1,354 @@
+{
+ "bo_cuc": "sach-bao",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "doc-dieu-luat",
+ "keyword": "trần đóng BHXH",
+ "title": "Trần đóng BHXH tăng lên 50,6 triệu đồng từ 01/7/2026: ai phải đóng thêm và đóng thêm bao nhiêu",
+ "kicker": "Bảo hiểm xã hội bắt buộc, Nghị định 161/2026/NĐ-CP",
+ "lead_kieu": "thuong",
+ "lead": "Từ 01/7/2026, mức lương cao nhất dùng để tính tiền bảo hiểm xã hội (BHXH) và bảo hiểm y tế (BHYT) bắt buộc tăng từ 46,8 triệu lên 50,6 triệu đồng mỗi tháng. Mức lương cao nhất này gọi là trần đóng BHXH. Trần tăng 3,8 triệu đồng vì Chính phủ nâng lương cơ sở (con số nhà nước dùng làm gốc tính nhiều khoản, trong đó có trần này) từ 2,34 triệu lên 2,53 triệu đồng bằng Nghị định 161/2026/NĐ-CP, còn trần bằng 20 lần lương cơ sở. Chỉ nhân viên có lương đóng trên 46,8 triệu đồng mới thấy tiền đóng BHXH và BHYT đổi: người đó và công ty đều đóng nhiều hơn. Nhân viên lương từ 46,8 triệu trở xuống không bị ảnh hưởng.",
+ "cap_nhat": "Có hiệu lực từ 01/7/2026. Cập nhật ngày 18/12/2026",
+ "summary": "Trần đóng BHXH bắt buộc tăng từ 46,8 triệu lên 50,6 triệu đồng mỗi tháng từ 01/7/2026 vì lương cơ sở tăng lên 2,53 triệu đồng. Chỉ người lương trên 46,8 triệu đóng thêm.",
+ "hero_q": "Trần đóng BHXH từ 01/7/2026 là bao nhiêu?",
+ "hero_a": "50,6 triệu đồng mỗi tháng, tăng 3,8 triệu so với mức cũ 46,8 triệu.",
+ "chips": [
+  "Trần mới 50,6 triệu",
+  "Từ 01/7/2026",
+  "Lương cơ sở 2,53 triệu"
+ ],
+ "image_alt": "Trần đóng BHXH 2026 tăng lên 50,6 triệu đồng: kế toán Hưng Phúc tính lại mức đóng bảo hiểm xã hội trong bảng lương công ty",
+ "quick_title": "Hiểu nhanh",
+ "quick": [],
+ "sections": [
+  {
+   "id": "muc",
+   "title": "Trần đóng BHXH cũ và mới: con số nào thay đổi và con số nào giữ nguyên?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p><b>Trần đóng BHXH</b> là mức lương cao nhất dùng để tính tiền đóng. <b>Lương đóng BHXH</b> là số tiền lương ghi trong hợp đồng làm căn cứ đóng bảo hiểm của từng người. Người có lương đóng 80 triệu đồng vẫn chỉ bị tính tiền đóng trên mức trần, không tính trên 80 triệu. Mức trần bằng <b>20 lần lương cơ sở</b>. Lương cơ sở tăng thì trần tăng theo.</p>"
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Trần đóng BHXH 2026 tăng lên 50,6 triệu đồng: kế toán Hưng Phúc tính lại mức đóng BHXH trong bảng lương",
+      "w": 600,
+      "h": 523
+     },
+     "caption": "Soát lại bảng lương theo mức trần mới là việc của kế toán công ty."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Khoản",
+      "Trước 01/7/2026",
+      "Từ 01/7/2026",
+      "Thay đổi"
+     ],
+     "rows": [
+      [
+       "Lương cơ sở mỗi tháng",
+       "2.340.000 đồng",
+       "2.530.000 đồng",
+       "Tăng 190.000 đồng"
+      ],
+      [
+       "Trần đóng BHXH, BHYT (20 lần lương cơ sở)",
+       "46.800.000 đồng",
+       "50.600.000 đồng",
+       "Tăng 3.800.000 đồng"
+      ]
+     ]
+    },
+    {
+     "type": "svg_beforeafter",
+     "alt": "Mức lương tối đa dùng để tính BHXH bắt buộc tăng từ 46,8 triệu đồng lên 50,6 triệu đồng mỗi tháng, tăng 3,8 triệu đồng",
+     "caption": "Trần đóng BHXH mỗi tháng (triệu đồng). Lương cơ sở cùng lúc tăng từ 2,34 lên 2,53 triệu.",
+     "before": {
+      "label": "Trước 01/7/2026",
+      "value": 46.8,
+      "show": "46,8 triệu"
+     },
+     "after": {
+      "label": "Từ 01/7/2026",
+      "value": 50.6,
+      "show": "50,6 triệu"
+     },
+     "delta": "Tăng 3,8 triệu mỗi tháng"
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Văn bản quy định:",
+     "text": "Nghị định 161/2026/NĐ-CP của Chính phủ, ban hành ngày 15/5/2026, có hiệu lực từ 01/7/2026, nâng lương cơ sở lên 2.530.000 đồng mỗi tháng. Mức trần 20 lần lấy từ quy định về BHXH và BHYT hiện hành."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Mức Đóng BHXH 2027: Tổng 31,8% Từ 01/02/2027",
+       "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ty-le",
+   "title": "Công ty và nhân viên đóng bao nhiêu phần trăm, và phần nào bị chặn bởi trần?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Tỷ lệ đóng năm 2026 <b>không đổi so với trước 01/7/2026</b>. Công ty đóng 21,5% và nhân viên đóng 10,5% trên lương đóng bảo hiểm của từng người, tổng cộng 32%. Mỗi quỹ là một khoản bảo hiểm riêng với mục đích riêng; BHYT là bảo hiểm y tế, BHTN là bảo hiểm thất nghiệp. Mỗi bên đóng vào các quỹ như sau.</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Quỹ",
+      "Công ty đóng",
+      "Nhân viên đóng"
+     ],
+     "rows": [
+      [
+       "BHXH hưu trí, tử tuất",
+       "14%",
+       "8%"
+      ],
+      [
+       "BHXH ốm đau, thai sản",
+       "3%",
+       "0%"
+      ],
+      [
+       "Quỹ tai nạn lao động, bệnh nghề nghiệp",
+       "0,5%",
+       "0%"
+      ],
+      [
+       "Bảo hiểm y tế (BHYT)",
+       "3%",
+       "1,5%"
+      ],
+      [
+       "Bảo hiểm thất nghiệp (BHTN)",
+       "1%",
+       "1%"
+      ],
+      [
+       "Cộng",
+       "21,5%",
+       "10,5%"
+      ]
+     ]
+    },
+    {
+     "type": "svg_stack",
+     "alt": "Tổng tỷ lệ đóng bảo hiểm bắt buộc năm 2026: công ty 21,5% và nhân viên 10,5%, tổng 32%",
+     "caption": "Tổng tỷ lệ đóng năm 2026 trên lương đóng bảo hiểm của mỗi nhân viên. Phần của công ty gần gấp đôi phần của nhân viên (21,5% so với 10,5%).",
+     "legend": [
+      {
+       "name": "Nhân viên (10,5%)",
+       "c": "dk"
+      },
+      {
+       "name": "Công ty (21,5%)",
+       "c": "a"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Năm 2026",
+       "segments": [
+        {
+         "value": 10.5,
+         "c": "dk",
+         "show": "Nhân viên 10,5%"
+        },
+        {
+         "value": 21.5,
+         "c": "a",
+         "show": "Công ty 21,5%"
+        }
+       ],
+       "total": "32%"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Trần 50,6 triệu áp dụng cho phần <b>BHXH và BHYT</b>, tức bốn quỹ: hưu trí và tử tuất, ốm đau và thai sản, tai nạn lao động và bệnh nghề nghiệp, bảo hiểm y tế. Riêng <b>bảo hiểm thất nghiệp</b> có trần riêng, bằng 20 lần lương tối thiểu vùng (mức lương thấp nhất công ty phải trả theo vùng), nên lương cơ sở tăng không làm trần này đổi. Ví dụ ở dưới chỉ tính BHXH và BHYT, nên nhân viên đóng 9,5% (không gồm 1% bảo hiểm thất nghiệp) và công ty đóng 20,5% (không gồm 1%), cộng lại 30%.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Lương Tối Thiểu Vùng 2027: Mức Mới 4 Vùng, Làm Gì",
+       "href": "https://dailythuehungphuc.com/luong-toi-thieu-vung-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viec",
+   "title": "Kế toán cần soát bảng lương ở đâu?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Lọc người có lương đóng BHXH trên 46,8 triệu"
+      },
+      {
+       "title": "Đặt mức trần 50,6 triệu trong phần mềm lương"
+      },
+      {
+       "title": "Soát các kỳ lương từ tháng 7/2026 đến nay"
+      },
+      {
+       "title": "Cập nhật dự toán chi phí bảo hiểm năm 2027"
+      }
+     ],
+     "alt": "Bốn việc của kế toán: lọc người có lương đóng BHXH trên 46,8 triệu đồng; đặt mức trần 50,6 triệu đồng trong phần mềm lương; soát các kỳ lương từ tháng 7/2026 đến nay; cập nhật dự toán chi phí bảo hiểm năm 2027",
+     "caption": "Bốn việc cho kế toán và bộ phận nhân sự."
+    },
+    {
+     "type": "text",
+     "html": "<p>Bốn việc theo thứ tự: (1) lọc ra những người có lương đóng BHXH trên 46,8 triệu đồng; (2) đặt mức trần 50,6 triệu đồng trong phần mềm lương; (3) soát các kỳ lương từ tháng 7/2026 đến nay; (4) cập nhật dự toán chi phí bảo hiểm năm 2027. Ở việc thứ ba, nếu bảng lương vẫn dùng trần cũ 46,8 triệu, kế toán lập bảng chênh lệch cho từng người: dùng tỷ lệ 9,5% cho phần nhân viên và 20,5% cho phần công ty. Người có lương đóng từ 50,6 triệu trở lên: chênh lệch mỗi tháng là 3,8 triệu nhân tỷ lệ (ví dụ ở dưới). Người có lương đóng từ 46,8 đến dưới 50,6 triệu: chênh lệch là (lương đóng trừ 46,8 triệu) nhân tỷ lệ; ví dụ lương đóng 48 triệu thì chênh 1,2 triệu, nhân viên đóng thêm 114.000 đồng, công ty đóng thêm 246.000 đồng mỗi tháng. Sau đó hỏi cơ quan BHXH nơi công ty đóng bảo hiểm về cách điều chỉnh.</p>"
+    }
+   ]
+  },
+  {
+   "id": "vi-du",
+   "title": "Nhân viên lương 60 triệu đồng: mỗi tháng BHXH và BHYT đóng thêm bao nhiêu?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Giả sử một nhân viên có lương đóng BHXH là 60 triệu đồng mỗi tháng. Số này vượt cả trần cũ lẫn trần mới, nên tiền đóng tính trên mức trần: trước đây 46,8 triệu, từ 01/7/2026 là 50,6 triệu. Nhân viên đóng 9,5% (BHXH 8% cộng BHYT 1,5%), công ty đóng 20,5% (BHXH 14%, ốm đau thai sản 3%, tai nạn lao động 0,5%, BHYT 3%).</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Nhân viên 9,5%",
+       "rows": [
+        [
+         "Trên 46,8tr (cũ)",
+         "4.446.000 đ"
+        ],
+        [
+         "Trên 50,6tr (mới)",
+         "4.807.000 đ"
+        ]
+       ],
+       "op": "-"
+      },
+      {
+       "title": "Chênh lệch/tháng",
+       "rows": [
+        [
+         "Nhân viên",
+         "361.000 đ"
+        ],
+        [
+         "Công ty",
+         "779.000 đ"
+        ]
+       ],
+       "accent": true,
+       "op": "="
+      },
+      {
+       "title": "Cộng hai bên",
+       "rows": [
+        [
+         "Mỗi tháng",
+         "1.140.000 đ"
+        ],
+        [
+         "Tháng 7 đến 12",
+         "6.840.000 đ"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định nhân viên lương đóng BHXH 60 triệu đồng: nhân viên đóng thêm 361.000 đồng mỗi tháng, công ty đóng thêm 779.000 đồng, tổng cộng 1.140.000 đồng mỗi tháng, 6.840.000 đồng trong sáu tháng cuối năm 2026",
+     "caption": "Ví dụ giả định, chỉ tính BHXH và BHYT. Phép tính: 3.800.000 nhân 9,5% bằng 361.000; 3.800.000 nhân 20,5% bằng 779.000. Giả định lương giữ nguyên cả sáu tháng."
+    },
+    {
+     "type": "text",
+     "html": "<p>Nhân viên lương 40 triệu đồng thì tiền đóng <b>không đổi</b>, vì 40 triệu thấp hơn mức trần cũ 46,8 triệu. Người lương 48 triệu đồng đóng thêm ít hơn người lương 60 triệu: mức tính chỉ tăng từ 46,8 lên 48 triệu, tức 1,2 triệu đồng: nhân viên đóng thêm 114.000 đồng và công ty đóng thêm 246.000 đồng mỗi tháng.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Nộp Hồ Sơ BHXH Chậm Từ 01/03/2027: Giải Trình, Bồi Thường",
+       "href": "https://dailythuehungphuc.com/nop-ho-so-bhxh-cham-boi-thuong/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Trần đóng BHXH bắt buộc từ 01/7/2026 là bao nhiêu?",
+   "a": "50,6 triệu đồng mỗi tháng, bằng 20 lần lương cơ sở 2,53 triệu đồng. Mức trần trước đó là 46,8 triệu đồng."
+  },
+  {
+   "q": "Nhân viên lương 40 triệu đồng có phải đóng BHXH nhiều hơn không?",
+   "a": "Không. Lương đóng 40 triệu thấp hơn cả trần cũ 46,8 triệu nên tiền đóng giữ nguyên."
+  },
+  {
+   "q": "So với trước 01/7/2026, công ty đóng thêm bao nhiêu cho nhân viên lương đóng từ 50,6 triệu đồng trở lên?",
+   "a": "Phần BHXH và BHYT công ty đóng thêm so với trước 01/7/2026 là 779.000 đồng mỗi tháng cho mỗi người (3.800.000 đồng nhân 20,5%). Nhân viên đóng thêm 361.000 đồng (3.800.000 đồng nhân 9,5%)."
+  },
+  {
+   "q": "Trần bảo hiểm thất nghiệp có tăng theo lương cơ sở không?",
+   "a": "Không. Bảo hiểm thất nghiệp có trần riêng, bằng 20 lần lương tối thiểu vùng (mức lương thấp nhất công ty phải trả theo vùng nơi công ty hoạt động), không tính theo lương cơ sở."
+  },
+  {
+   "q": "Tỷ lệ đóng BHXH, BHYT, BHTN năm 2026 của công ty và nhân viên là bao nhiêu?",
+   "a": "Công ty đóng 21,5% và nhân viên đóng 10,5%, tổng 32% trên lương đóng bảo hiểm."
+  }
+ ],
+ "cta": {
+  "title": "Cần soát mức đóng BHXH trong bảng lương công ty?",
+  "text": "Hưng Phúc rà bảng lương, tính lại tiền BHXH, BHYT, BHTN theo mức trần mới và lập hồ sơ kê khai, từ 900.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "trần đóng BHXH",
+  "secondary_keywords": [
+   "trần đóng BHXH 2026",
+   "mức trần 50,6 triệu",
+   "lương cơ sở 2,53 triệu",
+   "Nghị định 161/2026/NĐ-CP"
+  ],
+  "title": "Trần Đóng BHXH 2026 Tăng Lên 50,6 Triệu Từ 01/7",
+  "description": "Trần đóng BHXH 2026 tăng từ 46,8 lên 50,6 triệu đồng từ 01/7/2026. Ai phải đóng thêm, đóng thêm bao nhiêu. Gọi Hưng Phúc tư vấn miễn phí ngay.",
+  "slug": "tran-dong-bhxh-2026"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Toàn văn Nghị định 161/2026/NĐ-CP tăng lương cơ sở lên 2.530.000 đồng trên thuvienphapluat.vn",
+   "href": "https://thuvienphapluat.vn/lao-dong-tien-luong/toan-van-nghi-dinh-1612026ndcp-tang-luong-co-so-len-2530000-dongthang-tu-172026-cho-toan-bo-cbccvc--60009.html",
+   "ext": true
+  },
+  {
+   "text": "Tăng mức đóng BHXH tối đa từ 01/7/2026 khi lương cơ sở tăng trên thuvienphapluat.vn",
+   "href": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/112664/tang-muc-dong-bhxh-toi-da-tu-01-7-2026-khi-luong-co-so-tang",
+   "ext": true
+  }
+ ]
+}
