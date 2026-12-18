@@ -8,6 +8,7 @@ CẤM: nâng cấp gói, mua thêm credit, đổi thông tin tài khoản/thanh 
 Đối thủ = các web dịch vụ kế toán/báo cáo thuế/đại lý thuế đang đứng top Google ở TP.HCM, KHÔNG phải báo/ cơ quan nhà nước. Cách lấy danh sách:
 - Trong Ahrefs vào Site Explorer, nhập dailythuehungphuc.com, mục Organic search > Competitors (Đối thủ cạnh tranh tự nhiên); lấy các miền là công ty/dịch vụ kế toán thuế (bỏ qua báo, thuvienphapluat, gov.vn, mạng xã hội, sàn việc làm).
 - Bổ sung bằng Keywords Explorer, mục SERP overview cho: "dịch vụ kế toán trọn gói", "dịch vụ báo cáo thuế", "đại lý thuế", "dịch vụ hoàn thuế gtgt", "dịch vụ kế toán tphcm" (chọn quốc gia Việt Nam).
+- Đối thủ đã biết từ kiểm toán: ketoananpha.vn, accgroup.vn, aztax.com.vn (luôn đưa vào danh sách nếu còn đứng top).
 - Chọn 4 đến 6 miền xuất hiện nhiều nhất. Ghi danh sách vào báo cáo kèm lý do chọn.
 
 ## 2. Với MỖI đối thủ, vào Site Explorer và ghi lại
