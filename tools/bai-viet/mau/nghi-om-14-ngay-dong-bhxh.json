@@ -1,0 +1,253 @@
+{
+ "bo_cuc": "cam-nang",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "hoi-dap-thang",
+ "keyword": "nghỉ ốm 14 ngày",
+ "title": "Nghỉ ốm từ 14 ngày làm việc trong tháng có phải đóng BHXH không? Quy định ghi rõ từ 01/3/2027",
+ "kicker": "Bảo hiểm xã hội bắt buộc, Luật 53/2026/QH16",
+ "lead_kieu": "tinh-huong",
+ "lead_q": "",
+ "lead": "Chị Hà là kế toán một công ty nhỏ. Tháng 3/2027, một nhân viên của chị nghỉ ốm 16 ngày làm việc, có giấy của bệnh viện. Chị phân vân: nghỉ ốm 14 ngày trở lên trong tháng thì công ty có còn phải đóng bảo hiểm xã hội (BHXH) cho nhân viên đó không? Câu trả lời là không: cả công ty lẫn nhân viên đều không phải đóng BHXH tháng đó. Chỉ có hai trường hợp vẫn phải đóng: tháng đó là tháng đầu nhân viên đi làm hoặc tháng đầu đi làm lại, hoặc hai bên thỏa thuận đóng BHXH cho tháng đó. Luật số 53/2026/QH16, có hiệu lực từ 01/3/2027, sửa khoản 3 Điều 34 Luật BHXH để ghi rõ hai trường hợp này vào điều luật. Trước 01/3/2027 công ty áp dụng quy định đang có hiệu lực của Luật BHXH; từ 01/3/2027 áp dụng điều đã sửa. Luật không đổi tỷ lệ phần trăm đóng.",
+ "cap_nhat": "Có hiệu lực từ 01/3/2027. Cập nhật ngày 19/12/2026",
+ "summary": "Nghỉ ốm từ 14 ngày làm việc trong tháng thì công ty không phải đóng BHXH tháng đó, trừ tháng đầu đi làm, tháng đầu đi làm lại hoặc hai bên thỏa thuận đóng. Luật 53/2026/QH16 ghi rõ từ 01/3/2027.",
+ "hero_q": "Nghỉ ốm 14 ngày có phải đóng BHXH không?",
+ "hero_a": "Thường không đóng, trừ tháng đầu đi làm, tháng đầu đi làm lại hoặc hai bên thỏa thuận đóng.",
+ "chips": [
+  "Từ 14 ngày làm việc",
+  "Trừ tháng đầu đi làm",
+  "Hiệu lực 01/3/2027"
+ ],
+ "image_alt": "Nghỉ ốm 14 ngày có phải đóng BHXH: kế toán Hưng Phúc kiểm tra bảng lương và hồ sơ bảo hiểm của nhân viên nghỉ ốm",
+ "quick_title": "",
+ "quick": [],
+ "sections": [
+  {
+   "id": "co-dong",
+   "title": "Nghỉ ốm 14 ngày làm việc trong tháng: khi nào đóng, khi nào không?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Cách đếm: chỉ đếm những <b>ngày làm việc</b> (ngày nhân viên lẽ ra phải đi làm) mà nhân viên nghỉ để hưởng chế độ ốm đau, tính trong cùng <b>một tháng dương lịch</b>, không cộng dồn hai tháng. Đủ 14 ngày trở lên thì <b>cả công ty và nhân viên đều không phải đóng</b> BHXH tháng đó, trừ hai trường hợp ở sơ đồ dưới. Dưới 14 ngày thì công ty và nhân viên đóng bình thường.</p><p>Sơ đồ dưới đây cho kết quả theo từng tình huống, kế toán đối chiếu từ trên xuống.</p>"
+    },
+    {
+     "type": "svg_tree",
+     "alt": "Sơ đồ quyết định: nhân viên nghỉ ốm dưới 14 ngày làm việc trong tháng thì đóng BHXH bình thường; từ 14 ngày trở lên mà là tháng đầu đi làm, tháng đầu đi làm lại hoặc hai bên thỏa thuận đóng thì vẫn đóng; các trường hợp còn lại không phải đóng BHXH tháng đó",
+     "caption": "Tình huống nghỉ ốm và kết quả đóng BHXH của tháng đó.",
+     "root": "Nhân viên nghỉ việc hưởng chế độ ốm đau trong tháng",
+     "items": [
+      {
+       "when": "Nghỉ dưới 14 ngày làm việc trong tháng",
+       "then": "Đóng BHXH bình thường"
+      },
+      {
+       "when": "Nghỉ từ 14 ngày trở lên, và là tháng đầu đi làm hoặc tháng đầu đi làm lại",
+       "then": "Vẫn phải đóng BHXH tháng đó"
+      },
+      {
+       "when": "Nghỉ từ 14 ngày trở lên, hai bên thỏa thuận đóng BHXH cho tháng đó",
+       "then": "Đóng BHXH tháng đó"
+      },
+      {
+       "when": "Nghỉ từ 14 ngày trở lên, không thuộc hai trường hợp trên",
+       "then": "Không phải đóng BHXH tháng đó"
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
+      "alt": "Nghỉ ốm 14 ngày có phải đóng BHXH: kế toán Hưng Phúc rà bảng chấm công và bảng lương trước khi nộp hồ sơ bảo hiểm",
+      "w": 600,
+      "h": 523
+     },
+     "caption": "Đếm ngày nghỉ ốm theo bảng chấm công từng tháng, không đếm dồn nhiều tháng."
+    }
+   ]
+  },
+  {
+   "id": "tien",
+   "title": "Nếu phải đóng BHXH cho tháng nghỉ ốm thì hết bao nhiêu tiền?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Ví dụ giả định, chỉ để dễ hình dung: nhân viên có lương đóng bảo hiểm 15.000.000 đồng, công ty tính theo tổng tỷ lệ 31,8% đang áp dụng từ 01/02/2027 (nhân viên 10,5%, công ty 21,3%; xem bài về mức đóng BHXH 2027 ở dưới). Số tiền dưới đây là của tháng nghỉ ốm từ 14 ngày mà vẫn phải đóng.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "alt": "Ví dụ lương đóng 15 triệu đồng: nhân viên 1.575.000 đồng cộng công ty 3.195.000 đồng bằng tổng 4.770.000 đồng mỗi tháng",
+     "caption": "Lương đóng 15.000.000 đồng, tổng tỷ lệ 31,8%: tổng 4.770.000 đồng mỗi tháng.",
+     "items": [
+      {
+       "title": "Nhân viên",
+       "rows": [
+        [
+         "Tỷ lệ",
+         "10,5%"
+        ],
+        [
+         "Số tiền",
+         "1.575.000 đồng"
+        ]
+       ],
+       "op": "+"
+      },
+      {
+       "title": "Công ty",
+       "rows": [
+        [
+         "Tỷ lệ",
+         "21,3%"
+        ],
+        [
+         "Số tiền",
+         "3.195.000 đồng"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Tổng một tháng",
+       "accent": true,
+       "rows": [
+        [
+         "Tỷ lệ",
+         "31,8%"
+        ],
+        [
+         "Số tiền",
+         "4.770.000 đồng"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Tháng nghỉ ốm không thuộc diện phải đóng thì cả phần 1.575.000 đồng của nhân viên lẫn phần 3.195.000 đồng của công ty đều không phải đóng.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Mức đóng BHXH 2027: tổng 31,8% từ 01/02/2027",
+       "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"
+      },
+      {
+       "text": "Trần đóng BHXH tăng lên 50,6 triệu đồng từ 01/7/2026",
+       "href": "https://dailythuehungphuc.com/tran-dong-bhxh-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thang-dau",
+   "title": "Nhân viên mới vào làm hoặc mới đi làm lại rồi nghỉ ốm ngay thì sao?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Đây là chỗ dễ nhầm nhất về nghỉ ốm 14 ngày. <b>Tháng đầu đi làm</b> là tháng nhân viên bắt đầu làm việc theo hợp đồng mới. <b>Tháng đầu đi làm lại</b> là tháng nhân viên quay lại công ty sau một thời gian không làm việc ở công ty. Nếu trong đúng tháng đó nhân viên nghỉ ốm từ 14 ngày làm việc trở lên, công ty <b>vẫn phải đóng</b> BHXH cho tháng đó.</p><p>Ví dụ giả định: anh Nam vào làm ngày 02/3/2027, nghỉ ốm 15 ngày làm việc trong tháng 3. Tháng 3 là tháng đầu đi làm của anh Nam, nên công ty vẫn đóng BHXH tháng 3 như bình thường.</p>"
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Điều luật nói gì:",
+     "text": "Luật số 53/2026/QH16 sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội, có hiệu lực từ 01/3/2027. Khoản 11 Điều 1 sửa khoản 3 Điều 34 Luật BHXH để ghi rõ hai trường hợp phải đóng nêu trên (tháng đầu đi làm hoặc đi làm lại, và hai bên thỏa thuận đóng)."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Nộp hồ sơ BHXH chậm từ 01/03/2027: phải giải trình, gây thiệt hại thì bồi thường",
+       "href": "https://dailythuehungphuc.com/nop-ho-so-bhxh-cham-boi-thuong/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giay-to",
+   "title": "Giữ giấy tờ gì để hồ sơ BHXH không bị hỏi lại?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Lập danh sách nhân viên nghỉ ốm trong tháng"
+      },
+      {
+       "title": "Đếm số ngày làm việc nghỉ ốm từng người"
+      },
+      {
+       "title": "Kiểm tra tháng đó có phải tháng đầu đi làm không"
+      },
+      {
+       "title": "Ghi rõ thỏa thuận đóng nếu hai bên chọn đóng"
+      }
+     ],
+     "alt": "Bốn việc của kế toán: lập danh sách nhân viên nghỉ ốm trong tháng; đếm số ngày làm việc nghỉ ốm từng người; kiểm tra tháng đó có phải tháng đầu đi làm không; ghi rõ thỏa thuận đóng nếu hai bên chọn đóng",
+     "caption": "Bốn việc theo thứ tự khi lập hồ sơ BHXH hằng tháng."
+    },
+    {
+     "type": "text",
+     "html": "<p>Giữ giấy nghỉ ốm và bảng chấm công của từng tháng cùng hồ sơ bảo hiểm. Thỏa thuận cùng đóng (nếu có) nên lập thành văn bản có chữ ký của công ty và nhân viên. Khi cơ quan bảo hiểm hỏi vì sao tháng đó đóng hoặc không đóng, kế toán đưa ra giấy nghỉ ốm, bảng chấm công, ngày vào làm của nhân viên và văn bản thỏa thuận nếu có.</p>"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Nghỉ ốm bao nhiêu ngày thì công ty không phải đóng BHXH tháng đó?",
+   "a": "Từ 14 ngày làm việc trở lên trong cùng một tháng. Nghỉ dưới 14 ngày thì công ty và nhân viên đóng bình thường."
+  },
+  {
+   "q": "Nhân viên mới vào làm, nghỉ ốm 15 ngày ngay tháng đầu thì có phải đóng không?",
+   "a": "Có. Tháng đầu đi làm mà nghỉ ốm từ 14 ngày làm việc trở lên thì công ty vẫn phải đóng BHXH tháng đó."
+  },
+  {
+   "q": "Công ty và nhân viên có thể thỏa thuận cùng đóng BHXH cho tháng nghỉ ốm dài không?",
+   "a": "Được. Khi hai bên thỏa thuận đóng thì tháng đó đóng BHXH. Nên lập thỏa thuận bằng văn bản."
+  },
+  {
+   "q": "Luật 53/2026/QH16 có hiệu lực từ ngày nào?",
+   "a": "Từ 01/3/2027. Luật sửa khoản 3 Điều 34 Luật BHXH để ghi rõ hai trường hợp vẫn phải đóng, không đổi tỷ lệ phần trăm đóng."
+  }
+ ],
+ "cta": {
+  "title": "Cần soát bảng lương và hồ sơ BHXH tháng có người nghỉ ốm dài?",
+  "text": "Hưng Phúc rà bảng chấm công, tính lại tiền BHXH và lập hồ sơ kê khai, từ 900.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "nghỉ ốm 14 ngày",
+  "secondary_keywords": [
+   "nghỉ ốm từ 14 ngày làm việc",
+   "đóng BHXH tháng nghỉ ốm",
+   "Luật 53/2026/QH16",
+   "tháng đầu đi làm đóng BHXH"
+  ],
+  "title": "Nghỉ Ốm 14 Ngày Có Phải Đóng BHXH Không? Từ 01/3/2027",
+  "description": "Nghỉ ốm 14 ngày làm việc trong tháng, công ty có phải đóng BHXH không? Từ 01/3/2027 Luật 53/2026 ghi rõ hai trường hợp vẫn đóng. Gọi Hưng Phúc tư vấn.",
+  "slug": "nghi-om-14-ngay-dong-bhxh"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Luật Bảo hiểm xã hội sửa đổi 2026, số 53/2026/QH16 trên luatvietnam.vn",
+   "href": "https://luatvietnam.vn/lao-dong-tien-luong/luat-53-2026-qh16-quoc-hoi-460156-d1.html",
+   "ext": true
+  },
+  {
+   "text": "Luật sửa đổi Luật Bảo hiểm xã hội 2026 và điểm mới từ 01/3/2027 trên thuvienphapluat.vn",
+   "href": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/luat-sua-doi-luat-bao-hiem-xa-hoi-2026-va-diem-moi-tu-0132027-51491.html",
+   "ext": true
+  }
+ ]
+}
