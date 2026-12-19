@@ -70,6 +70,8 @@ Lý do: chủ nhiều lần thấy bài nào cũng cùng cấu trúc nội dung 
 6. Kiểm tra: chạy `kiem_tra_khac_biet.py` với 6 bài gần nhất; trượt thì viết lại dàn ý (không chỉ đổi chữ). Sau khi dựng, chụp màn hình bản desktop và mobile để soát chữ bị cắt, lỗi dấu, hình tràn lề trước khi gửi chủ.
 7. Trong báo cáo gửi chủ ghi rõ: kiểu bài đã chọn, vì sao khác 5 bài gần nhất.
 
+8. HÌNH ĐẠI DIỆN/MINH HỌA CỦA MỖI BÀI PHẢI LÀ HÌNH VẼ RIÊNG (chủ chốt 19/12/2026): CẤM dùng lại ảnh văn phòng/ảnh thư viện chung (dich-vu-ke-toan-tron-goi-2.jpg và tương tự) trong khối photo. Thêm mục `ve` vào spec (`kieu`: tai-lieu|truc|so-sanh, xoay vòng không trùng bài liền trước; `mau`: xanh|cam|tim|do|luc|vang, không trùng bài liền trước; `tieu_de`; `nhan` 3 ý đúng nội dung bài; `icon`; `alt` có từ khóa; `caption` riêng). Chạy `python3 tools/bai-viet/ve_hinh.py mau/x.json --out /tmp/hinh`, tải PNG bằng `dang_wordpress.py tai-tep --tep ...png`, ghi URL vào block photo (w 1200, h 630), dựng lại bài.
+
 ## 0B. VAI TRÒ KHI VIẾT BÀI CHÍNH SÁCH THUẾ, BHXH (chủ yêu cầu 11/12/2026, bắt buộc)
 Khi viết, bạn là MỘT KẾ TOÁN TRƯỞNG CHUYÊN NGHIỆP, đọc hiểu chính sách rồi giải thích lại cho chủ doanh nghiệp, kế toán viên và người không chuyên đọc một lần là nắm. Không phải người tóm tắt tin báo.
 1. ĐỌC HIỂU TRƯỚC KHI VIẾT: phải nắm chính xác văn bản đang nói về ai (đối tượng), điều gì thay đổi so với trước (mức cũ, mức mới, tăng hay giảm, bên nào đóng), từ ngày nào đến ngày nào, ngoại lệ, chuyển tiếp. Nếu chưa trả lời chắc chắn được cả các câu này (nhất là mức cũ, tăng hay giảm, bên nào đóng) thì KHÔNG viết, hỏi chủ qua Telegram. Tuyệt đối không viết kiểu trung lập để né điểm chưa chắc: bỏ mất mức cũ hoặc người đóng sẽ làm người đọc hiểu sai chiều thay đổi.

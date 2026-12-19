@@ -57,12 +57,12 @@
     {
      "type": "photo",
      "photo": {
-      "src": "https://dailythuehungphuc.com/wp-content/uploads/2021/05/dich-vu-ke-toan-tron-goi-2.jpg",
-      "alt": "Nghỉ ốm 14 ngày có phải đóng BHXH: kế toán Hưng Phúc rà bảng chấm công và bảng lương trước khi nộp hồ sơ bảo hiểm",
-      "w": 600,
-      "h": 523
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/nghi-om-14-ngay-dong-bhxh.png",
+      "alt": "Hình vẽ ba bước nghỉ ốm 14 ngày đóng BHXH: đếm ngày nghỉ ốm, từ 14 ngày làm việc, tháng đó không đóng BHXH",
+      "w": 1200,
+      "h": 630
      },
-     "caption": "Đếm ngày nghỉ ốm theo bảng chấm công từng tháng, không đếm dồn nhiều tháng."
+     "caption": "Ba bước đếm ngày nghỉ ốm trong tháng."
     }
    ]
   },
@@ -249,5 +249,22 @@
    "href": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/luat-sua-doi-luat-bao-hiem-xa-hoi-2026-va-diem-moi-tu-0132027-51491.html",
    "ext": true
   }
- ]
+ ],
+ "ve": {
+  "kieu": "truc",
+  "mau": "luc",
+  "tieu_de": "Nghỉ ốm 14 ngày: đóng hay không đóng BHXH",
+  "nhan": [
+   "Đếm ngày nghỉ ốm trong từng tháng",
+   "Từ 14 ngày làm việc trở lên",
+   "Tháng đó không đóng BHXH"
+  ],
+  "icon": [
+   "calendar",
+   "clock",
+   "shield"
+  ],
+  "alt": "Hình vẽ ba bước nghỉ ốm 14 ngày đóng BHXH: đếm ngày nghỉ ốm, từ 14 ngày làm việc, tháng đó không đóng BHXH",
+  "caption": "Ba bước đếm ngày nghỉ ốm trong tháng."
+ }
 }
