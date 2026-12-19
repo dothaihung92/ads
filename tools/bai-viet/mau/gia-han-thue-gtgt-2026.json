@@ -1,0 +1,318 @@
+{
+ "bo_cuc": "bai-bao",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "lich-va-moc-ngay",
+ "keyword": "gia hạn nộp thuế GTGT 2026",
+ "title": "Gia hạn nộp thuế GTGT 2026: hạn chót 21/12 cho tháng 6 đến 9 và 30/12 cho quý III",
+ "kicker": "Thuế giá trị gia tăng, Nghị định 245/2026/NĐ-CP",
+ "lead_kieu": "cau-hoi",
+ "lead_q": "Tiền thuế GTGT được gia hạn theo Nghị định 245/2026/NĐ-CP phải nộp chậm nhất ngày nào?",
+ "lead": "Gia hạn nộp thuế GTGT 2026 theo Nghị định 245/2026/NĐ-CP có hai mốc cần nhớ. Thuế giá trị gia tăng (GTGT) của các kỳ tháng 6, 7, 8 và 9/2026 phải nộp tiền chậm nhất vào thứ Hai, ngày 21/12/2026. Tiền thuế GTGT quý III/2026 phải nộp chậm nhất vào thứ Tư, ngày 30/12/2026. Hôm nay là thứ Bảy 19/12/2026, nên kỳ tháng 6 đến 9 chỉ còn hai ngày, kỳ quý III còn mười một ngày. Gia hạn nghĩa là được nộp tiền thuế muộn hơn, không phải được miễn thuế. Đến hạn mới mà chưa nộp thì phần chưa nộp bị tính tiền chậm nộp. Nghị định này có hiệu lực đến hết ngày 30/12/2026, nên sau ngày đó không còn mốc gia hạn nào để dựa vào.",
+ "cap_nhat": "Cập nhật ngày 19/12/2026",
+ "summary": "Tiền thuế GTGT tháng 6 đến tháng 9/2026 được gia hạn nộp chậm nhất 21/12/2026; quý III/2026 chậm nhất 30/12/2026 theo Nghị định 245/2026/NĐ-CP.",
+ "hero_q": "Gia hạn nộp thuế GTGT 2026 hạn chót ngày nào?",
+ "hero_a": "Tháng 6 đến tháng 9/2026: thứ Hai 21/12/2026. Quý III/2026: thứ Tư 30/12/2026.",
+ "chips": [
+  "21/12/2026",
+  "30/12/2026",
+  "Nghị định 245/2026"
+ ],
+ "image_alt": "Gia hạn nộp thuế GTGT 2026: hai mốc nộp tiền thuế 21/12/2026 và 30/12/2026 theo Nghị định 245/2026/NĐ-CP",
+ "quick_title": "",
+ "quick": [],
+ "sections": [
+  {
+   "id": "hai-moc",
+   "title": "Gia hạn nộp thuế GTGT 2026: hai mốc ngày kế toán phải ghi vào lịch tuần này",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p><b>Nghị định 245/2026/NĐ-CP</b> do Chính phủ ban hành ngày 27/6/2026. Nghị định cho phép nộp muộn tiền thuế GTGT, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân và một phần tiền thuê đất của năm 2026. Mỗi kỳ khai được lùi hạn nộp tiền khác nhau nên mốc cuối của từng kỳ khác nhau. Bảng dưới đây chỉ nói về tiền thuế GTGT, cho từng kỳ khai thuế (kỳ khai là khoảng thời gian một tờ khai bao trùm: một tháng hoặc một quý).</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Kỳ khai thuế GTGT",
+      "Hạn nộp tiền thuế sau gia hạn",
+      "Số ngày còn lại tính từ 19/12/2026"
+     ],
+     "rows": [
+      [
+       "Tháng 6, 7, 8 và 9/2026",
+       "Thứ Hai, 21/12/2026",
+       "Còn 2 ngày"
+      ],
+      [
+       "Quý III/2026",
+       "Thứ Tư, 30/12/2026",
+       "Còn 11 ngày"
+      ],
+      [
+       "Tháng 5/2026",
+       "20/11/2026 (hạn đã gia hạn của kỳ này)",
+       "Đã qua"
+      ],
+      [
+       "Quý II/2026",
+       "02/11/2026 (hạn đã gia hạn của kỳ này)",
+       "Đã qua"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Hai dòng cuối là hạn của các kỳ trước, đã qua. Ngày 02/11/2026 ở dòng quý II chỉ là hạn nộp tiền của kỳ đó, không phải hạn gửi giấy đề nghị gia hạn (hạn gửi giấy tình cờ cũng là 02/11/2026, xem mục sau).</p>"
+    },
+    {
+     "type": "timeline",
+     "items": [
+      {
+       "when": "Thứ Hai 21/12/2026",
+       "title": "Hạn nộp tiền thuế GTGT tháng 6 đến 9",
+       "text": "Còn 2 ngày kể từ 19/12/2026."
+      },
+      {
+       "when": "Thứ Tư 30/12/2026",
+       "title": "Hạn nộp tiền thuế GTGT quý III",
+       "text": "Cũng là ngày cuối Nghị định 245/2026/NĐ-CP còn hiệu lực."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Lưu ý một chỗ dễ nhầm: gia hạn ở đây là gia hạn <b>nộp tiền</b> thuế. Tờ khai vẫn lập và nộp theo kỳ như bình thường. Số liệu trên tờ khai cho biết công ty phải nộp bao nhiêu tiền, rồi tiền đó mới được nộp muộn theo bảng trên.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Giảm thuế GTGT 8% năm 2026: ai được giảm, giảm đến khi nào",
+       "href": "https://dailythuehungphuc.com/giam-thue-gtgt-8-nam-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doi-tuong",
+   "title": "Công ty bạn có thuộc diện được gia hạn không?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Không phải công ty nào cũng được hưởng gia hạn nộp thuế GTGT 2026. Có hai nhóm được gia hạn. Nhóm thứ nhất là doanh nghiệp, tổ chức, hộ kinh doanh, cá nhân kinh doanh có hoạt động thuộc một trong 43 nhóm ngành nêu ở Phụ lục I của Nghị định. Nhóm thứ hai là <b>doanh nghiệp nhỏ và siêu nhỏ</b>, xác định theo Luật Hỗ trợ doanh nghiệp nhỏ và vừa 2017 và Nghị định 80/2021/NĐ-CP (hai văn bản quy định thế nào là doanh nghiệp nhỏ, siêu nhỏ).</p><p>Ngoài việc thuộc nhóm, công ty còn phải <b>đã gửi giấy đề nghị gia hạn</b> cho cơ quan thuế quản lý trực tiếp. Giấy này gửi một lần cho toàn bộ số thuế muốn gia hạn, hạn gửi là <b>02/11/2026</b>. Hạn đó đã qua. Công ty nào gửi sau 02/11/2026 thì không được gia hạn theo Nghị định này.</p>"
+    },
+    {
+     "type": "svg_tree",
+     "alt": "Sơ đồ quyết định: công ty thuộc ngành Phụ lục I hoặc là doanh nghiệp nhỏ, siêu nhỏ và đã gửi giấy đề nghị trước 02/11/2026 thì nộp tiền thuế GTGT theo hạn mới 21/12 hoặc 30/12/2026; thuộc nhóm nhưng gửi giấy sau 02/11/2026 thì không được gia hạn; không thuộc hai nhóm thì nộp theo hạn thông thường",
+     "caption": "Công ty bạn rơi vào trường hợp nào? Chỉ trường hợp đầu được dùng hạn mới.",
+     "root": "Công ty có tiền thuế GTGT kỳ tháng 6 đến quý III/2026 chưa nộp",
+     "items": [
+      {
+       "when": "Thuộc ngành Phụ lục I hoặc là doanh nghiệp nhỏ, siêu nhỏ, và đã gửi giấy đề nghị đúng hạn",
+       "then": "Nộp tiền theo hạn mới: 21/12 hoặc 30/12"
+      },
+      {
+       "when": "Thuộc một trong hai nhóm nhưng gửi giấy đề nghị sau 02/11/2026",
+       "then": "Không được gia hạn theo Nghị định 245"
+      },
+      {
+       "when": "Không thuộc nhóm nào trong hai nhóm trên",
+       "then": "Nộp tiền thuế theo hạn gốc của kỳ đó (đã qua hạn)"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Cách kiểm nhanh sáng thứ Hai 21/12, trước khi chuyển tiền: mở thư mục công văn gửi cơ quan thuế, tìm bản giấy đề nghị gia hạn đã gửi trước 02/11/2026 cùng chứng từ cơ quan thuế đã nhận. Có bản đó mới yên tâm dùng hạn mới.</p>"
+    }
+   ]
+  },
+  {
+   "id": "phat",
+   "title": "Quá hạn mới mà chưa nộp thì mất bao nhiêu tiền?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Trong thời gian được gia hạn, cơ quan thuế không tính tiền chậm nộp cho số thuế được gia hạn. Quá hạn mới mà chưa nộp thì phần còn thiếu bị tính <b>tiền chậm nộp 0,03% mỗi ngày</b>, đếm cả ngày nghỉ và ngày lễ (mức áp dụng từ 01/7/2026). Con số nghe nhỏ nhưng cộng dồn từng ngày. Ví dụ giả định để thấy mức: công ty phải nộp tổng 110 triệu đồng thuế GTGT của bốn tháng 6 đến 9.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "alt": "Ví dụ giả định: thuế GTGT chưa nộp 110.000.000 đồng, mức 0,03% mỗi ngày là 33.000 đồng mỗi ngày, trễ 5 ngày thì tiền chậm nộp là 165.000 đồng",
+     "caption": "Ví dụ giả định, không phải số của khách hàng nào.",
+     "items": [
+      {
+       "title": "Thuế chưa nộp",
+       "rows": [
+        [
+         "Giả định",
+         "110.000.000 đ"
+        ],
+        [
+         "Mức mỗi ngày",
+         "0,03%"
+        ]
+       ],
+       "op": "→"
+      },
+      {
+       "title": "Mỗi ngày trễ",
+       "rows": [
+        [
+         "110.000.000 x 0,03%",
+         "33.000 đ"
+        ]
+       ],
+       "op": "→"
+      },
+      {
+       "title": "Trễ 5 ngày",
+       "accent": true,
+       "rows": [
+        [
+         "33.000 x 5",
+         "165.000 đ"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Số tiền chậm nộp nhỏ hơn nhiều so với tổng thuế, nhưng nó vẫn là chi phí không đáng có, và kế toán công ty phải giải trình với chủ doanh nghiệp. Cách tính chi tiết cho trường hợp đã quá hạn nên hỏi cơ quan thuế quản lý trực tiếp.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Mức phạt chậm nộp tiền thuế: cách tính tiền chậm nộp theo ngày",
+       "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-tien-thue/"
+      },
+      {
+       "text": "Cách hạch toán tiền phạt chậm nộp thuế",
+       "href": "https://dailythuehungphuc.com/hach-toan-tien-phat-cham-nop-thue/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ngoai-le",
+   "title": "Khoản nào không được gia hạn?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Thuế GTGT ở khâu <b>nhập khẩu</b> (thuế phải nộp khi hàng hóa nhập về qua hải quan) không nằm trong diện gia hạn. Khoản này nộp đúng quy định thông thường, không có mốc 21/12 hay 30/12. Khi lập bảng tiền thuế cần nộp, kế toán nên tách riêng thuế GTGT khâu nhập khẩu ra khỏi thuế GTGT trên tờ khai hằng tháng, quý, để không dồn nhầm vào khoản được gia hạn.</p>"
+    }
+   ]
+  },
+  {
+   "id": "viec-can-lam",
+   "title": "Ba việc kế toán làm trước hạn thứ Hai 21/12/2026",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Với đợt gia hạn nộp thuế GTGT 2026 sắp hết, kế toán làm ba việc sau.</p><ol><li><b>Lập bảng tiền thuế từng kỳ.</b> Ghi số thuế GTGT phải nộp của tháng 6, 7, 8, 9 và quý III, lấy từ tờ khai đã nộp, rồi trừ số đã nộp (nếu có).</li><li><b>Báo chủ doanh nghiệp số tiền cần có trong tài khoản.</b> Số tiền kỳ tháng 6 đến 9 phải nộp chậm nhất thứ Hai 21/12/2026, nên chuyển ngay từ đầu giờ sáng hôm đó. Số tiền quý III phải nộp chậm nhất thứ Tư 30/12/2026, nên chuyển trước một ngày làm việc để chừa chỗ cho lỗi chuyển khoản.</li><li><b>Giữ chứng từ nộp tiền cùng giấy đề nghị gia hạn</b> trong một hồ sơ, ghi rõ nộp cho kỳ nào, để khi cơ quan thuế đối chiếu thì đưa ra được ngay.</li></ol>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Quyết toán thuế TNDN năm 2026: hạn 31/3/2027 và tạm nộp đủ 80%",
+       "href": "https://dailythuehungphuc.com/quyet-toan-thue-tndn-2026/"
+      },
+      {
+       "text": "Khai thuế TNCN từ tiền lương theo quý: hạn nộp quý IV/2026 là ngày nào?",
+       "href": "https://dailythuehungphuc.com/khai-thue-tncn-theo-quy/"
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/gia-han-thue-gtgt-2026.png",
+      "alt": "Hình vẽ gia hạn nộp thuế GTGT 2026: lập bảng tiền thuế, kiểm giấy đề nghị gia hạn, nộp trước 21/12/2026",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Lập bảng, kiểm giấy đề nghị, nộp trước thứ Hai."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Thuế GTGT tháng 9/2026 được gia hạn nộp đến ngày nào?",
+   "a": "Đến thứ Hai, 21/12/2026 theo Nghị định 245/2026/NĐ-CP, với công ty thuộc diện được gia hạn và đã gửi giấy đề nghị trước 02/11/2026. Các kỳ tháng 6, 7, 8 cũng cùng hạn này."
+  },
+  {
+   "q": "Thuế GTGT quý III/2026 được gia hạn nộp đến ngày nào?",
+   "a": "Đến thứ Tư, 30/12/2026. Đây cũng là ngày cuối cùng Nghị định 245/2026/NĐ-CP còn hiệu lực."
+  },
+  {
+   "q": "Chưa gửi giấy đề nghị gia hạn trước 02/11/2026 thì còn được gia hạn không?",
+   "a": "Không. Giấy đề nghị gửi sau 02/11/2026 thì công ty không được gia hạn theo Nghị định này, và phải nộp tiền thuế theo hạn thông thường của kỳ đó."
+  },
+  {
+   "q": "Gia hạn thì tờ khai thuế GTGT có được nộp muộn không?",
+   "a": "Không. Gia hạn chỉ áp dụng cho thời hạn nộp tiền thuế. Tờ khai vẫn nộp theo kỳ như bình thường."
+  },
+  {
+   "q": "Thuế GTGT hàng nhập khẩu có được gia hạn không?",
+   "a": "Không. Thuế GTGT khâu nhập khẩu nằm ngoài diện gia hạn của Nghị định 245/2026/NĐ-CP."
+  }
+ ],
+ "cta": {
+  "title": "Cần rà lại số thuế GTGT phải nộp trước hạn 21/12 và 30/12?",
+  "text": "Hưng Phúc lập bảng tiền thuế từng kỳ, kiểm hồ sơ gia hạn và nộp tiền đúng hạn cho công ty, từ 900.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "gia hạn nộp thuế GTGT 2026",
+  "secondary_keywords": [
+   "Nghị định 245/2026/NĐ-CP",
+   "gia hạn thuế GTGT quý III",
+   "hạn nộp thuế GTGT 21/12/2026",
+   "tiền chậm nộp 0,03%"
+  ],
+  "title": "Gia Hạn Nộp Thuế GTGT 2026: Hạn Chót 21/12 Và 30/12",
+  "description": "Gia hạn nộp thuế GTGT 2026 theo Nghị định 245: tháng 6 đến 9 nộp chậm nhất 21/12/2026, quý III chậm nhất 30/12/2026. Gọi Hưng Phúc rà hồ sơ thuế.",
+  "slug": "gia-han-nop-thue-gtgt-2026"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Nghị định 245/2026/NĐ-CP: hướng dẫn chi tiết gia hạn nộp thuế và tiền thuê đất năm 2026 trên sme.misa.vn",
+   "href": "https://sme.misa.vn/348611/nghi-dinh-245-2026-nd-cp/",
+   "ext": true
+  },
+  {
+   "text": "Chính thức gia hạn thời hạn nộp thuế GTGT, thuế TNDN và tiền thuê đất trong năm 2026 trên luatvietnam.vn",
+   "href": "https://luatvietnam.vn/tin-van-ban-moi/chinh-thuc-gia-han-thoi-han-nop-thue-gtgt-thue-tndn-va-tien-thue-dat-186-109870-article.html",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "tai-lieu",
+  "mau": "cam",
+  "tieu_de": "Gia hạn thuế GTGT 2026: hạn 21/12 và 30/12",
+  "nhan": [
+   "Lập bảng tiền thuế từng kỳ",
+   "Kiểm giấy đề nghị gia hạn",
+   "Nộp trước thứ Hai 21/12"
+  ],
+  "icon": [
+   "calendar",
+   "file",
+   "coin"
+  ],
+  "alt": "Hình vẽ gia hạn nộp thuế GTGT 2026: lập bảng tiền thuế, kiểm giấy đề nghị gia hạn, nộp trước 21/12/2026",
+  "caption": "Lập bảng, kiểm giấy đề nghị, nộp trước thứ Hai."
+ }
+}
