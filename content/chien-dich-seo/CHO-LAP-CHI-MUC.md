@@ -8,18 +8,18 @@ Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình
 |---|---|---|---|---|---|
 | 2026-12-11 | https://dailythuehungphuc.com/giam-thue-gtgt-8-nam-2026/ | ✅ đã index | 2026-12-11 | 1 | 2026-12-14: URL có trên Google (đã lập chỉ mục) |
 | 2026-12-12 | https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/ | ✅ đã index | | 0 | 2026-12-14: URL có trên Google (đã lập chỉ mục) |
-| 2026-12-12 | https://dailythuehungphuc.com/luat-33-2026-qh16-thue-tndn-2027/ | 📤 đã gửi | 2026-12-14 | 1 | 2026-12-14: URL chưa có trên Google (Google không xác định được URL) |
-| 2026-12-14 | https://dailythuehungphuc.com/mien-thue-tndn-doanh-thu-1-ty/ | 📤 đã gửi | 2026-12-14 | 1 | 2026-12-14: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-12 | https://dailythuehungphuc.com/luat-33-2026-qh16-thue-tndn-2027/ | ✅ đã index | 2026-12-14 | 1 | 2026-12-21: URL có trên Google (đã lập chỉ mục) |
+| 2026-12-14 | https://dailythuehungphuc.com/mien-thue-tndn-doanh-thu-1-ty/ | ✅ đã index | 2026-12-14 | 1 | 2026-12-21: URL có trên Google (đã lập chỉ mục) |
 | 2026-12-13 | https://dailythuehungphuc.com/hoa-don-dieu-chinh-gtgt/ | ✅ đã index | | 0 | 2026-12-14: URL có trên Google (đã lập chỉ mục) |
-| 2026-12-14 | https://dailythuehungphuc.com/luong-toi-thieu-vung-2027/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-15 | https://dailythuehungphuc.com/nop-ho-so-bhxh-cham-boi-thuong/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-15 | https://dailythuehungphuc.com/giam-tru-gia-canh-2026/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-16 | https://dailythuehungphuc.com/ho-so-hoan-thue-gtgt-2026/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-17 | https://dailythuehungphuc.com/khai-thue-tncn-theo-quy/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-17 | https://dailythuehungphuc.com/quyet-toan-thue-tndn-2026/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-17 | https://dailythuehungphuc.com/hoa-don-tu-5-trieu-chuyen-khoan/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-18 | https://dailythuehungphuc.com/tran-dong-bhxh-2026/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-18 | https://dailythuehungphuc.com/ho-so-chi-phi-duoc-tru/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-19 | https://dailythuehungphuc.com/nghi-om-14-ngay-dong-bhxh/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-19 | https://dailythuehungphuc.com/gia-han-nop-thue-gtgt-2026/ | ⏳ chờ gửi | | 0 | |
-| 2026-12-21 | https://dailythuehungphuc.com/nghi-quyet-63-xoa-no-mon-bai/ | ⏳ chờ gửi | | 0 | |
+| 2026-12-14 | https://dailythuehungphuc.com/luong-toi-thieu-vung-2027/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-15 | https://dailythuehungphuc.com/nop-ho-so-bhxh-cham-boi-thuong/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-15 | https://dailythuehungphuc.com/giam-tru-gia-canh-2026/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-16 | https://dailythuehungphuc.com/ho-so-hoan-thue-gtgt-2026/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-17 | https://dailythuehungphuc.com/khai-thue-tncn-theo-quy/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-17 | https://dailythuehungphuc.com/quyet-toan-thue-tndn-2026/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-17 | https://dailythuehungphuc.com/hoa-don-tu-5-trieu-chuyen-khoan/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-18 | https://dailythuehungphuc.com/tran-dong-bhxh-2026/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-18 | https://dailythuehungphuc.com/ho-so-chi-phi-duoc-tru/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-19 | https://dailythuehungphuc.com/nghi-om-14-ngay-dong-bhxh/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-19 | https://dailythuehungphuc.com/gia-han-nop-thue-gtgt-2026/ | ⏳ chờ gửi | | 0 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-21 | https://dailythuehungphuc.com/nghi-quyet-63-xoa-no-mon-bai/ | ⏳ chờ gửi | | 0 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
