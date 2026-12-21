@@ -182,13 +182,15 @@
   },
   "renders": {
     "latest": {
-      "id": "547d8d79-bc19-4153-87d2-dd2abfa12860",
-      "completedAt": 1797856084817,
+      "id": "9acf44b7-774b-4864-8b98-3ad35b4344b2",
+      "completedAt": 1797856568319,
       "output": "/home/user/ads/content/clip-nghi-quyet-63-xoa-no/clip-nghi-quyet-63-xoa-no.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "a475a5d7-21c2-47d6-bdad-903ad003b378"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "a475a5d7-21c2-47d6-bdad-903ad003b378"
+    ]
   },
   "pendingArtifactCleanup": []
 }
