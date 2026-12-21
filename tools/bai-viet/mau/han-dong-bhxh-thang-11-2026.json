@@ -1,0 +1,289 @@
+{
+ "bo_cuc": "tap-chi",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "sai-lam-va-cach-sua",
+ "keyword": "hạn đóng BHXH tháng 11/2026",
+ "title": "Hạn đóng BHXH tháng 11/2026 là 31/12: nộp trễ bị tính 0,03% mỗi ngày",
+ "kicker": "Bảo hiểm xã hội bắt buộc, Luật BHXH 2024",
+ "lead_kieu": "thuong",
+ "lead": "Hạn đóng BHXH tháng 11/2026 là thứ Năm, ngày 31/12/2026, tức còn 10 ngày kể từ hôm nay. Bảo hiểm xã hội (BHXH) là khoản công ty và người lao động đóng hằng tháng theo bảng lương. Luật cho công ty nộp vào ngày cuối cùng của tháng kế tiếp, không phải ngày cuối của chính tháng đó như nhiều kế toán từng quen. Qua hạn, công ty phải nộp thêm 0,03% mỗi ngày trên số tiền BHXH và bảo hiểm thất nghiệp còn thiếu.",
+ "cap_nhat": "Cập nhật ngày 21/12/2026",
+ "summary": "Hạn đóng BHXH hằng tháng của công ty là ngày cuối của tháng kế tiếp: tháng 11/2026 nộp chậm nhất 31/12/2026; chậm đóng bị tính 0,03% mỗi ngày.",
+ "hero_q": "Hạn đóng BHXH tháng 11/2026 là ngày nào?",
+ "hero_a": "Thứ Năm 31/12/2026. Qua hạn, tiền chậm đóng tính 0,03% mỗi ngày.",
+ "vs": {
+  "left": {
+   "label": "Tháng 11/2026",
+   "text": "Nộp chậm nhất 31/12/2026"
+  },
+  "right": {
+   "label": "Tháng 12/2026",
+   "text": "Nộp chậm nhất 31/01/2027"
+  }
+ },
+ "chips": [
+  "Hạn 31/12/2026",
+  "Tháng kế tiếp",
+  "0,03% mỗi ngày",
+  "Luật BHXH 2024"
+ ],
+ "image_alt": "Hạn đóng BHXH tháng 11/2026: ba mốc nộp tiền bảo hiểm xã hội bắt buộc và tiền chậm đóng 0,03% mỗi ngày",
+ "quick_title": "Hiểu nhanh",
+ "quick": [],
+ "sections": [
+  {
+   "id": "han",
+   "title": "Hạn nộp BHXH của hai tháng gần nhất là ngày nào?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Thứ Năm 31/12/2026: hạn nộp BHXH tháng 11/2026"
+      },
+      {
+       "title": "Chủ nhật 31/01/2027: hạn nộp BHXH tháng 12/2026, nên nộp trước thứ Sáu 29/01"
+      },
+      {
+       "title": "Đóng 3 hoặc 6 tháng một lần: ngày cuối của tháng kế tiếp sau kỳ đóng"
+      }
+     ],
+     "alt": "Ba mốc nộp BHXH của công ty: thứ Năm 31/12/2026 cho tiền BHXH tháng 11/2026; 31/01/2027 cho tháng 12/2026, nên nộp trước thứ Sáu 29/01/2027; công ty đóng 3 tháng hoặc 6 tháng một lần nộp chậm nhất ngày cuối của tháng kế tiếp sau kỳ đóng.",
+     "caption": "Ba mốc nộp tiền BHXH mà kế toán công ty cần ghi vào lịch."
+    },
+    {
+     "type": "text",
+     "html": "<p>Luật Bảo hiểm xã hội 2024 (Luật 41/2024/QH15, có hiệu lực từ 01/7/2025) quy định công ty đóng hằng tháng thì nộp <b>chậm nhất vào ngày cuối cùng của tháng tiếp theo</b>. Vì vậy hạn đóng BHXH tháng 11/2026 là hết ngày 31/12/2026. Tiền của tháng 12 nộp đến hết tháng 01/2027.</p><p>Công ty đóng gộp ba tháng hoặc sáu tháng một lần thì hạn là ngày cuối cùng của tháng liền sau kỳ gộp đó. Ví dụ gộp tháng 10, 11, 12/2026 thì hạn là cuối tháng 01/2027. Ngày 31/01/2027 rơi vào Chủ nhật, nên cách an toàn là nộp trước <b>thứ Sáu 29/01/2027</b>.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Mức đóng BHXH 2027: tổng 31,8% từ 01/02/2027",
+       "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sai",
+   "title": "Bốn chỗ kế toán hay nhầm hạn đóng BHXH tháng 11/2026, và cách sửa",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Chỗ hay nhầm",
+      "Cách sửa"
+     ],
+     "rows": [
+      [
+       "Tưởng hạn tháng 11 là 30/11. Đó là quy tắc cũ, không còn áp dụng từ 01/7/2025; hạn đúng của tháng 11/2026 là 31/12/2026.",
+       "Ghi hạn mới vào lịch: lương tháng nào thì nộp đến ngày cuối của tháng kế tiếp."
+      ],
+      [
+       "Nhầm hạn nộp BHXH với hạn nộp thuế. Hai việc khác nhau, mỗi bên một hạn.",
+       "Lập lịch riêng cho BHXH, tách khỏi lịch nộp thuế."
+      ],
+      [
+       "Để đến ngày cuối cùng mới chốt bảng lương và làm bảng kê khai (bảng ghi ai đóng, lương bao nhiêu, nộp cho cơ quan BHXH).",
+       "Chốt lương và danh sách người tham gia sớm, ít nhất vài ngày trước hạn, để còn kịp sửa sai sót. Hãy làm ngay trong tuần này, trước 24/12."
+      ],
+      [
+       "Nghĩ nộp trễ vài ngày không sao vì số tiền nhỏ.",
+       "Mỗi ngày trễ thêm 0,03% số tiền còn thiếu; trễ càng lâu càng nhiều (xem ví dụ bên dưới)."
+      ]
+     ]
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Nộp hồ sơ BHXH chậm từ 01/03/2027: phải giải trình, gây thiệt hại thì bồi thường",
+       "href": "https://dailythuehungphuc.com/nop-ho-so-bhxh-cham-boi-thuong/"
+      },
+      {
+       "text": "Gia hạn nộp thuế GTGT 2026: hạn 21/12 và 30/12",
+       "href": "https://dailythuehungphuc.com/gia-han-nop-thue-gtgt-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tien",
+   "title": "Nếu nộp trễ 10 ngày, công ty phải trả thêm bao nhiêu tiền?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Theo Điều 40 Luật BHXH 2024, công ty chậm đóng phải đóng đủ số tiền còn thiếu và nộp thêm <b>0,03% mỗi ngày</b> tính trên số tiền BHXH và bảo hiểm thất nghiệp chậm đóng. Khoản tiền này nộp vào quỹ BHXH và quỹ bảo hiểm thất nghiệp (hai quỹ tiền để chi trả chế độ cho người lao động). Ngoài ra, hành vi chậm đóng còn có thể bị xử phạt vi phạm hành chính, và đơn vị vi phạm không được xét khen thưởng.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Tiền BHXH, BHTN chậm đóng",
+       "rows": [
+        [
+         "Giả định công ty nhỏ",
+         "200.000.000 đ"
+        ],
+        [
+         "Mức mỗi ngày",
+         "0,03%"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Mỗi ngày trễ",
+       "rows": [
+        [
+         "200 triệu x 0,03%",
+         "60.000 đ"
+        ],
+        [
+         "Trễ 10 ngày",
+         "x 10"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Tiền chậm đóng",
+       "rows": [
+        [
+         "60.000 x 10 ngày",
+         "600.000 đ"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: công ty chậm đóng 200 triệu đồng tiền BHXH và bảo hiểm thất nghiệp trong 10 ngày; mỗi ngày tính 0,03% tức 60.000 đồng; tổng tiền chậm đóng là 600.000 đồng, chưa gồm mức xử phạt hành chính nếu có.",
+     "caption": "Ví dụ giả định, không phải số của khách hàng nào. Chưa gồm mức xử phạt hành chính."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Trần đóng BHXH tăng lên 50,6 triệu đồng từ 01/7/2026",
+       "href": "https://dailythuehungphuc.com/tran-dong-bhxh-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viec",
+   "title": "Năm việc nên xong trong 10 ngày tới",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Chốt bảng lương tháng 11 và danh sách người tham gia BHXH"
+      },
+      {
+       "title": "Soát người nghỉ ốm, thai sản, nghỉ không lương trong tháng"
+      },
+      {
+       "title": "Đối chiếu số tiền phải nộp với bảng kê khai tháng 11"
+      },
+      {
+       "title": "Chuyển tiền và giữ chứng từ nộp"
+      },
+      {
+       "title": "Ghi hạn tháng 12 (31/01/2027) vào lịch, đặt nhắc ngày 25/01"
+      }
+     ],
+     "alt": "Năm việc trong 10 ngày: chốt bảng lương và danh sách tham gia BHXH tháng 11; soát người nghỉ ốm, thai sản, nghỉ không lương; đối chiếu số tiền phải nộp với bảng kê khai tháng 11; chuyển tiền và giữ chứng từ; ghi hạn tháng 12 vào lịch.",
+     "caption": "Các việc của bộ phận kế toán và nhân sự trước 31/12/2026."
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Căn cứ:",
+     "text": "Điều 34 khoản 4 (hạn đóng) và Điều 40 (xử lý chậm đóng) Luật Bảo hiểm xã hội số 41/2024/QH15, hiệu lực từ 01/7/2025. Tổng hợp từ các nguồn nêu cuối bài; xem văn bản chính thức khi áp dụng."
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/han-dong-bhxh-thang-11-2026.png",
+      "alt": "Hạn đóng BHXH tháng 11/2026: ba mốc nộp tiền bảo hiểm xã hội bắt buộc và tiền chậm đóng 0,03% mỗi ngày",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Hạn nộp BHXH tháng 11 và tháng 12 trên một trục thời gian."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Hạn đóng BHXH tháng 11/2026 là ngày nào?",
+   "a": "Chậm nhất ngày cuối cùng của tháng kế tiếp, tức thứ Năm 31/12/2026, với công ty đóng hằng tháng theo Luật BHXH 2024."
+  },
+  {
+   "q": "Công ty đóng BHXH ba tháng hoặc sáu tháng một lần thì hạn là khi nào?",
+   "a": "Chậm nhất ngày cuối cùng của tháng tiếp theo ngay sau kỳ đóng (Điều 34 khoản 4 Luật BHXH 2024)."
+  },
+  {
+   "q": "Nộp BHXH trễ bị tính bao nhiêu?",
+   "a": "Công ty phải nộp đủ số tiền còn thiếu và thêm 0,03% mỗi ngày trên số tiền BHXH, bảo hiểm thất nghiệp chậm đóng (Điều 40 Luật BHXH 2024). Chậm đóng còn có thể bị xử phạt hành chính."
+  },
+  {
+   "q": "Hạn đóng BHXH cũ khác hạn mới thế nào?",
+   "a": "Trước 01/7/2025 công ty nộp chậm nhất vào ngày cuối của chính tháng đó. Từ 01/7/2025, hạn lùi sang ngày cuối của tháng kế tiếp."
+  }
+ ],
+ "cta": {
+  "title": "Cần người lo hạn nộp BHXH và báo cáo thuế cho công ty?",
+  "text": "Hưng Phúc lập lịch nộp, kê khai và nhắc hạn cho công ty, từ 900.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "hạn đóng BHXH tháng 11/2026",
+  "secondary_keywords": [
+   "hạn nộp BHXH hằng tháng",
+   "tiền chậm đóng BHXH 0,03%",
+   "Luật BHXH 2024",
+   "đóng BHXH doanh nghiệp"
+  ],
+  "title": "Hạn Đóng BHXH Tháng 11/2026: 31/12, Trễ Tính 0,03%/Ngày",
+  "description": "Hạn đóng BHXH tháng 11/2026 là 31/12/2026, nộp trễ bị tính 0,03% mỗi ngày. Bốn chỗ kế toán hay nhầm và cách sửa. Gọi Hưng Phúc tư vấn miễn phí.",
+  "slug": "han-dong-bhxh-thang-11-2026"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Toàn văn Luật Bảo hiểm xã hội số 41/2024/QH15 trên xaydungchinhsach.chinhphu.vn",
+   "href": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-so-41-2024-qh15-bao-hiem-xa-hoi-119240723163650489.htm",
+   "ext": true
+  }
+ ],
+ "lead_q": "",
+ "ve": {
+  "kieu": "truc",
+  "mau": "cam",
+  "tieu_de": "Hạn đóng BHXH tháng 11/2026: 31/12",
+  "nhan": [
+   "Lương tháng 11/2026",
+   "Nộp trước 31/12/2026",
+   "Trễ: 0,03% mỗi ngày"
+  ],
+  "icon": [
+   "calendar",
+   "coin",
+   "shield"
+  ],
+  "alt": "Hạn đóng BHXH tháng 11/2026: ba mốc nộp tiền bảo hiểm xã hội bắt buộc và tiền chậm đóng 0,03% mỗi ngày",
+  "caption": "Hạn nộp BHXH tháng 11 và tiền chậm đóng."
+ }
+}
