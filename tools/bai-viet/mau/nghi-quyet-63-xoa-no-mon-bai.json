@@ -1,0 +1,316 @@
+{
+ "bo_cuc": "lo-trinh",
+ "thu_tu": "hscfl",
+ "kieu_bai": "quy-trinh-tung-buoc",
+ "keyword": "Nghị quyết 63/2026/QH16",
+ "title": "Nghị quyết 63: công ty ngừng hoạt động hoặc bỏ địa chỉ, chưa đóng mã số thuế, được xóa nợ môn bài và tiền chậm nộp",
+ "kicker": "Thuế, Nghị quyết của Quốc hội ngày 21/11/2026",
+ "lead_kieu": "cau-hoi",
+ "lead_q": "Công ty đã ngừng kinh doanh nhưng chưa đóng mã số thuế thì được xóa những khoản nợ nào?",
+ "lead": "Nghị quyết 63/2026/QH16 xóa hai nhóm nợ, và đây là tin giảm nợ, không phải tăng. Thứ nhất, nợ lệ phí môn bài và tiền chậm nộp của lệ phí môn bài được xóa tự động, công ty không phải làm hồ sơ xin xóa. Thứ hai, tiền chậm nộp của các khoản thuế khác cũng được xóa, với điều kiện công ty đã nộp đủ thuế nợ gốc (và tiền phạt nếu có) và đã nộp hồ sơ hợp lệ để chấm dứt hoặc khôi phục mã số thuế. Tiền thuế nợ gốc của các loại thuế khác và tiền phạt thì không được xóa, công ty vẫn phải nộp (riêng lệ phí môn bài thì xóa cả khoản nợ lẫn tiền chậm nộp). Quốc hội thông qua nghị quyết này ngày 21/11/2026.",
+ "cap_nhat": "Cập nhật ngày 21/12/2026",
+ "summary": "Nghị quyết 63/2026/QH16 (hiệu lực 21/11/2026 đến hết 30/6/2028) xóa nợ lệ phí môn bài, và xóa tiền chậm nộp khi đủ điều kiện, cho công ty ngừng hoạt động chưa đóng mã số thuế tính đến hết 23/10/2026; nợ thuế gốc và tiền phạt vẫn phải nộp.",
+ "hero_q": "Công ty ngừng hoạt động chưa đóng mã số thuế được xóa nợ gì?",
+ "hero_a": "Xóa nợ môn bài và tiền chậm nộp. Thuế nợ gốc và tiền phạt vẫn phải nộp.",
+ "chips": [
+  "Hiệu lực đến 30/6/2028",
+  "Mốc 23/10/2026",
+  "Nợ môn bài xóa tự động",
+  "Thuế gốc vẫn phải nộp"
+ ],
+ "image_alt": "Nghị quyết 63/2026/QH16: xóa nợ lệ phí môn bài và tiền chậm nộp cho công ty ngừng hoạt động chưa đóng mã số thuế",
+ "quick_title": "Hiểu nhanh",
+ "quick": [],
+ "sections": [
+  {
+   "id": "b1",
+   "title": "Bước 1: Công ty bạn có thuộc diện của Nghị quyết 63/2026/QH16 không?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_tree",
+     "root": "Công ty có nợ thuế và mã số thuế đang ở tình trạng nào, tính đến hết 23/10/2026?",
+     "items": [
+      {
+       "when": "Đã ngừng hoạt động nhưng chưa làm xong thủ tục chấm dứt mã số thuế",
+       "then": "Thuộc diện của Nghị quyết 63"
+      },
+      {
+       "when": "Không còn hoạt động tại địa chỉ đã đăng ký",
+       "then": "Thuộc diện của Nghị quyết 63"
+      },
+      {
+       "when": "Vẫn hoạt động bình thường tại địa chỉ đã đăng ký",
+       "then": "Không thuộc diện, nợ thuế vẫn xử lý như cũ"
+      }
+     ],
+     "alt": "Sơ đồ quyết định: công ty đã ngừng hoạt động nhưng chưa chấm dứt mã số thuế, hoặc không còn hoạt động tại địa chỉ đăng ký, tính đến hết 23/10/2026 thì thuộc diện Nghị quyết 63; công ty còn hoạt động bình thường thì không thuộc diện.",
+     "caption": "Hai tình trạng thuộc diện của Nghị quyết 63, tính đến hết 23/10/2026."
+    },
+    {
+     "type": "text",
+     "html": "<p>Nghị quyết chỉ dành cho người nộp thuế thuộc một trong hai tình trạng, tính <b>đến hết ngày 23/10/2026</b>: (1) đã ngừng hoạt động nhưng <b>chưa làm xong thủ tục chấm dứt hiệu lực mã số thuế</b> (nói đơn giản là chưa \"đóng\" mã số thuế với cơ quan thuế; \"khôi phục\" là làm cho mã số thuế hoạt động lại, \"chấm dứt\" là đóng hẳn, đây là hai thủ tục khác nhau); hoặc (2) <b>không còn hoạt động tại địa chỉ đã đăng ký</b>. Trong hệ thống của cơ quan thuế, hai tình trạng này được ghi là trạng thái 03 và 06. Công ty ngừng hoạt động sau mốc 23/10/2026 thì không thuộc diện theo mốc này.</p><p>Muốn biết công ty mình đang ở trạng thái nào, kế toán đăng nhập tài khoản thuế điện tử của công ty hoặc hỏi cơ quan thuế quản lý. Công ty còn hoạt động bình thường thì không thuộc diện này.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Tạm ngưng kinh doanh: thủ tục và lưu ý",
+       "href": "https://dailythuehungphuc.com/tam-ngung-hoat-dong/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "title": "Bước 2: Nợ lệ phí môn bài được xóa như thế nào?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Lệ phí môn bài là khoản lệ phí mà doanh nghiệp nộp hằng năm. Với công ty thuộc diện ở Bước 1, <b>nợ lệ phí môn bài và tiền chậm nộp của lệ phí môn bài được xóa</b>. Công ty chưa từng khai, nộp lệ phí này thì không phải khai, không phải nộp và không bị tính tiền chậm nộp.</p><p>Điểm đáng chú ý là <b>công ty không phải làm hồ sơ xin xóa nợ môn bài</b>. Cơ quan thuế tự rà soát trên dữ liệu của mình, công khai kết quả trên trang thông tin điện tử và gửi thông tin vào tài khoản thuế điện tử của công ty (nếu có). Chỉ xóa phần chưa nộp vào ngân sách nhà nước (quỹ tiền của nhà nước) tại thời điểm cơ quan thuế xóa.</p>"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "title": "Bước 3: Muốn xóa tiền chậm nộp của các khoản thuế khác thì phải làm gì trước?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Nộp đủ tiền thuế nợ gốc và tiền phạt vi phạm hành chính (nếu có)"
+      },
+      {
+       "title": "Nộp hồ sơ hợp lệ đề nghị khôi phục hoặc chấm dứt hiệu lực mã số thuế"
+      },
+      {
+       "title": "Điều kiện: không rơi vào ba trường hợp bị loại trừ (xem Bước 4)"
+      }
+     ],
+     "alt": "Để được xóa tiền chậm nộp, hai việc công ty phải làm và một điều kiện: nộp đủ tiền thuế nợ gốc và tiền phạt; nộp hồ sơ hợp lệ khôi phục hoặc chấm dứt mã số thuế; không thuộc ba trường hợp loại trừ; sau đó cơ quan thuế tự xóa, công ty không làm hồ sơ xin xóa.",
+     "caption": "Thứ tự các việc để được xóa tiền chậm nộp theo Nghị quyết 63."
+    },
+    {
+     "type": "text",
+     "html": "<p>Tiền chậm nộp là khoản tiền phải trả thêm vì nộp thuế trễ hạn. Nghị quyết xóa khoản này nếu công ty đạt <b>cả hai việc và điều kiện</b> ở hình trên. Khi đạt đủ, cơ quan thuế tự xóa (trừ trường hợp đang bị thanh tra, kiểm tra, điều tra, truy tố hoặc xét xử, nêu ở Bước 4), công ty không phải làm hồ sơ xin xóa. Việc xóa chỉ áp dụng cho phần tiền chậm nộp mà công ty chưa nộp vào ngân sách nhà nước ở thời điểm cơ quan thuế xóa. Mốc cần nhớ: Nghị quyết áp dụng đến hết 30/6/2028. Cách an toàn là nộp đủ nợ gốc và nộp hồ sơ hợp lệ trước ngày đó, tức còn khoảng 18 tháng kể từ ngày 21/12/2026.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Mức phạt chậm nộp tờ khai thuế mới nhất",
+       "href": "https://dailythuehungphuc.com/muc-phat-cham-nop-to-khai-thue/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "title": "Bước 4: Ba trường hợp không được xóa tiền chậm nộp là gì, và khi nào phải chờ?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Ngoài ba trường hợp loại trừ trong bảng dưới đây còn một trường hợp tạm hoãn, chờ xét: công ty đang bị thanh tra, kiểm tra, điều tra, truy tố hoặc xét xử thì cơ quan thuế chưa xét xóa tiền chậm nộp cho đến khi cơ quan có thẩm quyền có kết luận. Nếu sau này phát hiện công ty thuộc diện bị loại trừ, cơ quan thuế phải xem xét lại và tính lại, thu lại khoản tiền chậm nộp đã xóa.</p><p>Ngoại lệ của dòng thứ ba trong bảng: công ty chỉ bán hoặc thanh lý tài sản còn lại để kết thúc hoạt động và đã kê khai, nộp đủ thuế của việc đó thì vẫn được xét xóa.</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Trường hợp bị loại trừ",
+      "Hiểu nôm na"
+     ],
+     "rows": [
+      [
+       "Có hành vi trốn thuế, gian lận thuế, hoặc dùng hóa đơn, chứng từ không hợp pháp",
+       "Công ty có hành vi trốn thuế, gian lận thuế hoặc dùng hóa đơn không hợp pháp thì không được xóa tiền chậm nộp."
+      ],
+      [
+       "Là chi nhánh hoặc văn phòng đại diện đã ngừng hoạt động nhưng chưa chấm dứt mã số thuế (hoặc không còn ở địa chỉ đăng ký), trong khi doanh nghiệp chủ quản vẫn hoạt động hoặc đang tạm ngừng có thời hạn",
+       "Chi nhánh bị bỏ rơi trong khi công ty mẹ còn sống thì không thuộc diện xóa."
+      ],
+      [
+       "Phát sinh hoạt động kinh doanh hoặc nghĩa vụ thuế trong lúc đã bỏ địa chỉ hoặc ngừng hoạt động mà chưa chấm dứt mã số thuế.",
+       "Công ty đã \"ngừng\" trên giấy nhưng vẫn làm ăn thì không được xóa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "title": "Bước 5: Tính thử: công ty giả định được xóa bao nhiêu tiền?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Ví dụ giả định, không phải số của khách hàng nào: một công ty ngừng hoạt động, chưa đóng mã số thuế, thuộc diện của nghị quyết và không rơi vào trường hợp loại trừ, đang nợ thuế nợ gốc 40 triệu đồng và tiền chậm nộp của khoản thuế đó 12 triệu đồng, cộng nợ lệ phí môn bài 3 triệu đồng và tiền chậm nộp môn bài 1 triệu đồng. Để được xóa tiền chậm nộp, công ty phải tự nộp 40 triệu thuế nợ gốc và nộp hồ sơ hợp lệ chấm dứt mã số thuế (giả sử không có tiền phạt). Sau đó 16 triệu được xóa, nên tổng số tiền công ty thực sự bỏ ra là 40 triệu thay vì 56 triệu.</p>"
+    },
+    {
+     "type": "svg_beforeafter",
+     "alt": "Tổng số tiền công ty giả định phải bỏ ra giảm từ 56 triệu đồng xuống 40 triệu đồng nhờ được xóa 16 triệu đồng",
+     "caption": "Tổng số tiền công ty giả định phải bỏ ra (triệu đồng): nếu không có nghị quyết và khi được xóa.",
+     "before": {
+      "label": "Không có nghị quyết",
+      "value": 56,
+      "show": "56 triệu"
+     },
+     "after": {
+      "label": "Được xóa",
+      "value": 40,
+      "show": "40 triệu"
+     },
+     "delta": "Giảm 16 triệu"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Tổng nợ nếu không có nghị quyết (giả định)",
+       "rows": [
+        [
+         "Thuế nợ gốc",
+         "40 triệu"
+        ],
+        [
+         "Tiền chậm nộp thuế",
+         "12 triệu"
+        ],
+        [
+         "Lệ phí môn bài",
+         "3 triệu"
+        ],
+        [
+         "Chậm nộp môn bài",
+         "1 triệu"
+        ]
+       ],
+       "op": "-"
+      },
+      {
+       "title": "Được xóa",
+       "rows": [
+        [
+         "Tiền chậm nộp thuế",
+         "12 triệu"
+        ],
+        [
+         "Lệ phí môn bài",
+         "3 triệu"
+        ],
+        [
+         "Chậm nộp môn bài",
+         "1 triệu"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Công ty thực nộp (thuế nợ gốc)",
+       "rows": [
+        [
+         "Thuế nợ gốc",
+         "40 triệu"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: công ty đang nợ thuế gốc 40 triệu đồng, tiền chậm nộp 12 triệu, lệ phí môn bài 3 triệu, chậm nộp môn bài 1 triệu, tổng 56 triệu đồng; được xóa 16 triệu gồm 12 triệu, 3 triệu và 1 triệu; công ty vẫn phải tự nộp 40 triệu đồng thuế nợ gốc.",
+     "caption": "Ví dụ giả định, không phải số của khách hàng nào: tổng nợ 56 triệu, được xóa 16 triệu, công ty vẫn phải nộp 40 triệu thuế nợ gốc."
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Văn bản gốc là",
+     "text": "Nghị quyết số 63/2026/QH16 của Quốc hội ngày 21/11/2026 về chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp (Điều 1, 3, 4). Tổng hợp từ các nguồn nêu cuối bài; xem văn bản chính thức khi áp dụng."
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/nghi-quyet-63-xoa-no-mon-bai.png",
+      "alt": "Nghị quyết 63/2026/QH16: xóa nợ lệ phí môn bài và tiền chậm nộp cho công ty ngừng hoạt động chưa đóng mã số thuế",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Mốc cần nhớ của công ty ngừng hoạt động: 30/6/2028."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Nghị quyết 63/2026/QH16 xóa những khoản nợ nào?",
+   "a": "Hai nhóm nợ: (1) lệ phí môn bài và tiền chậm nộp lệ phí môn bài; (2) tiền chậm nộp của các khoản thuế khác khi đủ điều kiện. Tiền thuế nợ gốc và tiền phạt không được xóa."
+  },
+  {
+   "q": "Công ty có phải làm hồ sơ xin xóa nợ môn bài không?",
+   "a": "Không. Cơ quan thuế tự rà soát trên dữ liệu, công khai kết quả trên trang thông tin điện tử và gửi thông tin vào tài khoản thuế điện tử của công ty (nếu có)."
+  },
+  {
+   "q": "Điều kiện để được xóa tiền chậm nộp của các khoản thuế khác là gì?",
+   "a": "Đã nộp đủ tiền thuế nợ gốc và tiền phạt vi phạm hành chính (nếu có), đã nộp hồ sơ hợp lệ khôi phục hoặc chấm dứt hiệu lực mã số thuế, và không thuộc ba trường hợp loại trừ. Công ty đang bị thanh tra, kiểm tra, điều tra, truy tố hoặc xét xử thì chờ có kết luận."
+  },
+  {
+   "q": "Nghị quyết 63 có hiệu lực đến khi nào?",
+   "a": "Từ 21/11/2026 đến hết 30/6/2028. Công ty được xét theo tình trạng mã số thuế tính đến hết 23/10/2026; đến hết 30/6/2028 là thời hạn áp dụng của nghị quyết."
+  }
+ ],
+ "cta": {
+  "title": "Công ty đã ngừng hoạt động và còn nợ thuế, mã số thuế chưa đóng?",
+  "text": "Hưng Phúc rà soát tình trạng mã số thuế, nợ thuế và hồ sơ còn thiếu cho công ty, từ 900.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "Nghị quyết 63/2026/QH16",
+  "secondary_keywords": [
+   "xóa nợ lệ phí môn bài",
+   "xóa tiền chậm nộp",
+   "chấm dứt mã số thuế",
+   "công ty ngừng hoạt động nợ thuế"
+  ],
+  "title": "Nghị Quyết 63/2026/QH16: Xóa Nợ Môn Bài, Tiền Chậm Nộp",
+  "description": "Nghị quyết 63/2026/QH16 xóa nợ lệ phí môn bài, tiền chậm nộp cho công ty ngừng hoạt động chưa đóng mã số thuế. Gọi Hưng Phúc tư vấn miễn phí.",
+  "slug": "nghi-quyet-63-xoa-no-mon-bai"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Các dịch vụ thành lập công ty, doanh nghiệp",
+   "href": "https://dailythuehungphuc.com/cac-dich-vu-thanh-lap-cong-ty/"
+  },
+  {
+   "text": "Nghị quyết 63/2026/QH16 trên Cổng thông tin xây dựng chính sách (chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-63-2026-qh16-ve-chinh-sach-dac-thu-xu-ly-no-le-phi-mon-bai-va-tien-cham-nop-de-thao-go-kho-khan-cho-nguoi-nop-thue-119261204160628781.htm",
+   "ext": true
+  },
+  {
+   "text": "Nghị quyết của Quốc hội về xử lý nợ lệ phí môn bài và tiền chậm nộp (Báo Chính phủ)",
+   "href": "https://baochinhphu.vn/nghi-quyet-cua-quoc-hoi-ve-chinh-sach-dac-thu-xu-ly-no-le-phi-mon-bai-va-tien-cham-nop-de-thao-go-kho-khan-cho-nguoi-nop-thue-102261204175626234.htm",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "tai-lieu",
+  "mau": "tim",
+  "tieu_de": "Nghị quyết 63: xóa nợ môn bài",
+  "nhan": [
+   "Xóa nợ môn bài",
+   "Xóa tiền chậm nộp",
+   "Thuế gốc vẫn nộp"
+  ],
+  "icon": [
+   "file",
+   "coin",
+   "shield"
+  ],
+  "alt": "Nghị quyết 63/2026/QH16: xóa nợ lệ phí môn bài và tiền chậm nộp cho công ty ngừng hoạt động chưa đóng mã số thuế",
+  "caption": "Mốc cần nhớ của công ty ngừng hoạt động: 30/6/2028."
+ }
+}
