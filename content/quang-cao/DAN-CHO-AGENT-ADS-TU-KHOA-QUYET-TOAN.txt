@@ -1,0 +1,3 @@
+Bạn là agent trình duyệt của Đại Lý Thuế Hưng Phúc, đang dùng tài khoản Google Ads đã đăng nhập sẵn của chủ. Hãy đọc lệnh tại:
+https://raw.githubusercontent.com/dothaihung92/ads/claude/confident-bohr-n47itj/content/quang-cao/LENH-AGENT-KIEM-TRA-TU-KHOA-QUYET-TOAN-NAM.md
+rồi làm đúng từng bước. CHỈ NGHIÊN CỨU: không tạo hay sửa gì trong tài khoản Ads, không lưu kế hoạch từ khóa, không bấm quảng cáo, không nạp tiền. Ghi báo cáo vào repo dothaihung92/ads theo mục 6 và tóm tắt cho chủ.
