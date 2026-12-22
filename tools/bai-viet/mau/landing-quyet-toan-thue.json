@@ -1,0 +1,293 @@
+{
+ "template": "cam-nang",
+ "hero_h1": true,
+ "sticky": false,
+ "keyword": "dịch vụ quyết toán thuế",
+ "lead": "Dịch vụ quyết toán thuế cuối năm cho công ty tại TP.HCM: Hưng Phúc lập báo cáo tài chính và tờ khai quyết toán, nộp đúng hạn 31/3/2027, tư vấn miễn phí, báo giá trong ngày.",
+ "kicker": "Đại Lý Thuế Hưng Phúc · TP.HCM",
+ "title": "Dịch vụ quyết toán thuế cuối năm cho công ty tại TP.HCM",
+ "summary": "Giao hồ sơ quyết toán thuế TNDN năm 2026 cho Hưng Phúc. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra trước khi nộp, báo giá trong ngày.",
+ "chips": [
+  "Hạn nộp 31/3/2027",
+  "Báo giá trong ngày",
+  "Tư vấn miễn phí",
+  "Bảo mật số liệu"
+ ],
+ "hero_stats": [
+  {
+   "big": "31/3/2027",
+   "small": "Hạn nộp quyết toán thuế TNDN năm 2026 (năm dương lịch)"
+  },
+  {
+   "big": "1 + 1",
+   "small": "Một kế toán phụ trách, một quản lý kiểm tra"
+  },
+  {
+   "big": "Trong ngày",
+   "small": "Báo giá sau khi nhận thông tin"
+  }
+ ],
+ "hero_steps": [
+  "Nhắn Zalo hoặc gọi",
+  "Nhận báo giá",
+  "Bàn giao sổ sách",
+  "Hưng Phúc lập và nộp"
+ ],
+ "illustration": "report",
+ "image_alt": "Dịch vụ quyết toán thuế cuối năm tại TP.HCM: hồ sơ báo cáo tài chính và tờ khai quyết toán do Đại Lý Thuế Hưng Phúc lập",
+ "quick_title": "Dịch vụ quyết toán thuế: 4 điều cần biết",
+ "note": "Thông tin cập nhật ngày 23/12/2026. Giá cụ thể báo theo số liệu và hồ sơ thực tế của công ty.",
+ "quick": [
+  {
+   "q": "Hạn nộp là khi nào?",
+   "a": "Công ty có năm tài chính từ 01/01 đến 31/12 nộp hồ sơ quyết toán thuế TNDN năm 2026 chậm nhất thứ Tư, ngày 31/3/2027, cùng ngày nộp số thuế còn thiếu."
+  },
+  {
+   "q": "Hồ sơ gồm những gì?",
+   "a": "Tờ khai quyết toán thuế 03/TNDN, báo cáo tài chính năm và các phụ lục đi kèm."
+  },
+  {
+   "q": "Ai phụ trách hồ sơ của tôi?",
+   "a": "Một kế toán phụ trách và một quản lý kiểm tra hồ sơ trước khi nộp cho cơ quan thuế."
+  },
+  {
+   "q": "Làm sai thì sao?",
+   "a": "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế. Bạn nên hỏi rõ điều khoản khi trao đổi."
+  }
+ ],
+ "sections": [
+  {
+   "id": "moc",
+   "eyebrow": "Mốc thời gian",
+   "title": "Mùa quyết toán thuế 2026: bốn mốc cần nhớ",
+   "intro": "Công ty có năm tài chính từ 01/01 đến 31/12 nên đi theo thứ tự này để không dồn việc về tháng 3.",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "icon": "calendar",
+       "title": "Cuối tháng 12/2026: chốt sổ",
+       "text": "Soát chứng từ, hóa đơn và các khoản chi cả năm."
+      },
+      {
+       "icon": "coin",
+       "title": "Tháng 01/2027: tạm nộp quý 4",
+       "text": "Tổng bốn lần tạm nộp phải đạt ít nhất 80% số thuế thật. Nên nộp trước thứ Sáu 29/01/2027 cho chắc."
+      },
+      {
+       "icon": "book",
+       "title": "Tháng 02 đến 03: lập hồ sơ",
+       "text": "Lập báo cáo tài chính năm và tờ khai quyết toán 03/TNDN."
+      },
+      {
+       "icon": "send",
+       "title": "Trước thứ Tư 31/3/2027: nộp",
+       "text": "Nộp hồ sơ và số thuế còn thiếu qua cổng thuế điện tử."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lam-gi",
+   "eyebrow": "Phạm vi công việc",
+   "title": "Hưng Phúc làm gì trong dịch vụ quyết toán thuế?",
+   "intro": "Bạn bàn giao sổ sách và chứng từ, phần còn lại do kế toán phụ trách và quản lý của Hưng Phúc thực hiện.",
+   "blocks": [
+    {
+     "type": "cards",
+     "min": 250,
+     "items": [
+      {
+       "icon": "book",
+       "title": "Rà soát sổ sách, chứng từ",
+       "text": "Soát cả năm và báo phần còn thiếu để bạn bổ sung kịp hạn."
+      },
+      {
+       "icon": "file",
+       "title": "Đối chiếu số liệu",
+       "text": "So doanh thu, chi phí và hóa đơn giữa sổ sách với các tờ khai đã nộp."
+      },
+      {
+       "icon": "alert",
+       "title": "Soát chi phí dễ bị loại",
+       "text": "Ví dụ khoản trả tiền mặt từ 5 triệu đồng, chứng từ thiếu hồ sơ."
+      },
+      {
+       "icon": "bank",
+       "title": "Lập báo cáo tài chính năm",
+       "text": "Lập báo cáo tài chính và các phụ lục đi kèm hồ sơ quyết toán."
+      },
+      {
+       "icon": "send",
+       "title": "Lập tờ khai, nộp đúng hạn",
+       "text": "Lập tờ khai quyết toán TNDN và nộp qua mạng, gửi lại chứng từ nộp cho bạn."
+      },
+      {
+       "icon": "users",
+       "title": "Một kế toán và một quản lý",
+       "text": "Quản lý kiểm tra hồ sơ kỹ trước khi nộp cho cơ quan thuế."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phu-hop",
+   "eyebrow": "Phù hợp với ai",
+   "title": "Khi nào nên giao quyết toán thuế cho Hưng Phúc?",
+   "intro": "Giao sớm từ tháng 12 hoặc tháng 01 thì còn thời gian bổ sung chứng từ.",
+   "blocks": [
+    {
+     "type": "cards",
+     "min": 240,
+     "items": [
+      {
+       "icon": "store",
+       "title": "Công ty mới thành lập",
+       "text": "Chưa có kế toán, sổ sách chưa ai rà lần nào."
+      },
+      {
+       "icon": "user",
+       "title": "Công ty mới đổi kế toán",
+       "text": "Cần người rà lại sổ sách kỳ trước trước khi lập hồ sơ."
+      },
+      {
+       "icon": "percent",
+       "title": "Số liệu chưa khớp",
+       "text": "Tờ khai GTGT, TNDN và sổ sách còn lệch nhau."
+      },
+      {
+       "icon": "globe",
+       "title": "Công ty có vốn nước ngoài",
+       "text": "Dịch vụ kế toán cho công ty FDI từ 3.000.000đ/quý."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "so-sanh",
+   "eyebrow": "So sánh",
+   "title": "Tự làm hay thuê dịch vụ quyết toán thuế?",
+   "intro": "Công ty có kế toán rành thuế và sổ sách gọn thì tự làm được. Các trường hợp còn lại thuê dịch vụ thường nhẹ đầu hơn.",
+   "blocks": [
+    {
+     "type": "two",
+     "left": {
+      "title": "Kế toán nội bộ tự làm",
+      "items": [
+       "Phải tự dọn sổ sách nếu còn thiếu",
+       "Công ty tự chịu nếu sai",
+       "Chi phí là lương và thời gian nhân sự"
+      ]
+     },
+     "right": {
+      "title": "Thuê Hưng Phúc",
+      "items": [
+       "Được rà soát và báo phần thiếu trước hạn",
+       "Hưng Phúc chịu trách nhiệm nếu làm sai dẫn đến phạt thuế",
+       "Báo giá trước, báo giá trong ngày"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Về giá:",
+     "text": "Dịch vụ kế toán trọn gói từ 900.000đ/quý đã gồm kê khai thuế và quyết toán năm. Công ty chưa dùng dịch vụ kế toán thì nhắn Zalo hoặc gọi để được báo giá riêng cho phần quyết toán, báo giá trong ngày, tư vấn miễn phí."
+    },
+    {
+     "type": "text",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:12px;margin-top:18px\"><a class=\"h4-btn h4-btn-amber\" href=\"tel:0986883137\" style=\"background:#F5A400;color:#1A1200\">Gọi 098.688.3137</a><a class=\"h4-btn\" href=\"https://zalo.me/0986883137\" target=\"_blank\" rel=\"noopener\" style=\"background:#0068FF;color:#fff;border:2px solid #0068FF\">Nhắn Zalo nhận báo giá</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "quy-trinh",
+   "eyebrow": "Cách làm việc",
+   "title": "Bắt đầu trong 4 bước",
+   "intro": "Bạn chỉ cần liên hệ và gửi hồ sơ.",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "icon": "user",
+       "title": "Nhắn Zalo hoặc gọi",
+       "text": "Cho biết lĩnh vực và tình trạng sổ sách hiện tại."
+      },
+      {
+       "icon": "coin",
+       "title": "Nhận báo giá trong ngày",
+       "text": "Hưng Phúc báo giá cụ thể, tư vấn miễn phí."
+      },
+      {
+       "icon": "file",
+       "title": "Bàn giao sổ sách, chứng từ",
+       "text": "Gửi hóa đơn, chứng từ và thông tin cần thiết. Số liệu được bảo mật."
+      },
+      {
+       "icon": "send",
+       "title": "Hưng Phúc lập và nộp hồ sơ",
+       "text": "Quản lý kiểm tra kỹ trước khi nộp cho cơ quan thuế."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Nhận báo giá dịch vụ quyết toán thuế trong ngày",
+  "text": "Nhắn Zalo hoặc gọi Hưng Phúc. Tư vấn miễn phí, báo giá theo hồ sơ thực tế của công ty bạn."
+ },
+ "faq": [
+  {
+   "q": "Hạn nộp hồ sơ quyết toán thuế TNDN năm 2026 là ngày nào?",
+   "a": "Công ty có năm tài chính từ 01/01 đến 31/12 nộp chậm nhất thứ Tư, ngày 31/3/2027. Số thuế còn thiếu cũng nộp chậm nhất ngày đó."
+  },
+  {
+   "q": "Dịch vụ quyết toán thuế của Hưng Phúc gồm những việc gì?",
+   "a": "Rà soát sổ sách và chứng từ, đối chiếu số liệu với tờ khai đã nộp, lập báo cáo tài chính năm và tờ khai quyết toán TNDN, nộp hồ sơ đúng hạn."
+  },
+  {
+   "q": "Giá dịch vụ quyết toán thuế là bao nhiêu?",
+   "a": "Dịch vụ kế toán trọn gói từ 900.000đ/quý đã gồm kê khai thuế và quyết toán năm. Công ty chưa dùng dịch vụ kế toán nhắn Zalo hoặc gọi 098.688.3137 để được báo giá phần quyết toán trong ngày."
+  },
+  {
+   "q": "Có ai kiểm tra lại hồ sơ trước khi nộp không?",
+   "a": "Có. Mỗi hồ sơ có một kế toán phụ trách và một quản lý kiểm tra trước khi nộp cho cơ quan thuế."
+  },
+  {
+   "q": "Hưng Phúc có nhận quyết toán thuế cho công ty có vốn nước ngoài không?",
+   "a": "Có. Dịch vụ kế toán cho công ty có vốn đầu tư nước ngoài (FDI) từ 3.000.000đ/quý. Gọi hoặc nhắn Zalo để được tư vấn và báo giá."
+  }
+ ],
+ "conclusion": "Giao hồ sơ quyết toán thuế cho Hưng Phúc: 1 kế toán phụ trách, 1 quản lý kiểm tra, hạn nộp 31/3/2027, báo giá trong ngày, tư vấn miễn phí. Nhắn Zalo hoặc gọi 098.688.3137.",
+ "seo": {
+  "focus_keyword": "dịch vụ quyết toán thuế",
+  "secondary_keywords": [
+   "quyết toán thuế cuối năm",
+   "báo cáo tài chính cuối năm",
+   "dịch vụ quyết toán thuế tphcm"
+  ],
+  "title": "Dịch Vụ Quyết Toán Thuế Cuối Năm TPHCM | Hưng Phúc",
+  "description": "Dịch vụ quyết toán thuế cuối năm tại TPHCM: lập báo cáo tài chính, tờ khai 03/TNDN, nộp đúng hạn 31/3/2027. 1 kế toán + 1 quản lý. Báo giá trong ngày.",
+  "slug": "dich-vu-quyet-toan-thue-tphcm-moi"
+ },
+ "links": [
+  {
+   "text": "Quyết toán thuế cuối năm: tự làm hay thuê dịch vụ?",
+   "href": "https://dailythuehungphuc.com/quyet-toan-thue-cuoi-nam-tu-lam-hay-thue/"
+  },
+  {
+   "text": "Quyết toán thuế TNDN năm 2026: hạn 31/3/2027",
+   "href": "https://dailythuehungphuc.com/quyet-toan-thue-tndn-2026/"
+  },
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  }
+ ]
+}
