@@ -23,3 +23,4 @@ Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình
 | 2026-12-19 | https://dailythuehungphuc.com/nghi-om-14-ngay-dong-bhxh/ | 📤 đã gửi | 2026-12-21 | 1 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
 | 2026-12-19 | https://dailythuehungphuc.com/gia-han-nop-thue-gtgt-2026/ | ⏳ chờ gửi | | 0 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
 | 2026-12-21 | https://dailythuehungphuc.com/nghi-quyet-63-xoa-no-mon-bai/ | ⏳ chờ gửi | | 0 | 2026-12-21: URL chưa có trên Google (Google không xác định được URL) |
+| 2026-12-22 | https://dailythuehungphuc.com/nghi-dinh-441-tien-mat/ | ⏳ chờ gửi | | 0 | |
