@@ -80,11 +80,11 @@ Xem thêm bài viết: Lập hóa đơn sai thì điều chỉnh, thay thế th�
 
 Từ nay đến 31/12, rà lại ba nhóm chứng từ
 
- [Hình: ] Phiếu giao hàng: lô nào đã giao mà chưa có hóa đơn?
+- Phiếu giao hàng: lô nào đã giao mà chưa có hóa đơn?
 
- [Hình: ] Sao kê ngân hàng: khoản nào là thu trước tiền dịch vụ?
+- Sao kê ngân hàng: khoản nào là thu trước tiền dịch vụ?
 
- [Hình: ] Hợp đồng dịch vụ: khoản nào ghi rõ là đặt cọc?
+- Hợp đồng dịch vụ: khoản nào ghi rõ là đặt cọc?
 
 Với ví dụ của Minh An, sổ việc cuối năm gọn lại như sau: xuất hóa đơn phí bảo trì ngay ngày thu 21/12, xuất hóa đơn lô máy đúng ngày giao 30/12, còn khoản cọc thì giữ hợp đồng ghi rõ là đặt cọc. Công ty bạn nếu đã lỡ có giao dịch chưa xuất đúng ngày thì nên liệt kê số lượng và ngày phát sinh, rồi hỏi người phụ trách thuế trước khi tự xử lý.
 
