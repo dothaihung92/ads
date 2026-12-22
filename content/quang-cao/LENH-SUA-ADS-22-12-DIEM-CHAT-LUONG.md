@@ -1,7 +1,7 @@
 # LỆNH SỬA GOOGLE ADS 22/12/2026: NÂNG ĐIỂM CHẤT LƯỢNG (gộp thành 1 đợt, bản cập nhật 22/12)
 
 ## Giới hạn (bắt buộc)
-Chỉ làm đúng 5 việc dưới đây (MỘT ĐỢT SỬA DUY NHẤT; sau đợt này KHÔNG sửa gì thêm trong 14 ngày, theo chỉ đạo chủ để không ảnh hưởng quảng cáo), mỗi việc xong thì chụp lại trạng thái trước/sau. KHÔNG tạm dừng quảng cáo nào, KHÔNG tạm dừng từ khóa nào, KHÔNG đụng ngân sách, giá thầu, kiểu khớp, từ khóa phủ định, chuyển đổi, không áp dụng đề xuất Google, không nạp tiền, không bấm vào quảng cáo. Không sửa việc khác dù thấy lỗi: ghi vào báo cáo mục "Phát hiện thêm".
+Chỉ làm đúng 5 việc dưới đây (MỘT ĐỢT SỬA DUY NHẤT; sau đợt này KHÔNG sửa gì thêm trong 14 ngày, theo chỉ đạo chủ để không ảnh hưởng quảng cáo), mỗi việc xong thì chụp lại trạng thái trước/sau. KHÔNG tạm dừng quảng cáo nào, KHÔNG tạm dừng từ khóa nào, KHÔNG đụng ngân sách, giá thầu, kiểu khớp, chuyển đổi, từ khóa phủ định NGOÀI danh sách ở Việc 4, không áp dụng đề xuất Google, không nạp tiền, không bấm vào quảng cáo. Không sửa việc khác dù thấy lỗi: ghi vào báo cáo mục "Phát hiện thêm".
 Chỉ dùng sự thật chủ đã xác nhận: kế toán trọn gói từ 900.000đ/quý; báo giá trong ngày; tư vấn miễn phí; 1 kế toán + 1 quản lý. Không ghim tiêu đề. Mỗi tiêu đề tối đa 30 ký tự.
 
 ## Việc 1: nhóm "Bảng giá kế toán trọn gói - New" (chiến dịch 2.Bảng giá dịch vụ kế toán), RSA hiện có 15 tiêu đề (đã đầy)
