@@ -1,7 +1,7 @@
 # LỆNH SỬA GOOGLE ADS 22/12/2026: NÂNG ĐIỂM CHẤT LƯỢNG (gộp thành 1 đợt, bản cập nhật 22/12)
 
 ## Giới hạn (bắt buộc)
-Chỉ làm đúng 4 việc dưới đây (MỘT ĐỢT SỬA DUY NHẤT; sau đợt này KHÔNG sửa gì thêm trong 14 ngày, theo chỉ đạo chủ để không ảnh hưởng quảng cáo), mỗi việc xong thì chụp lại trạng thái trước/sau. KHÔNG tạm dừng quảng cáo nào, KHÔNG tạm dừng từ khóa nào (chủ bỏ qua mục 1 và 5), KHÔNG đụng ngân sách, giá thầu, kiểu khớp, từ khóa phủ định, chuyển đổi, không áp dụng đề xuất Google, không nạp tiền, không bấm vào quảng cáo. Không sửa việc khác dù thấy lỗi: ghi vào báo cáo mục "Phát hiện thêm".
+Chỉ làm đúng 5 việc dưới đây (MỘT ĐỢT SỬA DUY NHẤT; sau đợt này KHÔNG sửa gì thêm trong 14 ngày, theo chỉ đạo chủ để không ảnh hưởng quảng cáo), mỗi việc xong thì chụp lại trạng thái trước/sau. KHÔNG tạm dừng quảng cáo nào, KHÔNG tạm dừng từ khóa nào, KHÔNG đụng ngân sách, giá thầu, kiểu khớp, từ khóa phủ định, chuyển đổi, không áp dụng đề xuất Google, không nạp tiền, không bấm vào quảng cáo. Không sửa việc khác dù thấy lỗi: ghi vào báo cáo mục "Phát hiện thêm".
 Chỉ dùng sự thật chủ đã xác nhận: kế toán trọn gói từ 900.000đ/quý; báo giá trong ngày; tư vấn miễn phí; 1 kế toán + 1 quản lý. Không ghim tiêu đề. Mỗi tiêu đề tối đa 30 ký tự.
 
 ## Việc 1: nhóm "Bảng giá kế toán trọn gói - New" (chiến dịch 2.Bảng giá dịch vụ kế toán), RSA hiện có 15 tiêu đề (đã đầy)
@@ -18,6 +18,14 @@ Tạo thêm 1 RSA mới (quảng cáo thứ hai) trong nhóm, URL cuối giữ n
 ## Việc 4: thêm từ khóa phủ định khớp cụm từ (để giảm hiển thị không ra nhấp, kéo CTR dự kiến lên)
 Thêm vào cấp chiến dịch, ở chiến dịch có các cụm này hiển thị (xem báo cáo 22/12; nếu cụm hiển thị ở nhiều chiến dịch thì thêm ở từng chiến dịch đó): "kế toán việt mỹ", "thuế tri thức việt", "kế toán an phát", "thuế vlc", "kế toán khánh linh", "kế toán lạc việt", "kế toán atp", "thuế minh phương", "kế toán thiên ưng", "kế toán huế chiaki", "vinatpt", "thời hạn nộp hồ sơ".
 TRƯỚC KHI thêm: so từng cụm với toàn bộ từ khóa đang bật (kể cả kiểu khớp rộng/cụm); cụm nào có thể chặn từ khóa của chủ thì KHÔNG thêm và ghi lý do. Không thêm "kế toán now", "an phú", hay từ chung đơn lẻ.
+
+## Việc 5: gỡ nội dung SAI SỰ THẬT khỏi 2 RSA cũ (chủ đồng ý xử lý quảng cáo cũ, 22/12/2026). KHÔNG tạm dừng quảng cáo, chỉ gỡ nội dung
+Tìm 2 RSA cũ theo nội dung (có thể nằm trong nhóm "Báo cáo thuế"/"Dịch vụ báo cáo thuế - New" của chiến dịch 4 và nhóm "Bảng giá kế toán trọn gói"/"Dịch vụ kế toán trọn gói" của chiến dịch 2). Mỗi RSA chỉ sửa MỘT lần:
+- Gỡ các TIÊU ĐỀ: "Cam kết Giá Rẻ Nhất Thị Trường"; "【Giá chỉ từ 500k/tháng】" (mọi RSA có tiêu đề này); "Kế Toán Trọn Gói Giá Rẻ"; "Phí Làm Báo Cáo Thuế Giá Rẻ"; mọi tiêu đề có "2022" hoặc "Giá Rẻ" hoặc "Rẻ Nhất" hoặc "24/24" hoặc "500k" trong 2 RSA này.
+- Thay MÔ TẢ có "Hỗ trợ tư vấn 24/24" (và mô tả nào có "500k", "Giá Rẻ", "Rẻ Nhất") bằng: "Tư vấn miễn phí, báo giá trong ngày. Nhắn Zalo để được Hưng Phúc hỗ trợ." (không ghi số điện thoại vào mô tả). Nếu RSA còn dưới 2 mô tả sau khi gỡ thì thêm mô tả: "Dịch vụ kế toán trọn gói từ 900.000đ/quý, 1 kế toán phụ trách và 1 quản lý kiểm tra."
+- Sau khi gỡ, RSA phải còn ít nhất 5 tiêu đề và 2 mô tả; nếu không đủ thì DỪNG, không sửa, báo chủ.
+- KHÔNG đụng các nội dung sau (chờ chủ xác nhận riêng): "Phí Từ 5.000.000đ/Tháng" (kế toán trưởng), "Thanh Toán 3 Đợt 30/40/30" và "60-90 ngày làm việc" (hoàn thuế). Ghi lại các nội dung này trong báo cáo mục "Phát hiện thêm".
+- Ghi lại trạng thái duyệt sau khi sửa và độ mạnh quảng cáo trước/sau.
 
 ## Báo cáo
 Lưu `content/quang-cao/bao-cao/2026-12-22-thuc-thi-diem-chat-luong.md` (ghi rõ ngày giờ đợt sửa, để chủ tính mốc 14 ngày không sửa) gồm: mỗi việc (URL/tiêu đề trước và sau, giờ làm, trạng thái duyệt của quảng cáo), mục "Phát hiện thêm" (không làm), mục "Việc không làm được và lý do". Commit chỉ thư mục `content/quang-cao/bao-cao/`, đẩy nhánh `claude/confident-bohr-n47itj`, không tạo pull request. Không ghi mật khẩu hay mã tài khoản vào repo. Trả lời chủ trong chat 8 dòng.
