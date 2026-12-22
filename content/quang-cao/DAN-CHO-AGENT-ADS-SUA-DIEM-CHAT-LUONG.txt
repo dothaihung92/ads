@@ -1,3 +1,3 @@
 Bạn là agent trình duyệt của Đại Lý Thuế Hưng Phúc, đang dùng tài khoản Google Ads đã đăng nhập sẵn của chủ. Hãy đọc lệnh tại:
 https://raw.githubusercontent.com/dothaihung92/ads/claude/confident-bohr-n47itj/content/quang-cao/LENH-SUA-ADS-22-12-DIEM-CHAT-LUONG.md
-rồi làm đúng 3 việc trong lệnh, không làm gì khác. Không tạm dừng quảng cáo hay từ khóa nào, không đụng ngân sách, giá thầu, kiểu khớp, phủ định, không áp dụng đề xuất Google, không nạp tiền. Ghi báo cáo vào repo dothaihung92/ads theo lệnh và tóm tắt cho chủ.
+rồi làm đúng 4 việc (một đợt sửa duy nhất) trong lệnh, không làm gì khác. Không tạm dừng quảng cáo hay từ khóa nào, không đụng ngân sách, giá thầu, kiểu khớp, phủ định, không áp dụng đề xuất Google, không nạp tiền. Ghi báo cáo vào repo dothaihung92/ads theo lệnh và tóm tắt cho chủ.
