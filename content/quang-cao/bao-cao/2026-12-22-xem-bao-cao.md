@@ -30,10 +30,11 @@ Bảng trên đọc khoảng 18:00. Số mới nhất đã xem (khoảng 18:15):
 - RSA tạo/sửa ngày 15/12, hôm nay: Trọn gói (Rất tốt) 0 hiển thị; Uy tín (Tốt) 0 hiển thị; Hoàn thuế VAT (Tốt) 8 hiển thị, 0 nhấp; nhóm Báo cáo thuế 3 RSA có 2 đến 3 hiển thị mỗi cái, 0 nhấp.
 - Thành phần: 1 hình ảnh ở chiến dịch 2 bị từ chối (lớp phủ văn bản hoặc đồ họa).
 
-### Từ khóa (50 từ khóa trong bộ lọc "Đang bật")
-- 37 đủ điều kiện; 5 thuộc nhóm tạm dừng.
+### Từ khóa (85 từ khóa trong bộ lọc "Đang bật")
+*Đính chính tối 22/12: bản đầu ghi 50 từ khóa vì chỉ đọc trang đầu của bảng.*
+- 70 đủ điều kiện; 5 thuộc nhóm tạm dừng.
 - 1 hạn chế: "hoàn thuế gtgt xuất khẩu" (hiếm khi xuất hiện, điểm chất lượng 2/10).
-- 7 "Lượng tìm kiếm thấp": "báo giá dịch vụ hoàn thuế gtgt", "tư vấn hoàn thuế gtgt", "dịch vụ làm hoàn thuế gtgt", "công ty làm hoàn thuế gtgt", [dịch vụ kê khai thuế tphcm], [dịch vụ kê khai thuế cho doanh nghiệp], [bảng giá kế toán trọn gói].
+- 9 "Lượng tìm kiếm thấp": "báo giá dịch vụ hoàn thuế gtgt", "tư vấn hoàn thuế gtgt", "dịch vụ làm hoàn thuế gtgt", "công ty làm hoàn thuế gtgt", [dịch vụ kê khai thuế tphcm], [dịch vụ kê khai thuế cho doanh nghiệp], [bảng giá kế toán trọn gói], [phí dịch vụ kế toán trưởng], "thuê kế toán trưởng tphcm".
 - Không có từ khóa đang xét duyệt hoặc bị từ chối.
 
 ### Đề xuất đang hiện (không bấm)
