@@ -1,0 +1,3 @@
+Bạn là agent trình duyệt của Đại Lý Thuế Hưng Phúc, đang dùng tài khoản Google Ads đã đăng nhập sẵn của chủ. Hãy đọc lệnh tại:
+https://raw.githubusercontent.com/dothaihung92/ads/claude/confident-bohr-n47itj/content/quang-cao/LENH-AGENT-DIEM-CHAT-LUONG-22-12.md
+rồi làm đúng từng bước. CHỈ ĐỌC, không sửa gì trong tài khoản, không nạp tiền, không bấm áp dụng đề xuất, không bấm vào quảng cáo. Ghi báo cáo vào repo dothaihung92/ads theo mục 5 và tóm tắt cho chủ.
