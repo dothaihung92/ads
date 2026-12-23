@@ -53,6 +53,9 @@ def svg_block(t, b):
         if b.get("delta"):
             pw = max(130, int(len(str(b["delta"])) * 9.6 + 34)); g += '<g><rect x="%d" y="14" width="%d" height="34" rx="17" style="fill:var(--a2)"/><text x="280" y="37" text-anchor="middle" style="fill:#fff;font-size:15px;font-weight:800">%s</text></g>' % (280 - pw // 2, pw, _esc(b["delta"]))
         return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
+    CSS = '<style>.hpd{display:block}.hpm{display:none}@media(max-width:640px){.hpd{display:none}.hpm{display:block}}</style>'
+    def two(gd, Wd, Hd, gm, Wm, Hm):
+        return '<figure style="margin:16px 0 0">%s<svg class="hpd" viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx"><title>%s</title>%s</svg><svg class="hpm" viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx"><title>%s</title>%s</svg>%s</figure>' % (CSS, Wd, Hd, alt, Wd, alt, gd, Wm, Hm, alt, Wm, alt, gm, cap)
     if t == "svg_steps":
         it = b["items"]; n = len(it); W = 720; step = (W - 200) / max(1, n - 1) if n > 1 else 0; g = '<line x1="100" y1="46" x2="%d" y2="46" style="stroke:var(--ln);stroke-width:4;stroke-dasharray:8 6"/>' % (W - 100); H = 150
         for i, x in enumerate(it):
@@ -60,10 +63,14 @@ def svg_block(t, b):
             g += '<circle cx="%.1f" cy="46" r="26" style="fill:var(--a)"/><text x="%.1f" y="54" text-anchor="middle" style="fill:#fff;font-size:22px;font-weight:800">%d</text>' % (cx, cx, i + 1)
             lines = _wrap(x["title"], max(10, int(min(step, 200) / 8.5))) [:3]
             for k, ln in enumerate(lines): g += '<text x="%.1f" y="%d" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-weight:700">%s</text>' % (cx, 96 + k * 18, _esc(ln))
-        return '<figure style="margin:16px 0 0"><svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx;display:block"><title>%s</title>%s</svg>%s</figure>' % (W, H, alt, W, alt, g, cap)
-    CSS = '<style>.hpd{display:block}.hpm{display:none}@media(max-width:640px){.hpd{display:none}.hpm{display:block}}</style>'
-    def two(gd, Wd, Hd, gm, Wm, Hm):
-        return '<figure style="margin:16px 0 0">%s<svg class="hpd" viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx"><title>%s</title>%s</svg><svg class="hpm" viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s" style="max-width:%dpx"><title>%s</title>%s</svg>%s</figure>' % (CSS, Wd, Hd, alt, Wd, alt, gd, Wm, Hm, alt, Wm, alt, gm, cap)
+        gm = ""; y = 8; tops = []
+        for i, x in enumerate(it):
+            lines = _wrap(x["title"], 30)[:4]; h = max(52, 20 * len(lines) + 16); tops.append((y, h, lines)); y += h + 14
+        if n > 1: gm += '<line x1="30" y1="%d" x2="30" y2="%d" style="stroke:var(--ln);stroke-width:4;stroke-dasharray:8 6"/>' % (tops[0][0] + 26, tops[-1][0] + 26)
+        for i, (y0, h, lines) in enumerate(tops):
+            gm += '<circle cx="30" cy="%d" r="22" style="fill:var(--a)"/><text x="30" y="%d" text-anchor="middle" style="fill:#fff;font-size:19px;font-weight:800">%d</text>' % (y0 + 26, y0 + 33, i + 1)
+            for k, ln in enumerate(lines): gm += '<text x="66" y="%d" style="fill:var(--ink);font-size:16px;font-weight:700">%s</text>' % (y0 + 31 + k * 20 - (10 if len(lines) > 1 else 0), _esc(ln))
+        return two(g, W, H, gm, 360, y)
     cols = ["var(--a)", "var(--a2)", "var(--dk)"]
     if t == "svg_tree":
         W = 720; n = len(b["items"]); gap = 14; cw = (W - gap * (n - 1)) / n; H = 330
