@@ -27,7 +27,7 @@ Với mỗi từ khóa QS ≤ 5, xác định thành phần "Dưới mức trung
 - Mức liên quan thấp: tách nhóm theo chủ đề, tiêu đề đúng từ khóa của nhóm.
 - Trải nghiệm trang đích thấp: đối chiếu trang đích với từ khóa; đề xuất trang đích khác sát hơn nếu có (không tự đổi).
 - Từ khóa sai ý định hoặc quá hiếm tìm (hạn chế, "lượng tìm kiếm thấp", ví dụ "hoàn thuế gtgt xuất khẩu" QS 2/10): đề xuất tạm dừng hoặc gộp, không cố nâng điểm.
-Chỉ dùng sự thật chủ đã xác nhận khi đề xuất nội dung quảng cáo: kế toán trọn gói từ 900.000đ/quý; FDI từ 3.000.000đ/quý; hoàn thuế từ 10.000.000đ/hồ sơ; 1 kế toán phụ trách và 1 quản lý kiểm tra; báo giá trong ngày; tư vấn miễn phí; chịu trách nhiệm nếu làm sai dẫn đến phạt thuế; bảo mật số liệu; hotline/Zalo 098.688.3137. Không thêm điều khác.
+Chỉ dùng sự thật chủ đã xác nhận (danh sách mới nhất ở content/THONG-TIN-DA-XAC-NHAN.md) khi đề xuất nội dung quảng cáo: kế toán trọn gói từ 900.000đ/quý; FDI từ 3.000.000đ/quý; hoàn thuế từ 10.000.000đ/hồ sơ; 1 kế toán phụ trách và 1 quản lý kiểm tra; báo giá trong ngày; tư vấn miễn phí; chịu trách nhiệm nếu làm sai dẫn đến phạt thuế; bảo mật số liệu; hotline/Zalo 098.688.3137. Không thêm điều khác.
 Không đề xuất thêm từ khóa mới, không đề xuất tăng giá thầu hay ngân sách.
 
 ## 5. Ghi báo cáo
