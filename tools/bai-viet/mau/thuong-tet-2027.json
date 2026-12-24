@@ -1,0 +1,440 @@
+{
+ "bo_cuc": "bai-bao",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "sai-lam-va-cach-sua",
+ "keyword": "thưởng Tết 2027",
+ "title": "Thưởng Tết 2027: công ty hay sai ở đâu khi tính thuế và chi tiền?",
+ "kicker": "Thuế thu nhập cá nhân, bảo hiểm xã hội, chi phí công ty",
+ "lead_kieu": "cau-hoi",
+ "lead_q": "Chi thưởng Tết 2027, công ty phải trừ thuế và đóng bảo hiểm thế nào?",
+ "lead": "Thưởng Tết 2027 bằng tiền là thu nhập phải tính thuế thu nhập cá nhân: công ty cộng tiền thưởng vào lương của tháng trả, rồi giữ lại phần thuế và chỉ chuyển cho nhân viên số còn lại (gọi là khấu trừ thuế). Không phải ai nhận thưởng cũng mất thuế, vì mỗi người được trừ một số khoản trước khi tính. Thưởng theo kết quả kinh doanh, mức hoàn thành công việc thì cả công ty lẫn người lao động đều không đóng bảo hiểm xã hội trên khoản đó. Muốn khoản thưởng được tính là chi phí khi tính thuế thu nhập doanh nghiệp (thuế trên lãi của công ty), điều kiện và mức thưởng phải ghi sẵn trong hợp đồng hoặc quy chế.",
+ "cap_nhat": "Cập nhật ngày 24/12/2026",
+ "summary": "Thưởng Tết 2027: cách trừ thuế thu nhập cá nhân, có đóng bảo hiểm xã hội không, và điều kiện để tiền thưởng được tính vào chi phí công ty.",
+ "hero_q": "",
+ "hero_a": "",
+ "chips": [],
+ "image_alt": "Thưởng Tết 2027: thuế thu nhập cá nhân, bảo hiểm xã hội và chi phí công ty",
+ "quick_title": "",
+ "quick": [],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Lỗi 1: trả thưởng mà không trừ thuế, vì nghĩ tiền Tết là quà",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p><b>Sửa:</b> cộng tiền thưởng vào lương của tháng bạn trả tiền, rồi tính thuế một lần trên tổng đó. Không tách thưởng ra tính riêng. Thuế tính theo lúc trả tiền: trả trong tháng 01/2027 thì thuộc thuế tháng 01/2027, trả đến hết ngày 31/12/2026 thì thuộc năm 2026.</p><p>Trước khi tính thuế, mỗi người được trừ (theo mức đang áp dụng): tiền bảo hiểm bắt buộc họ đóng, 15,5 triệu đồng mỗi tháng cho bản thân và 6,2 triệu đồng mỗi tháng cho mỗi người phụ thuộc (ví dụ con nhỏ đã đăng ký). Phần còn lại gọi là <b>thu nhập tính thuế</b>, được đánh thuế theo từng bậc, phần ở bậc nào chịu thuế suất (tỷ lệ thuế) của bậc đó:</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phần thu nhập tính thuế trong tháng",
+      "Thuế suất của phần đó"
+     ],
+     "rows": [
+      [
+       "Đến 10 triệu đồng",
+       "5%"
+      ],
+      [
+       "Trên 10 đến 30 triệu đồng",
+       "10%"
+      ],
+      [
+       "Trên 30 đến 60 triệu đồng",
+       "20%"
+      ],
+      [
+       "Trên 60 đến 100 triệu đồng",
+       "30%"
+      ],
+      [
+       "Trên 100 triệu đồng",
+       "35%"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Ví dụ giả định.</b> Chị Hoa làm theo hợp đồng một năm, lương 20 triệu đồng, có 1 con đã đăng ký giảm trừ. Bảo hiểm chị đóng là 10,5% lương, tức 2,1 triệu đồng. Công ty trả thêm thưởng Tết 20 triệu đồng cùng lương tháng 01/2027.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Lương và thưởng",
+       "rows": [
+        [
+         "Lương",
+         "20 triệu"
+        ],
+        [
+         "Thưởng Tết",
+         "20 triệu"
+        ],
+        [
+         "Cộng",
+         "40 triệu"
+        ]
+       ],
+       "op": "−"
+      },
+      {
+       "title": "Được trừ",
+       "rows": [
+        [
+         "Bảo hiểm",
+         "2,1 triệu"
+        ],
+        [
+         "Bản thân",
+         "15,5 triệu"
+        ],
+        [
+         "1 con",
+         "6,2 triệu"
+        ],
+        [
+         "Cộng",
+         "23,8 triệu"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Tính thuế",
+       "rows": [
+        [
+         "Thu nhập",
+         "16,2 triệu"
+        ],
+        [
+         "Thuế",
+         "1,12 triệu"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: lương 20 triệu cộng thưởng Tết 20 triệu là 40 triệu, trừ 23,8 triệu gồm bảo hiểm 2,1 triệu, bản thân 15,5 triệu, một con 6,2 triệu, còn 16,2 triệu thu nhập tính thuế, thuế 1,12 triệu đồng.",
+     "caption": "Thuế 1,12 triệu đồng = 10 triệu đầu × 5% (0,5 triệu) + 6,2 triệu còn lại × 10% (0,62 triệu)."
+    },
+    {
+     "type": "text",
+     "html": "<p>Tháng không có thưởng, các khoản được trừ (23,8 triệu) lớn hơn lương (20 triệu) nên chị Hoa không phải nộp thuế. Tháng có thưởng, chị bị trừ 1,12 triệu đồng và thực nhận phần thưởng tương đương 18,88 triệu đồng.</p><p>Số trừ trong tháng là tạm tính. Cuối năm, thuế được tính lại theo thu nhập cả năm khi quyết toán; nộp thừa thì được bù trừ hoặc hoàn.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Giảm trừ gia cảnh: 15,5 triệu và 6,2 triệu",
+       "href": "https://dailythuehungphuc.com/giam-tru-gia-canh-2026/"
+      },
+      {
+       "text": "Khai thuế thu nhập cá nhân theo quý",
+       "href": "https://dailythuehungphuc.com/khai-thue-tncn-theo-quy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Lỗi 2: tính chung một cách cho người làm ngắn hạn và người đã nghỉ",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p><b>Sửa:</b> trước khi lập bảng thưởng, chia danh sách theo loại hợp đồng. Bảng thuế theo bậc ở trên chỉ dùng cho người cư trú (thường là người sống và làm việc tại Việt Nam) có hợp đồng lao động từ 3 tháng trở lên. Với người không ký hợp đồng, hợp đồng dưới 3 tháng hoặc đã nghỉ việc: mỗi lần chi từ 5 triệu đồng trở lên thì khấu trừ 10%; dưới 5 triệu đồng thì chỉ khấu trừ khi họ yêu cầu. Có một trường hợp được tạm chưa trừ, nêu ở cuối mục này.</p>"
+    },
+    {
+     "type": "svg_tree",
+     "root": "Người nhận thưởng",
+     "items": [
+      {
+       "when": "Hợp đồng từ 3 tháng trở lên",
+       "then": "Thuế theo từng bậc"
+      },
+      {
+       "when": "Ngắn hạn hoặc đã nghỉ, mỗi lần từ 5 triệu",
+       "then": "Trừ 10%"
+      },
+      {
+       "when": "Ngắn hạn hoặc đã nghỉ, mỗi lần dưới 5 triệu",
+       "then": "Chỉ trừ 10% khi họ yêu cầu"
+      }
+     ],
+     "alt": "Sơ đồ khấu trừ thuế tiền thưởng: hợp đồng từ 3 tháng trở lên tính theo từng bậc; không hợp đồng, dưới 3 tháng hoặc đã nghỉ việc, chi từ 5 triệu mỗi lần thì trừ 10%; dưới 5 triệu chỉ trừ khi người nhận yêu cầu.",
+     "caption": "Áp dụng cho cá nhân cư trú."
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Thưởng thời vụ",
+       "rows": [
+        [
+         "Hợp đồng",
+         "2 tháng"
+        ],
+        [
+         "Thưởng",
+         "6 triệu"
+        ]
+       ],
+       "op": "−"
+      },
+      {
+       "title": "Trừ 10%",
+       "rows": [
+        [
+         "Thuế",
+         "600.000đ"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Thực nhận",
+       "rows": [
+        [
+         "Còn lại",
+         "5,4 triệu"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: nhân viên thời vụ hợp đồng 2 tháng được thưởng 6 triệu đồng, trừ thuế 10% là 600.000 đồng, thực nhận 5,4 triệu đồng.",
+     "caption": "Ví dụ giả định khi người nhận không làm bản cam kết."
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Trường hợp được tạm chưa trừ:</b> bạn đó chỉ có thu nhập thuộc loại bị trừ 10%, và ước tính cả năm, sau khi trừ giảm trừ gia cảnh, chưa đến mức nộp thuế. Bạn đó gửi công ty bản cam kết theo mẫu của cơ quan thuế thì công ty trả đủ 6 triệu đồng. Cuối năm công ty vẫn phải lập danh sách những người này gửi cơ quan thuế.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Lỗi 3: đóng bảo hiểm trên tiền thưởng, hoặc đổi lương thành “thưởng”",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Tiền lương dùng để đóng bảo hiểm xã hội gồm lương theo công việc, phụ cấp lương và các khoản bổ sung trả đều đặn. Khoản lên xuống theo năng suất, chất lượng công việc không nằm trong đó. Vì vậy thưởng Tết trả theo kết quả kinh doanh và mức hoàn thành công việc không tính đóng, cả phần công ty lẫn phần người lao động.</p><p><b>Sửa:</b> đừng cộng thưởng Tết vào mức lương đóng bảo hiểm. Chiều ngược lại cũng cần tránh: một khoản tiền cố định, ghi trong hợp đồng, trả đều mỗi kỳ lương thì dù đặt tên là “thưởng” vẫn có thể bị tính đóng.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Trần lương đóng bảo hiểm xã hội từ 01/7/2026",
+       "href": "https://dailythuehungphuc.com/tran-dong-bhxh-2026/"
+      },
+      {
+       "text": "Mức đóng bảo hiểm xã hội 2027",
+       "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Lỗi 4: quyết định thưởng có, nhưng quy chế không ghi điều kiện và mức",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Đây là lỗi dễ mất tiền nhất. Tiền thưởng không ghi cụ thể <b>điều kiện được hưởng và mức được hưởng</b> thì không được trừ khi tính thuế thu nhập doanh nghiệp (thuế trên lãi của công ty). Chỉ cần ghi tại một trong các giấy tờ sau (công ty nhỏ thường dùng quy chế thưởng do giám đốc ký): hợp đồng lao động, thỏa ước lao động tập thể, quy chế tài chính, hoặc quy chế thưởng do người đứng đầu công ty ban hành theo quy chế tài chính.</p><p><b>Sửa:</b> rà lại quy chế trước ngày chi. Câu “thưởng tùy tình hình công ty” chưa cho biết ai được và được bao nhiêu. Hãy ghi rõ, chẳng hạn: làm đủ 12 tháng và đạt đánh giá từ loại khá thì được một tháng lương; làm chưa đủ 12 tháng thì tính theo số tháng.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Bị loại",
+       "rows": [
+        [
+         "Số tiền",
+         "500 triệu"
+        ]
+       ],
+       "op": "×"
+      },
+      {
+       "title": "Thuế suất",
+       "rows": [
+        [
+         "Giả định",
+         "20%"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Thuế tăng thêm",
+       "rows": [
+        [
+         "Phải nộp",
+         "100 triệu"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: 500 triệu đồng tiền thưởng bị loại khỏi chi phí, thuế suất 20%, thuế phải nộp thêm 100 triệu đồng.",
+     "caption": "Ví dụ giả định: công ty đang có lãi, chịu thuế suất 20% và không được giảm thuế."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Hồ sơ chi phí được trừ: cần giữ giấy gì",
+       "href": "https://dailythuehungphuc.com/ho-so-chi-phi-duoc-tru/"
+      },
+      {
+       "text": "Quyết toán thuế thu nhập doanh nghiệp năm 2026",
+       "href": "https://dailythuehungphuc.com/quyet-toan-thue-tndn-2026/"
+      },
+      {
+       "text": "Nghị định 441: khi nào trả tiền mặt vẫn được trừ",
+       "href": "https://dailythuehungphuc.com/nghi-dinh-441-tien-mat/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Lỗi 5: phát tiền mặt cho khoản thưởng lớn",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/thuong-tet-2027.png",
+      "alt": "Thưởng Tết 2027: ba việc cần nhớ về thuế, bảo hiểm và quy chế thưởng",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Thuế, quy chế, chuyển khoản: ba điểm hay bị bỏ sót khi chi thưởng."
+    },
+    {
+     "type": "text",
+     "html": "<p>Mỗi lần chi từ 5 triệu đồng trở lên mà muốn tính vào chi phí thì phải có chứng từ thanh toán không dùng tiền mặt, thường là lệnh chuyển khoản. Một số địa bàn khó khăn được miễn điều kiện này.</p><p><b>Sửa:</b> chuyển khoản cho từng người và đối chiếu sao kê với bảng thưởng. Khoản đã ghi sổ mà không thực trả, hoặc không có chứng từ, cũng không được trừ.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Trước ngày chi thưởng Tết 2027, kế toán soát theo thứ tự này",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Bốn việc theo thứ tự: (1) ghi rõ điều kiện và mức thưởng trong quy chế; (2) chia người nhận theo loại hợp đồng; (3) khấu trừ thuế đúng cách cho từng nhóm; (4) chuyển khoản, lưu sao kê và bảng thưởng có chữ ký.</p><p style=\"font-size:15px\">Căn cứ: Luật Thuế thu nhập cá nhân 109/2025/QH15; Nghị định 253/2026/NĐ-CP (Điều 50 về khấu trừ); Nghị định 158/2025/NĐ-CP (Điều 7); Nghị định 320/2025/NĐ-CP (Điều 9, Điều 10), được sửa bởi Nghị định 441/2026/NĐ-CP về chứng từ thanh toán. Xem văn bản chính thức khi áp dụng.</p>"
+    },
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Ghi rõ điều kiện, mức trong quy chế"
+      },
+      {
+       "title": "Chia người nhận theo loại hợp đồng"
+      },
+      {
+       "title": "Trừ thuế đúng cách cho từng nhóm"
+      },
+      {
+       "title": "Chuyển khoản, lưu sao kê và bảng ký"
+      }
+     ],
+     "alt": "Bốn việc trước ngày chi thưởng: ghi rõ điều kiện và mức trong quy chế, chia người nhận theo loại hợp đồng, trừ thuế đúng cách, chuyển khoản và lưu chứng từ.",
+     "caption": ""
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Thưởng Tết trả trong tháng 12/2026 thì tính thuế năm nào?",
+   "a": "Năm 2026, kể cả khi gọi là thưởng Tết 2027. Thuế thu nhập cá nhân tính theo lúc trả tiền cho người lao động."
+  },
+  {
+   "q": "Nhân viên nào nhận thưởng cũng mất thuế đúng không?",
+   "a": "Không. Người có hợp đồng từ 3 tháng trở lên chỉ nộp khi lương cộng thưởng còn dư sau khi trừ bảo hiểm và giảm trừ gia cảnh. Người ngắn hạn hoặc đã nghỉ việc thường bị trừ 10% nếu mỗi lần nhận từ 5 triệu đồng."
+  },
+  {
+   "q": "Thưởng Tết 2027 có phải đóng bảo hiểm xã hội không?",
+   "a": "Không, nếu là khoản thưởng theo kết quả kinh doanh, mức hoàn thành công việc, không phải khoản cố định trả đều mỗi kỳ lương."
+  },
+  {
+   "q": "Tháng nhận thưởng bị trừ thuế cao thì có được trả lại không?",
+   "a": "Được. Khi quyết toán, thuế tính theo thu nhập cả năm; số đã trừ nhiều hơn số phải nộp thì được bù trừ hoặc hoàn."
+  }
+ ],
+ "cta": {
+  "title": "Cần soát bảng thưởng và quy chế thưởng trước Tết?",
+  "text": "Hưng Phúc làm kế toán trọn gói từ 900.000 đồng mỗi quý, công ty có vốn nước ngoài từ 3.000.000 đồng mỗi quý. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "thưởng Tết 2027",
+  "secondary_keywords": [
+   "thuế thu nhập cá nhân tiền thưởng Tết",
+   "tiền thưởng có đóng bảo hiểm xã hội",
+   "quy chế thưởng",
+   "chi phí được trừ"
+  ],
+  "title": "Thưởng Tết 2027: 5 Lỗi Về Thuế, Bảo Hiểm Khi Chi",
+  "description": "Thưởng Tết 2027 trừ thuế thu nhập cá nhân ra sao, có đóng bảo hiểm không, khi nào được tính chi phí? Xem 5 lỗi hay gặp. Gọi Hưng Phúc tư vấn miễn phí.",
+  "slug": "thuong-tet-2027"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Dịch vụ quyết toán thuế",
+   "href": "https://dailythuehungphuc.com/dich-vu-quyet-toan-thue/"
+  },
+  {
+   "text": "Khấu trừ thuế thu nhập cá nhân theo Nghị định 253/2026 (chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-khau-tru-thue-thu-nhap-ca-nhan-119260703150410707.htm",
+   "ext": true
+  },
+  {
+   "text": "Biểu thuế thu nhập cá nhân 5 bậc (chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/chi-tiet-bieu-thue-thu-nhap-ca-nhan-luy-tien-tung-phan-119260327091407544.htm",
+   "ext": true
+  },
+  {
+   "text": "Toàn văn Nghị định 158/2025 về bảo hiểm xã hội (chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-158-2025-nd-cp-quy-dinh-ve-bao-hiem-xa-hoi-bat-buoc-119250629171336803.htm",
+   "ext": true
+  },
+  {
+   "text": "Nghị định 320/2025 về thuế thu nhập doanh nghiệp (vanban.chinhphu.vn)",
+   "href": "https://vanban.chinhphu.vn/?pageid=27160&docid=216219",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "tai-lieu",
+  "mau": "cam",
+  "tieu_de": "Thưởng Tết 2027: chốt trước khi chi",
+  "nhan": [
+   "Trừ thuế theo tháng trả",
+   "Ghi rõ trong quy chế",
+   "Chuyển khoản từ 5 triệu"
+  ],
+  "icon": [
+   "coin",
+   "file",
+   "check"
+  ],
+  "alt": "Thưởng Tết 2027: trừ thuế theo tháng trả, ghi rõ trong quy chế, chuyển khoản từ 5 triệu",
+  "caption": "Ba điểm chốt trước khi duyệt bảng thưởng."
+ }
+}
