@@ -27,3 +27,5 @@ Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình
 | 2026-12-23 | https://dailythuehungphuc.com/dich-vu-quyet-toan-thue/ | ⏳ chờ gửi (trang cũ đã thay landing mới, xin thu thập lại) | | 0 | |
 | 2026-12-23 | https://dailythuehungphuc.com/nang-cap-htkk-5-8-8/ | ⏳ chờ gửi | | 0 | |
 | 2026-12-23 | https://dailythuehungphuc.com/tam-hoan-xuat-canh-do-no-thue/ | ⏳ chờ gửi | | 0 | |
+| 2026-12-24 | https://dailythuehungphuc.com/thoi-han-hoan-thue-gtgt/ | ⏳ chờ gửi | | 0 | |
+| 2026-12-24 | https://dailythuehungphuc.com/thuong-tet-2027/ | ⏳ chờ gửi | | 0 | |
