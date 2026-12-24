@@ -29,7 +29,7 @@ html,body{{width:1080px;height:1920px;overflow:hidden;background:{BG}}}
 .st{{position:relative;font-size:42px;line-height:1.38;background:#fff;border-radius:18px;padding:22px 28px;box-shadow:0 6px 0 #00000014}}
 .st i{{position:absolute;left:-76px;top:50%;margin-top:-26px;width:52px;height:52px;border-radius:50%;background:#fff;border:12px solid {LN}}}
 .st b{{color:{LN};font-weight:900}}.st h2{{font-size:56px;line-height:1.25}}.st small{{display:block;font-size:28px;font-weight:900;color:{MU};letter-spacing:.06em;margin-bottom:6px}}
-.st.a{{border-left:14px solid {LN}}}.st.b{{border-left:14px solid #e08a00}}.st.warn{{background:#fdeceb;color:{RD}}}.st.warn b{{color:{RD}}}
+.st.a{{border-left:14px solid {LN}}}.st.b{{border-left:14px solid #e08a00}}.st.a b:first-of-type,.st.b b:first-of-type{{display:block;font-size:46px;margin-bottom:6px;color:#10261a}}.st.warn{{background:#fdeceb;color:{RD}}}.st.warn b{{color:{RD}}}
 .call{{border:5px solid {LN};border-radius:18px;padding:20px 24px;text-align:center;background:#fff}}.call span{{display:block;font-size:26px;font-weight:800;color:#6b7280}}.call b{{font-size:88px;font-weight:900;color:{RD};line-height:1.15}}
 .cta2{{font-size:36px;font-weight:800;background:{LN};color:#fff;border-radius:16px;padding:22px 24px;line-height:1.35;text-align:center}}
 #bar{{position:absolute;left:0;bottom:0;height:14px;width:0;background:{RD};z-index:5}}'''
