@@ -29,3 +29,4 @@ Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình
 | 2026-12-23 | https://dailythuehungphuc.com/tam-hoan-xuat-canh-do-no-thue/ | ⏳ chờ gửi | | 0 | |
 | 2026-12-24 | https://dailythuehungphuc.com/thoi-han-hoan-thue-gtgt/ | ⏳ chờ gửi | | 0 | |
 | 2026-12-24 | https://dailythuehungphuc.com/thuong-tet-2027/ | ⏳ chờ gửi | | 0 | |
+| 2026-12-25 | https://dailythuehungphuc.com/phat-cham-dong-bhxh-2026/ | ⏳ chờ gửi | | 0 | |
