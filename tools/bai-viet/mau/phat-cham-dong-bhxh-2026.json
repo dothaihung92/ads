@@ -1,0 +1,385 @@
+{
+ "bo_cuc": "doc-sach",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "tinh-huong",
+ "keyword": "phạt chậm đóng BHXH",
+ "title": "Phạt chậm đóng BHXH 2026: công ty nợ tiền hoặc quên đăng ký thì mất bao nhiêu?",
+ "kicker": "Bảo hiểm xã hội, mức phạt theo Nghị định 283/2026",
+ "lead_kieu": "tinh-huong",
+ "lead": "Phạt chậm đóng BHXH với công ty là 24% đến 30% số tiền chậm đóng, tối đa 150 triệu đồng. Chị Thu làm kế toán một công ty 8 người (tình huống giả định). Công ty kẹt tiền nên chưa nộp 50 triệu đồng bảo hiểm xã hội của tháng 10/2026, hạn cuối là 30/11/2026. Chị hỏi: trễ một tháng thì mất gì? Nếu bị lập biên bản vào ngày 30/12, tiền phạt từ 12 đến 15 triệu đồng. Công ty vẫn phải nộp đủ 50 triệu đồng và thêm 450.000 đồng tiền tính theo ngày trễ. Nếu để lâu hơn hoặc bỏ sót người, hành vi có thể bị coi là trốn đóng, mức phạt cao hơn.",
+ "cap_nhat": "Cập nhật ngày 25/12/2026",
+ "summary": "Phạt chậm đóng BHXH và trốn đóng theo Nghị định 283/2026: mức phạt với công ty, tiền 0,03% mỗi ngày và ba tình huống tính bằng tiền.",
+ "hero_q": "",
+ "hero_a": "",
+ "chips": [],
+ "image_alt": "Phạt chậm đóng BHXH 2026: mức phạt chậm đóng và trốn đóng với công ty",
+ "quick_title": "",
+ "quick": [],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Công ty của chị Thu đang chậm đóng hay đã trốn đóng?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Hai mức phạt khác nhau, nên việc đầu tiên là xếp đúng nhóm. Theo Luật Bảo hiểm xã hội 2024, công ty có <b>30 ngày</b> để đăng ký tham gia cho người thuộc diện phải đóng. Tiền của mỗi tháng phải nộp chậm nhất vào <b>ngày cuối cùng của tháng kế tiếp</b>.</p><p><b>Chậm đóng</b> là đã quá hạn mà còn nợ tiền, hoặc chưa đăng ký người lao động nhưng vẫn trong 60 ngày tính từ khi hết hạn đăng ký. <b>Trốn đóng</b> nặng hơn. Ba trường hợp hay gặp là: quá 60 ngày đó vẫn chưa đăng ký hoặc đăng ký thiếu người; khai mức lương đóng thấp hơn quy định; không nộp đủ tiền sau 60 ngày kể từ hạn đóng dù đã được cơ quan có thẩm quyền đôn đốc (nhắc nộp).</p>"
+    },
+    {
+     "type": "svg_tree",
+     "root": "Công ty đang thiếu gì?",
+     "items": [
+      {
+       "when": "Nợ tiền, mới quá hạn",
+       "then": "Chậm đóng"
+      },
+      {
+       "when": "Quá 60 ngày, đã bị đôn đốc mà chưa nộp",
+       "then": "Trốn đóng"
+      },
+      {
+       "when": "Quá 60 ngày sau hạn đăng ký vẫn sót người",
+       "then": "Trốn đóng"
+      },
+      {
+       "when": "Khai lương đóng thấp hơn quy định",
+       "then": "Trốn đóng"
+      }
+     ],
+     "alt": "Sơ đồ phân biệt: nợ tiền mới quá hạn là chậm đóng; quá 60 ngày và đã bị đôn đốc mà chưa nộp, quá 60 ngày sau hạn đăng ký vẫn sót người, hoặc khai lương thấp hơn quy định là trốn đóng.",
+     "caption": "Công ty gặp thiên tai, dịch bệnh nguy hiểm hoặc sự kiện bất khả kháng được công bố, ảnh hưởng nặng đến sản xuất, thì không bị coi là trốn đóng."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Mức đóng bảo hiểm xã hội 2027",
+       "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"
+      },
+      {
+       "text": "Nghỉ ốm từ 14 ngày làm việc có phải đóng bảo hiểm xã hội không",
+       "href": "https://dailythuehungphuc.com/nghi-om-14-ngay-dong-bhxh/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Phạt chậm đóng BHXH và trốn đóng: công ty chịu mức nào từ ngày 10/9/2026?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Nghị định 283/2026/NĐ-CP ký ngày 15/7/2026, có hiệu lực từ ngày 10/9/2026. Con số trong nghị định cho các lỗi dưới đây là mức của cá nhân, <b>công ty bị phạt gấp 2 lần</b>. Cả bốn dòng trong bảng dưới đây đã nhân đôi sẵn, bạn không phải nhân thêm.</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Lỗi của công ty",
+      "Tiền phạt"
+     ],
+     "rows": [
+      [
+       "Chậm đóng tiền",
+       "24% đến 30% số tiền chậm đóng, tối đa 150 triệu đồng"
+      ],
+      [
+       "Trốn đóng tiền (khai lương thấp, hoặc để quá 60 ngày dù đã được đôn đốc)",
+       "36% đến 40% số tiền trốn đóng, tối đa 150 triệu đồng"
+      ],
+      [
+       "Trốn đóng vì không đăng ký, đăng ký thiếu dưới 10 người",
+       "12 đến 24 triệu đồng"
+      ],
+      [
+       "Như trên, từ 10 đến dưới 50 người",
+       "24 đến 40 triệu đồng"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Tỷ lệ phần trăm tính trên số tiền còn thiếu tại thời điểm lập biên bản. Riêng chậm đóng tiền mà số thiếu dưới 400.000 đồng thì chỉ bị cảnh cáo.</p><p>Ngoài tiền phạt, công ty còn phải làm hai việc: nộp đủ số còn thiếu (đăng ký bổ sung người bị sót), và nộp thêm <b>0,03% mỗi ngày</b> tính trên số tiền chậm đóng, trốn đóng. Khoản 0,03% này cộng vào quỹ bảo hiểm, không thay cho tiền phạt.</p>"
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/phat-cham-dong-bhxh-2026.png",
+      "alt": "Phạt chậm đóng BHXH: phân biệt chậm đóng và trốn đóng",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Chậm đóng và trốn đóng đi theo hai mức phạt khác nhau."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Trễ 30 ngày với 50 triệu đồng: phép tính của chị Thu",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Còn nợ",
+       "rows": [
+        [
+         "Gốc",
+         "50 triệu"
+        ]
+       ],
+       "op": "+"
+      },
+      {
+       "title": "Theo ngày",
+       "rows": [
+        [
+         "30 ngày",
+         "450.000đ"
+        ]
+       ],
+       "op": "+"
+      },
+      {
+       "title": "Tiền phạt",
+       "rows": [
+        [
+         "24% đến 30%",
+         "12–15 triệu"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Tổng chi",
+       "rows": [
+        [
+         "Từ",
+         "62,45 tr"
+        ],
+        [
+         "Đến",
+         "65,45 tr"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Ví dụ giả định: nợ 50 triệu đồng trễ 30 ngày, cộng 450.000 đồng tính theo ngày và tiền phạt 12 đến 15 triệu đồng, tổng chi từ 62,45 đến 65,45 triệu đồng.",
+     "caption": "Hạn là 30/11/2026, giả sử biên bản lập ngày 30/12/2026, tức trễ 30 ngày. Tiền theo ngày: 50 triệu × 0,03% × 30 = 450.000 đồng. Phần tốn thêm ngoài tiền gốc là 12,45 đến 15,45 triệu đồng."
+    },
+    {
+     "type": "text",
+     "html": "<p>Tiền phạt chỉ phát sinh khi người có thẩm quyền lập biên bản và ra quyết định xử phạt. Còn khoản 0,03% mỗi ngày thì cơ quan bảo hiểm xã hội xác định và hằng tháng thông báo cho công ty đối chiếu. Chị Thu nên đọc kỹ thông báo đó và phản hồi ngay nếu số bị lệch.</p><p>Một mốc sát ngay lúc này: tiền bảo hiểm của <b>tháng 11/2026</b> có hạn cuối là <b>31/12/2026</b>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Nếu vẫn chưa nộp sau hơn 60 ngày và đã được nhắc",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Vẫn khoản 50 triệu đồng đó, chị Thu để quá 60 ngày kể từ hạn đóng 30/11/2026 (tức qua ngày 29/01/2027) và cơ quan đã đôn đốc. Lúc này hành vi chuyển thành trốn đóng.</p>"
+    },
+    {
+     "type": "text",
+     "html": "<p>Đây là lý do không nên chờ. Nếu công ty chưa đủ tiền nộp một lần, hãy ưu tiên đưa tháng cũ nhất ra khỏi danh sách nợ trước, vì tháng đó chạm mốc 60 ngày sớm nhất.</p>"
+    },
+    {
+     "type": "svg_beforeafter",
+     "before": {
+      "label": "Chậm đóng (phạt tối đa)",
+      "value": 15,
+      "show": "15 triệu"
+     },
+     "after": {
+      "label": "Trốn đóng (phạt tối đa)",
+      "value": 20,
+      "show": "20 triệu"
+     },
+     "delta": "Thêm 5 triệu",
+     "alt": "Ví dụ giả định với 50 triệu đồng: mức phạt cao nhất khi chậm đóng là 15 triệu đồng, khi trốn đóng là 20 triệu đồng.",
+     "caption": "Mức phạt thấp nhất cũng khác: 12 triệu đồng nếu chậm đóng, 18 triệu đồng nếu trốn đóng."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Trần lương đóng bảo hiểm xã hội từ 01/7/2026",
+       "href": "https://dailythuehungphuc.com/tran-dong-bhxh-2026/"
+      },
+      {
+       "text": "Nộp hồ sơ bảo hiểm xã hội chậm từ 01/03/2027",
+       "href": "https://dailythuehungphuc.com/nop-ho-so-bhxh-cham-boi-thuong/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Nhân viên mới bị quên đăng ký thì sao?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Giả sử anh Nam vào làm ngày 01/09/2026, thuộc diện phải đóng. Đến đầu tháng 12/2026 công ty vẫn chưa đăng ký, tức đã qua cả 30 ngày đăng ký lẫn 60 ngày sau đó. Đây là trốn đóng, không còn là chậm đóng.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Sót 1 người",
+       "rows": [
+        [
+         "Công ty phạt",
+         "12–24 triệu"
+        ]
+       ],
+       "op": "+"
+      },
+      {
+       "title": "Nộp bù",
+       "rows": [
+        [
+         "Tiền bảo hiểm",
+         "các tháng thiếu"
+        ]
+       ],
+       "op": "+"
+      },
+      {
+       "title": "Theo ngày",
+       "rows": [
+        [
+         "Mỗi ngày",
+         "0,03%"
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "alt": "Công ty sót đăng ký 1 người quá hạn: bị phạt 12 đến 24 triệu đồng, phải nộp bù tiền bảo hiểm các tháng thiếu và nộp thêm 0,03% mỗi ngày.",
+     "caption": "Khung tiền phạt tính theo số người bị sót, không theo số tiền: sót 1 người hay 9 người đều nằm trong khung 12 đến 24 triệu đồng."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Trước ngày 31/12: nộp nợ cũ, nộp tháng 11, dò người bị sót, soát lương đóng",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Mở thông báo đóng của cơ quan bảo hiểm"
+      },
+      {
+       "title": "Nộp tháng cũ nhất, rồi tháng 11/2026"
+      },
+      {
+       "title": "So danh sách lương với danh sách tham gia"
+      },
+      {
+       "title": "Soát mức lương khai đóng"
+      }
+     ],
+     "alt": "Bốn việc: mở thông báo đóng bảo hiểm, nộp tháng nợ cũ nhất rồi tháng 11/2026, so danh sách lương với danh sách tham gia, soát mức lương khai đóng.",
+     "caption": ""
+    },
+    {
+     "type": "text",
+     "html": "<p>Muốn tránh bị phạt chậm đóng BHXH, việc thứ ba hay bị bỏ qua nhất: người hết thử việc, người mới ký hợp đồng cuối năm. Nếu thấy sót, lập hồ sơ đăng ký ngay, vì mốc 60 ngày quyết định công ty rơi vào nhóm nào.</p><p style=\"font-size:15px\">Căn cứ: Luật Bảo hiểm xã hội 41/2024/QH15; Nghị định 274/2025/NĐ-CP (chậm đóng, trốn đóng); Nghị định 283/2026/NĐ-CP (xử phạt). Bài chưa đối chiếu bản gốc đầy đủ của Nghị định 283; xem văn bản chính thức khi áp dụng.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Thưởng Tết 2027: khi nào phải đóng bảo hiểm",
+       "href": "https://dailythuehungphuc.com/thuong-tet-2027/"
+      },
+      {
+       "text": "Lương tối thiểu vùng 2027",
+       "href": "https://dailythuehungphuc.com/luong-toi-thieu-vung-2027/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Công ty nộp đủ tiền trước khi bị kiểm tra thì còn phải trả 0,03% mỗi ngày không?",
+   "a": "Có. Khoản 0,03% mỗi ngày tính cho những ngày đã nộp trễ, độc lập với tiền phạt vi phạm hành chính."
+  },
+  {
+   "q": "Phạt chậm đóng BHXH 2026 cho công ty tối đa bao nhiêu?",
+   "a": "Tối đa 150 triệu đồng. Trong khung đó, chậm đóng tiền bị phạt 24% đến 30% số tiền chậm đóng."
+  },
+  {
+   "q": "Công ty chỉ trễ vài ngày và số thiếu rất nhỏ thì sao?",
+   "a": "Nếu số tiền thiếu tại thời điểm lập biên bản dưới 400.000 đồng, hình thức là cảnh cáo. Số thiếu vẫn phải nộp đủ."
+  },
+  {
+   "q": "Đóng bảo hiểm của tháng 11/2026 hạn đến khi nào?",
+   "a": "Chậm nhất ngày 31/12/2026, tức ngày cuối cùng của tháng kế tiếp."
+  }
+ ],
+ "cta": {
+  "title": "Nhờ soát lại danh sách đóng bảo hiểm trước khi khóa sổ?",
+  "text": "Hưng Phúc làm kế toán trọn gói từ 900.000 đồng mỗi quý, công ty có vốn nước ngoài từ 3.000.000 đồng mỗi quý. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "phạt chậm đóng BHXH",
+  "secondary_keywords": [
+   "trốn đóng bảo hiểm xã hội",
+   "Nghị định 283/2026",
+   "mức phạt bảo hiểm xã hội",
+   "0,03% mỗi ngày"
+  ],
+  "title": "Phạt chậm đóng BHXH 2026: công ty mất bao nhiêu?",
+  "description": "Phạt chậm đóng BHXH với công ty 24 đến 30% số tiền, trốn đóng cao hơn, thêm 0,03% mỗi ngày. Xem ví dụ 50 triệu. Gọi Hưng Phúc tư vấn miễn phí.",
+  "slug": "phat-cham-dong-bhxh-2026"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Dịch vụ quyết toán thuế",
+   "href": "https://dailythuehungphuc.com/dich-vu-quyet-toan-thue/"
+  },
+  {
+   "text": "Quy định mới xử phạt lĩnh vực lao động, bảo hiểm xã hội (baochinhphu.vn)",
+   "href": "https://baochinhphu.vn/quy-dinh-moi-xu-phat-vi-pham-hanh-chinh-trong-linh-vuc-lao-dong-bao-hiem-xa-hoi-102260715215333228.htm",
+   "ext": true
+  },
+  {
+   "text": "Quy định về chậm đóng, trốn đóng bảo hiểm xã hội (baochinhphu.vn)",
+   "href": "https://baochinhphu.vn/quy-dinh-moi-ve-viec-cham-dong-tron-dong-bao-hiem-xa-hoi-bat-buoc-bao-hiem-that-nghiep-10225101716520381.htm",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "so-sanh",
+  "mau": "do",
+  "tieu_de": "Phạt chậm đóng BHXH: xếp đúng nhóm",
+  "nhan": [
+   "Chậm đóng: phạt 24 đến 30%",
+   "Trốn đóng: phạt cao hơn"
+  ],
+  "icon": [
+   "calendar",
+   "coin",
+   "file"
+  ],
+  "alt": "Phạt chậm đóng BHXH: phân biệt chậm đóng và trốn đóng",
+  "caption": "Chậm đóng và trốn đóng đi theo hai mức phạt khác nhau."
+ }
+}
