@@ -1,0 +1,402 @@
+{
+ "bo_cuc": "sach-bao",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "lich-va-moc-ngay",
+ "keyword": "đăng ký người phụ thuộc",
+ "title": "Đăng ký người phụ thuộc 2026: còn mấy ngày trước mốc 31/12, ai phải làm gì?",
+ "kicker": "Thuế thu nhập cá nhân, việc của nhân viên và kế toán",
+ "lead_kieu": "tinh-huong",
+ "lead": "\"Con tôi sinh từ tháng 3 mà tôi chưa báo cho công ty, giờ còn kịp không?\" Còn: hãy báo công ty và nộp giấy tờ ngay, đừng đợi đến ngày cuối. Muốn đăng ký người phụ thuộc cho năm 2026, người lao động phải đăng ký kèm giấy tờ chứng minh trước ngày 31/12/2026. Người phụ thuộc là người thân mà bạn có trách nhiệm nuôi và đủ điều kiện theo quy định, như con nhỏ, cha mẹ già, vợ hoặc chồng không đi làm được; đăng ký xong, mỗi người giúp bạn được trừ 6,2 triệu đồng mỗi tháng (trước đây 4,4 triệu) trước khi tính thuế thu nhập cá nhân, nên thuế nộp ít đi.",
+ "cap_nhat": "Cập nhật ngày 26/12/2026",
+ "summary": "Hạn đăng ký người phụ thuộc năm 2026 là trước ngày 31/12/2026. Ai được đăng ký, giấy tờ cần nộp, lịch làm trong tuần cuối năm.",
+ "hero_q": "",
+ "hero_a": "",
+ "chips": [],
+ "image_alt": "Đăng ký người phụ thuộc 2026 trước ngày 31/12",
+ "quick_title": "",
+ "quick": [],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Từ nay đến ngày 30/12, mỗi ngày nên làm gì?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "timeline",
+     "items": [
+      {
+       "when": "Thứ Bảy, Chủ nhật 26 và 27/12",
+       "title": "Nhắc toàn công ty",
+       "text": "Phòng kế toán hoặc nhân sự gửi một tin ngắn: ai đang nuôi con, cha mẹ, vợ hoặc chồng mà chưa đăng ký thì báo lại, kèm danh sách giấy tờ."
+      },
+      {
+       "when": "Thứ Hai 28/12",
+       "title": "Nhân viên nộp giấy tờ",
+       "text": "Mỗi người gửi giấy tờ của từng người phụ thuộc và giấy ủy quyền cho công ty đăng ký thay."
+      },
+      {
+       "when": "Thứ Ba 29/12",
+       "title": "Kế toán soát",
+       "text": "Xem đúng người, đủ giấy, không trùng với người khác đã đăng ký."
+      },
+      {
+       "when": "Thứ Tư 30/12",
+       "title": "Gửi cơ quan thuế",
+       "text": "Gửi tờ khai đăng ký, lưu thông báo đã tiếp nhận và cả bộ giấy tờ."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Hạn theo văn bản:</b> trước ngày 31/12 của năm được tính thuế (ở đây là 2026). <b>Ngày nên nộp xong:</b> thứ Tư 30/12/2026. Lịch ở trên là gợi ý của Hưng Phúc cho công ty đăng ký thay nhân viên, không phải mốc do luật đặt.</p><p>Người không đăng ký qua công ty thì tự nộp hồ sơ cho cơ quan thuế, cũng trước mốc trên.</p>"
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/dang-ky-nguoi-phu-thuoc-2026.png",
+      "alt": "Đăng ký người phụ thuộc 2026: nộp hồ sơ trước 31/12, đúng người, đủ giấy",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Ba điều chốt trong tuần cuối năm: đúng người, đủ giấy, kịp ngày."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Đăng ký người phụ thuộc: người thân nào được tính, người nào không?",
+   "intro": "Không phải cứ là người nhà thì được trừ. Theo Nghị định 253/2026/NĐ-CP (Điều 47), có nhóm phải xét thêm thu nhập, có nhóm không. Khi xét, thu nhập tối đa là 3 triệu đồng mỗi tháng: cộng mọi khoản người đó nhận trong năm rồi chia trung bình theo tháng (Thông tư 87/2026/TT-BTC). Cụ thể:",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Người phụ thuộc",
+      "Điều kiện"
+     ],
+     "rows": [
+      [
+       "Con dưới 18 tuổi (con đẻ, con nuôi, con riêng)",
+       "Chỉ cần đúng quan hệ và độ tuổi"
+      ],
+      [
+       "Con từ 18 tuổi",
+       "Mất năng lực hành vi dân sự, khuyết tật hoặc không có khả năng lao động"
+      ],
+      [
+       "Con đang học đại học, cao đẳng, trung cấp, học nghề",
+       "Không có thu nhập, hoặc thu nhập không quá 3 triệu"
+      ],
+      [
+       "Con từ 18 tuổi còn đang học phổ thông",
+       "Không có thu nhập, hoặc thu nhập không quá 3 triệu"
+      ],
+      [
+       "Vợ, chồng, cha mẹ (kể cả cha mẹ vợ, cha mẹ chồng) còn trong tuổi lao động",
+       "Không có khả năng lao động (suy giảm từ 81% trở lên) và thu nhập không quá 3 triệu"
+      ],
+      [
+       "Vợ, chồng, cha mẹ đã ngoài tuổi lao động",
+       "Thu nhập không quá 3 triệu"
+      ],
+      [
+       "Anh chị em ruột, ông bà, cô dì chú bác, cháu ruột",
+       "Không nơi nương tựa, bạn trực tiếp nuôi và đang sống cùng; thu nhập không quá 3 triệu; nếu còn trong tuổi lao động thì thêm điều kiện không có khả năng lao động"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "title": "Thử với mẹ anh Nam (ví dụ giả định).",
+     "text": "Mẹ đã nghỉ hưu, lương hưu 2,8 triệu đồng một tháng, không có thu nhập nào khác. Mức này dưới 3 triệu nên anh có thể đăng ký. Nếu lương hưu là 3,5 triệu đồng thì không."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Giảm trừ gia cảnh 2026: 15,5 và 6,2 triệu mỗi tháng",
+       "href": "https://dailythuehungphuc.com/giam-tru-gia-canh-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Một người phụ thuộc bớt được bao nhiêu tiền thuế cả năm?",
+   "intro": "Ví dụ giả định: chị Thu lương 30 triệu đồng một tháng, đều cả năm 2026, không có thu nhập khác. Bảo hiểm chị đóng là 10,5% lương, tức 3,15 triệu. Mỗi tháng chị được trừ cho bản thân 15,5 triệu, mỗi người phụ thuộc thêm 6,2 triệu. Còn lại 30 − 3,15 − 15,5 = 11,35 triệu mới bị tính thuế.",
+   "blocks": [
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Chưa đăng ký",
+       "rows": [
+        [
+         "Lương",
+         "30 triệu"
+        ],
+        [
+         "Trừ bảo hiểm",
+         "3,15 triệu"
+        ],
+        [
+         "Trừ bản thân",
+         "15,5 triệu"
+        ],
+        [
+         "Tính thuế",
+         "11,35 triệu"
+        ],
+        [
+         "Thuế/tháng",
+         "635.000đ"
+        ]
+       ],
+       "op": "→"
+      },
+      {
+       "title": "Có 1 con",
+       "accent": true,
+       "rows": [
+        [
+         "Lương",
+         "30 triệu"
+        ],
+        [
+         "Trừ bảo hiểm",
+         "3,15 triệu"
+        ],
+        [
+         "Trừ bản thân",
+         "15,5 triệu"
+        ],
+        [
+         "Trừ con",
+         "6,2 triệu"
+        ],
+        [
+         "Tính thuế",
+         "5,15 triệu"
+        ],
+        [
+         "Thuế/tháng",
+         "257.500đ"
+        ]
+       ]
+      }
+     ],
+     "alt": "Ví dụ giả định lương 30 triệu: chưa đăng ký thì thu nhập tính thuế 11,35 triệu, thuế 635.000 đồng mỗi tháng; có 1 con thì còn 5,15 triệu, thuế 257.500 đồng.",
+     "caption": "Biểu thuế theo tháng: 5% đến 10 triệu; phần trên 10 đến 30 triệu là 10%; đến 60 triệu 20%; đến 100 triệu 30%; trên 100 triệu 35%. Tính cả năm thì các mốc này nhân 12."
+    },
+    {
+     "type": "text",
+     "html": "<p>Có một con, thuế mỗi tháng giảm 377.500 đồng (từ 635.000 xuống 257.500), tức <b>4.530.000 đồng cả năm</b> nếu con được tính đủ 12 tháng.</p><p>Con sinh trong năm thì sao? Nghị định cho tính từ <b>tháng phát sinh việc nuôi dưỡng</b>, nếu trong năm chưa được tính. Giả sử con chị Thu sinh tháng 3/2026 và chị đăng ký kịp trong tháng 12: con được tính 10 tháng, từ tháng 3 đến tháng 12, tức được trừ thêm 62 triệu đồng khi tính lại thuế cả năm. Tính cả năm, thuế ít đi 3,91 triệu. Số này lớn hơn 10 tháng × 377.500 đồng vì khi tính cả năm, mức 5% áp dụng đến 120 triệu (10 triệu × 12). Thu nhập tính thuế của chị giảm từ 136,2 triệu xuống 74,2 triệu, nên toàn bộ chỉ chịu 5%.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Không đăng ký",
+       "rows": [
+        [
+         "Thuế cả năm",
+         "7,62 triệu"
+        ]
+       ],
+       "op": "−"
+      },
+      {
+       "title": "Tính 10 tháng",
+       "rows": [
+        [
+         "Thuế cả năm",
+         "3,71 triệu"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Nộp ít đi",
+       "accent": true,
+       "rows": [
+        [
+         "Chênh lệch",
+         "3,91 triệu"
+        ]
+       ]
+      }
+     ],
+     "alt": "Ví dụ giả định con sinh tháng 3: thuế cả năm từ 7,62 triệu còn 3,71 triệu đồng, ít hơn 3,91 triệu đồng.",
+     "caption": "Thuế đã trừ hằng tháng được tính lại khi quyết toán cuối năm; nộp thừa thì được bù trừ hoặc hoàn."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Thưởng Tết 2027: tính thuế thế nào",
+       "href": "https://dailythuehungphuc.com/thuong-tet-2027/"
+      },
+      {
+       "text": "Dịch vụ quyết toán thuế",
+       "href": "https://dailythuehungphuc.com/dich-vu-quyet-toan-thue/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Nhân viên cần đưa công ty những giấy gì?",
+   "intro": "Ngoài giấy ủy quyền, mỗi người phụ thuộc có bộ giấy riêng (bản chụp). Sơ đồ cuối mục là ba trường hợp: con, vợ chồng, cha mẹ.",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Con đang đi học thì thêm thẻ sinh viên hoặc bản khai có xác nhận của trường. Người không có khả năng lao động thì thêm giấy tờ cho thấy mức suy giảm từ 81%. Nếu cơ quan thuế đã có thông tin trong cơ sở dữ liệu dân cư thì không cần nộp lại phần đó, nhưng chuẩn bị sẵn vẫn chắc hơn. Công ty có trách nhiệm giữ hồ sơ để xuất trình khi bị kiểm tra.</p><p>Người nước ngoài không có các giấy trên thì dùng giấy tờ pháp lý do cơ quan có thẩm quyền cấp, thể hiện được quan hệ và điều kiện.</p>"
+    },
+    {
+     "type": "svg_tree",
+     "root": "Người phụ thuộc là ai?",
+     "items": [
+      {
+       "when": "Con đẻ",
+       "then": "Giấy khai sinh của con, căn cước của con nếu có"
+      },
+      {
+       "when": "Vợ hoặc chồng",
+       "then": "Căn cước, giấy kết hôn"
+      },
+      {
+       "when": "Cha đẻ, mẹ đẻ",
+       "then": "Căn cước của cha mẹ và giấy khai sinh của bạn"
+      }
+     ],
+     "alt": "Sơ đồ giấy tờ: con đẻ cần khai sinh và căn cước nếu có; vợ hoặc chồng cần căn cước và giấy kết hôn; cha mẹ đẻ cần căn cước của cha mẹ và khai sinh của người nộp thuế.",
+     "caption": "Bản chụp giấy tờ, chưa gồm điều kiện thêm về thu nhập hay sức lao động."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Công cụ tính thuế thu nhập cá nhân",
+       "href": "https://dailythuehungphuc.com/cong-cu-tinh-thue-tncn/"
+      },
+      {
+       "text": "Khai thuế thu nhập cá nhân theo quý",
+       "href": "https://dailythuehungphuc.com/khai-thue-tncn-theo-quy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Đã đăng ký từ năm trước, còn phải soát gì?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Người đã đăng ký và không có gì thay đổi thì không phải đăng ký lại mỗi năm. Kế toán vẫn nên soát bốn tình huống:</p><ul><li><b>Vợ chồng cùng nuôi con:</b> chỉ một người được trừ cho mỗi con trong một năm. Muốn đổi người thì áp dụng từ năm sau.</li><li><b>Nhân viên có lương ở nhiều nơi:</b> chọn một nơi để đăng ký người phụ thuộc.</li><li><b>Người phụ thuộc đã có thu nhập:</b> con đang đi học hoặc cha mẹ có thu nhập trung bình vượt 3 triệu một tháng thì không còn đủ điều kiện.</li><li><b>Người từng không đủ vì thu nhập:</b> mức trần cũ là 1 triệu đồng, nay là 3 triệu, nên có người thân trước đây không được thì nay xem lại được.</li></ul>"
+    },
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Lọc nhân viên chưa đăng ký"
+      },
+      {
+       "title": "Thu giấy và ủy quyền"
+      },
+      {
+       "title": "Gửi trước ngày 31/12"
+      },
+      {
+       "title": "Cập nhật vào bảng lương"
+      }
+     ],
+     "alt": "Bốn việc kế toán cần làm: lọc nhân viên chưa đăng ký, thu giấy tờ và ủy quyền, gửi trước ngày 31/12, cập nhật vào bảng lương.",
+     "caption": ""
+    },
+    {
+     "type": "text",
+     "html": "<p style=\"font-size:15px\">Căn cứ: Nghị định 253/2026/NĐ-CP (Điều 47, Điều 48); Thông tư 87/2026/TT-BTC (Điều 3, Điều 4); Nghị quyết 110/2025/UBTVQH15; Luật Thuế thu nhập cá nhân 109/2025/QH15. Xem văn bản chính thức khi áp dụng.</p>"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Hạn đăng ký người phụ thuộc cho năm 2026 là ngày nào?",
+   "a": "Trước ngày 31/12/2026, nộp kèm hồ sơ chứng minh. Nên xong trong ngày 30/12."
+  },
+  {
+   "q": "Con sinh giữa năm thì được trừ cả năm không?",
+   "a": "Không. Con được tính từ tháng phát sinh việc nuôi dưỡng, ví dụ sinh tháng 3 thì tính từ tháng 3 đến tháng 12."
+  },
+  {
+   "q": "Năm ngoái đã đăng ký thì năm nay có phải đăng ký lại không?",
+   "a": "Không, nếu không có gì thay đổi. Đăng ký được áp dụng ổn định cho các năm sau."
+  },
+  {
+   "q": "Hai vợ chồng cùng khai một đứa con được không?",
+   "a": "Không. Mỗi người phụ thuộc chỉ được tính cho một người nộp thuế trong một năm; hai người tự thỏa thuận ai đăng ký."
+  }
+ ],
+ "cta": {
+  "title": "Cần rà danh sách người phụ thuộc trước 31/12?",
+  "text": "Hưng Phúc làm kế toán trọn gói từ 900.000 đồng mỗi quý, công ty có vốn nước ngoài từ 3.000.000 đồng mỗi quý. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "đăng ký người phụ thuộc",
+  "secondary_keywords": [
+   "giảm trừ gia cảnh 2026",
+   "người phụ thuộc là cha mẹ",
+   "hồ sơ người phụ thuộc",
+   "hạn đăng ký 31/12"
+  ],
+  "title": "Đăng ký người phụ thuộc 2026: hạn trước ngày 31/12",
+  "description": "Đăng ký người phụ thuộc 2026 phải làm trước 31/12: ai được tính, giấy tờ gì, mỗi người bớt bao nhiêu thuế. Xem lịch làm và gọi Hưng Phúc tư vấn.",
+  "slug": "dang-ky-nguoi-phu-thuoc-2026"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Dịch vụ quyết toán thuế",
+   "href": "https://dailythuehungphuc.com/dich-vu-quyet-toan-thue/"
+  },
+  {
+   "text": "Quy định giảm trừ gia cảnh, Nghị định 253/2026 (chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-giam-tru-gia-canh-119260703144038062.htm",
+   "ext": true
+  },
+  {
+   "text": "Hồ sơ người phụ thuộc, Thông tư 87/2026 (chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ho-so-xac-dinh-nguoi-phu-thuoc-duoc-giam-tru-gia-canh-119260707111257059.htm",
+   "ext": true
+  },
+  {
+   "text": "Mức thu nhập của người phụ thuộc (chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/muc-thu-nhap-cua-nguoi-phu-thuoc-ma-nguoi-nop-thue-duoc-ap-dung-giam-tru-gia-canh-119260707113118697.htm",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "tai-lieu",
+  "mau": "xanh",
+  "tieu_de": "Người phụ thuộc 2026: chốt trước 31/12",
+  "nhan": [
+   "Đúng người được tính",
+   "Đủ giấy chứng minh",
+   "Nộp trước ngày 31/12"
+  ],
+  "icon": [
+   "user",
+   "file",
+   "calendar"
+  ],
+  "alt": "Đăng ký người phụ thuộc 2026: đúng người, đủ giấy, nộp trước ngày 31/12",
+  "caption": "Ba điều chốt trong tuần cuối năm."
+ }
+}
