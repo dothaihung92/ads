@@ -1,0 +1,354 @@
+{
+ "bo_cuc": "doc-sach",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "so-sanh-hai-cach",
+ "keyword": "khai thuế GTGT theo quý",
+ "title": "Khai thuế GTGT theo quý hay theo tháng năm 2027: công ty nên chọn cách nào?",
+ "kicker": "Thuế giá trị gia tăng, việc đầu năm của kế toán",
+ "lead_kieu": "cau-hoi",
+ "lead_q": "Công ty đang khai thuế mỗi tháng, năm 2027 có được đổi sang khai ba tháng một lần không?",
+ "lead": "Được, nếu công ty đang hoạt động có doanh thu năm 2026 từ 50 tỷ đồng trở xuống. Hạn gửi văn bản đề nghị đổi là 31/01/2027. Ngày đó là Chủ nhật, nên chắc nhất là gửi xong trong thứ Sáu 29/01. Khai thuế GTGT theo quý (GTGT là thuế giá trị gia tăng) không làm số thuế ít đi. Cái thay đổi là số tờ khai và thời điểm nộp tiền.",
+ "cap_nhat": "Cập nhật ngày 28/12/2026",
+ "summary": "Công ty doanh thu năm 2026 từ 50 tỷ đồng trở xuống được chọn khai thuế GTGT theo quý; đang khai tháng muốn đổi thì gửi đề nghị chậm nhất 31/01/2027.",
+ "hero_q": "",
+ "hero_a": "",
+ "chips": [],
+ "quick_title": "",
+ "quick": [],
+ "image_alt": "Khai thuế GTGT theo quý hay theo tháng năm 2027",
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Tháng và quý khác nhau ở những chỗ nào?",
+   "intro": "Theo tháng là cách mặc định. Theo quý là cách công ty được chọn khi đủ điều kiện. Một quý gồm ba tháng.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Điểm so sánh",
+      "Theo tháng",
+      "Theo quý"
+     ],
+     "rows": [
+      [
+       "Số tờ khai một năm",
+       "12",
+       "4"
+      ],
+      [
+       "Hạn nộp tờ khai",
+       "Ngày 20 của tháng sau",
+       "Ngày cuối của tháng đầu quý sau (quý 2: ngày 31/07)"
+      ],
+      [
+       "Hạn nộp tiền thuế",
+       "Cùng hạn với tờ khai",
+       "Cùng hạn với tờ khai"
+      ],
+      [
+       "Ai được dùng",
+       "Cách mặc định",
+       "Doanh thu năm trước từ 50 tỷ đồng trở xuống, hoặc công ty mới thành lập"
+      ],
+      [
+       "Tổng số thuế cả năm",
+       "Không đổi",
+       "Không đổi"
+      ]
+     ]
+    },
+    {
+     "type": "svg_beforeafter",
+     "alt": "Số tờ khai thuế GTGT một năm: khai theo tháng 12 tờ, khai theo quý 4 tờ, ít hơn 8 tờ",
+     "before": {
+      "label": "Theo tháng",
+      "value": 12,
+      "show": "12 tờ khai"
+     },
+     "after": {
+      "label": "Theo quý",
+      "value": 4,
+      "show": "4 tờ khai"
+     },
+     "delta": "Ít hơn 8 tờ",
+     "caption": "Số tờ khai thuế GTGT phải nộp trong một năm."
+    },
+    {
+     "type": "text",
+     "html": "<p>Nếu hạn nộp tờ khai rơi vào thứ Bảy, Chủ nhật hoặc ngày lễ thì chuyển sang ngày làm việc liền sau. Ví dụ, với công ty đã khai theo quý trong năm 2026, tờ khai quý 4/2026 (tháng 10 đến 12) có hạn gốc 31/01/2027, là Chủ nhật, nên nộp chậm nhất thứ Hai 01/02/2027.</p>"
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/khai-thue-gtgt-theo-quy-2027.png",
+      "alt": "Khai thuế GTGT theo quý hay theo tháng năm 2027: 4 tờ khai so với 12 tờ khai",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Một năm mười hai tờ khai hay chỉ bốn tờ."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Khai thuế thu nhập cá nhân từ tiền lương theo quý",
+       "href": "https://dailythuehungphuc.com/khai-thue-tncn-theo-quy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Công ty của bạn có được chọn khai theo quý không?",
+   "intro": "Muốn khai thuế GTGT theo quý, hãy nhìn vào hai điều: công ty đã hoạt động bao lâu và doanh thu năm ngoái.",
+   "blocks": [
+    {
+     "type": "svg_tree",
+     "root": "Công ty đã hoạt động đủ 12 tháng?",
+     "items": [
+      {
+       "when": "Chưa, mới thành lập",
+       "then": "Được chọn khai theo quý"
+      },
+      {
+       "when": "Đủ, doanh thu năm trước không quá 50 tỷ",
+       "then": "Được chọn tháng hoặc quý"
+      },
+      {
+       "when": "Đủ, doanh thu năm trước trên 50 tỷ",
+       "then": "Khai theo tháng"
+      }
+     ],
+     "alt": "Sơ đồ chọn kỳ khai thuế GTGT: công ty mới thành lập được chọn khai theo quý; công ty đã đủ 12 tháng có doanh thu năm trước không quá 50 tỷ đồng được chọn tháng hoặc quý; trên 50 tỷ đồng khai theo tháng.",
+     "caption": "Công ty mới: sau khi hoạt động đủ 12 tháng thì từ năm sau xét theo mức 50 tỷ."
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Doanh thu 50 tỷ tính thế nào?</b> Cộng doanh thu bán hàng, cung cấp dịch vụ trên tất cả tờ khai thuế GTGT của các kỳ trong năm dương lịch trước. Để chọn cho năm 2027, bạn cộng tờ khai từ tháng 1 đến tháng 12/2026. Tờ khai tháng 12/2026 nộp chậm nhất 20/01/2027, nên con số cả năm chốt được ngay sau đó.</p><p>Đã chọn tháng hoặc quý thì giữ đến hết năm (từ tháng 1 đến tháng 12), trừ khi không đủ điều kiện khai quý.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Thuế GTGT 2027 trở lại 10%: việc cần làm",
+       "href": "https://dailythuehungphuc.com/thue-gtgt-2027/"
+      },
+      {
+       "text": "Hóa đơn từ 5 triệu đồng phải chuyển khoản",
+       "href": "https://dailythuehungphuc.com/hoa-don-tu-5-trieu-chuyen-khoan/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Tiền thuế đi ra khỏi tài khoản khác nhau ra sao?",
+   "intro": "Ví dụ giả định: công ty Minh Phát có thuế GTGT phải nộp của tháng 4, tháng 5 và tháng 6 năm 2027 là 40 triệu đồng mỗi tháng.",
+   "blocks": [
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Khai theo tháng",
+       "rows": [
+        [
+         "Đến 20/05",
+         "40 triệu"
+        ],
+        [
+         "Đến 21/06",
+         "40 triệu"
+        ],
+        [
+         "Đến 20/07",
+         "40 triệu"
+        ],
+        [
+         "Cộng",
+         "120 triệu"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Khai theo quý",
+       "accent": true,
+       "rows": [
+        [
+         "Đến 02/08",
+         "120 triệu"
+        ],
+        [
+         "Cộng",
+         "120 triệu"
+        ]
+       ]
+      }
+     ],
+     "alt": "Ví dụ giả định: khai theo tháng nộp ba lần 40 triệu đồng vào 20/05, 21/06 và 20/07/2027; khai theo quý nộp một lần 120 triệu đồng chậm nhất 02/08/2027.",
+     "caption": "Tổng tiền bằng nhau. Hạn gốc 20/06 là Chủ nhật nên lùi sang 21/06; hạn gốc 31/07 là thứ Bảy nên lùi sang 02/08."
+    },
+    {
+     "type": "text",
+     "html": "<p>Khai theo quý, tiền thuế ở lại công ty lâu hơn. Đổi lại, đến hạn phải có đủ một khoản gấp ba lần (120 triệu thay vì 40 triệu mỗi lần). Công ty dễ tiêu hết tiền thu từ khách thì nên để riêng tiền thuế ra ngay mỗi tháng.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Quyết toán thuế TNDN năm 2026: hạn và tạm nộp 80%",
+       "href": "https://dailythuehungphuc.com/quyet-toan-thue-tndn-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Đang khai theo tháng, muốn khai thuế GTGT theo quý thì làm gì trong tháng 1?",
+   "intro": "Văn bản cần gửi theo mẫu có ký hiệu 01/ĐK-TĐKTT, tên gọi: đề nghị thay đổi kỳ tính thuế từ tháng sang quý. Nơi nhận là cơ quan thuế quản lý trực tiếp công ty.",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Nộp tờ khai tháng 12 trước 20/01"
+      },
+      {
+       "title": "Cộng doanh thu cả năm 2026"
+      },
+      {
+       "title": "Gửi mẫu 01/ĐK-TĐKTT trước 29/01"
+      },
+      {
+       "title": "Chờ thông báo tiếp nhận"
+      }
+     ],
+     "alt": "Bốn bước đổi sang khai theo quý năm 2027: nộp tờ khai tháng 12/2026 chậm nhất 20/01, cộng doanh thu năm 2026, gửi mẫu 01/ĐK-TĐKTT trong ngày 29/01, chờ cơ quan thuế thông báo tiếp nhận.",
+     "caption": "Hạn theo quy định là 31/01. Mốc 29/01 là ngày làm việc cuối trước đó, do Đại Lý Thuế Hưng Phúc (đơn vị làm dịch vụ kế toán) khuyên gửi."
+    },
+    {
+     "type": "text",
+     "html": "<p>Cơ quan thuế sẽ thông báo tiếp nhận hoặc không tiếp nhận. Có thông báo tiếp nhận thì công ty mới chuyển sang nộp tờ khai quý. Mẫu này chỉ dành cho công ty đổi từ tháng sang quý. Công ty đang khai theo quý không dùng mẫu này.</p><p><b>Chọn quý mà không đủ điều kiện thì sao?</b> Công ty phải chuyển về khai tháng từ tháng đầu của quý tiếp theo, nộp lại tờ khai theo tháng cho các quý trước và tính tiền chậm nộp (tiền tính thêm trên số thuế nộp muộn). Vì vậy hãy cộng doanh thu cho đúng trước khi gửi.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Vậy công ty nào nên chọn quý, công ty nào nên ở lại tháng?",
+   "intro": "Đây là gợi ý của Đại Lý Thuế Hưng Phúc, đơn vị làm dịch vụ kế toán, không phải quy định bắt buộc.",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Tình huống của công ty",
+      "Gợi ý"
+     ],
+     "rows": [
+      [
+       "Ít hóa đơn, một người vừa làm kế toán vừa làm việc khác",
+       "Chọn quý: bớt 8 lần nộp tờ khai mỗi năm"
+      ],
+      [
+       "Doanh thu đều, muốn trả thuế từng khoản nhỏ",
+       "Giữ tháng"
+      ],
+      [
+       "Doanh thu đang gần 50 tỷ đồng",
+       "Tính kỹ con số trên tờ khai; chưa chắc thì giữ tháng"
+      ],
+      [
+       "Thường thu tiền khách chậm, cần giữ vốn lâu hơn",
+       "Có thể chọn quý, với điều kiện để riêng tiền thuế hằng tháng"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Khai thuế GTGT theo quý thì vẫn phải ghi sổ và xuất hóa đơn hằng ngày như cũ. Để dồn chứng từ đến cuối quý mới soát thì lỗi khó tìm hơn nhiều.</p><p style=\"font-size:15px\">Căn cứ: Luật Quản lý thuế 108/2025/QH15; Nghị định 252/2026/NĐ-CP; Thông tư 89/2026/TT-BTC (Điều 19). Tổng hợp từ các nguồn nêu cuối bài; xem văn bản chính thức khi áp dụng.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Hồ sơ hoàn thuế GTGT từ 01/7/2026",
+       "href": "https://dailythuehungphuc.com/ho-so-hoan-thue-gtgt-2026/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Hạn gửi đề nghị đổi sang khai thuế GTGT theo quý năm 2027 là ngày nào?",
+   "a": "Chậm nhất ngày 31/01/2027. Ngày này là Chủ nhật, nên hãy gửi xong trong thứ Sáu 29/01/2027."
+  },
+  {
+   "q": "Công ty mới thành lập có được khai theo quý không?",
+   "a": "Có. Công ty mới được chọn khai theo quý. Sau khi hoạt động đủ 12 tháng, từ năm sau xét theo mức doanh thu 50 tỷ đồng."
+  },
+  {
+   "q": "Giữa năm muốn đổi lại có được không?",
+   "a": "Kỳ khai đã chọn được giữ đến hết năm. Riêng trường hợp không đủ điều kiện khai quý thì phải chuyển về khai tháng."
+  },
+  {
+   "q": "Khai theo quý có phải nộp ít thuế hơn không?",
+   "a": "Không. Số thuế không đổi, chỉ khác số lần nộp tờ khai và thời điểm nộp tiền."
+  }
+ ],
+ "cta": {
+  "title": "Chưa chắc công ty nên khai tháng hay quý?",
+  "text": "Hưng Phúc rà doanh thu trên tờ khai và lo hạn nộp hằng kỳ. Kế toán trọn gói từ 900.000 đồng mỗi quý, công ty có vốn nước ngoài từ 3.000.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "khai thuế GTGT theo quý",
+  "secondary_keywords": [
+   "kỳ khai thuế GTGT 2027",
+   "mẫu 01/ĐK-TĐKTT",
+   "doanh thu 50 tỷ khai quý",
+   "hạn nộp tờ khai quý"
+  ],
+  "title": "Khai thuế GTGT theo quý năm 2027: điều kiện và hạn đổi",
+  "description": "Khai thuế GTGT theo quý năm 2027: công ty doanh thu đến 50 tỷ được chọn, gửi đề nghị trước 31/01. Xem so sánh tháng và quý, gọi Hưng Phúc tư vấn.",
+  "slug": "khai-thue-gtgt-theo-quy-2027"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Bảng giá dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"
+  },
+  {
+   "text": "Thông tư 89/2026/TT-BTC (thuvienphapluat.vn)",
+   "href": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-89-2026-TT-BTC-huong-dan-Luat-Quan-ly-thue-va-Nghi-dinh-252-2026-ND-CP-714011.aspx",
+   "ext": true
+  },
+  {
+   "text": "Quy định thời hạn nộp hồ sơ khai thuế (chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-thoi-han-nop-ho-so-khai-thue-119260703120801722.htm",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "so-sanh",
+  "mau": "tim",
+  "tieu_de": "Thuế GTGT 2027: khai tháng hay khai quý?",
+  "nhan": [
+   "Theo tháng: 12 tờ khai",
+   "Theo quý: 4 tờ khai"
+  ],
+  "icon": [
+   "calendar",
+   "file",
+   "coin"
+  ],
+  "alt": "Khai thuế GTGT theo quý hay theo tháng năm 2027: 4 tờ khai so với 12 tờ khai",
+  "caption": "Cùng một số thuế, khác số lần khai."
+ }
+}
