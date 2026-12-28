@@ -1,0 +1,346 @@
+{
+ "bo_cuc": "cam-nang",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "doc-dieu-luat",
+ "keyword": "lương đóng BHXH tối thiểu 2027",
+ "title": "Lương đóng BHXH tối thiểu 2027: ai phải tăng mức đóng và nộp hồ sơ trước ngày nào?",
+ "kicker": "Bảo hiểm xã hội, việc của kế toán lương đầu năm",
+ "lead_kieu": "thuong",
+ "lead": "Lương đóng BHXH tối thiểu 2027 của người làm đủ giờ theo hợp đồng lao động TĂNG từ tháng 01/2027, vì lương tối thiểu vùng tăng: vùng I từ 5.310.000 lên 5.700.000 đồng mỗi tháng. Mức thấp nhất này gọi tắt là mức sàn. Ai đang đóng dưới mức sàn mới thì công ty phải nâng mức đóng, cả công ty và người lao động cùng đóng thêm. Tại TP.HCM, hồ sơ điều chỉnh cần nộp chậm nhất ngày 25/01/2027.",
+ "cap_nhat": "Cập nhật ngày 28/12/2026",
+ "summary": "Từ 01/01/2027 mức lương thấp nhất để đóng bảo hiểm tăng theo lương tối thiểu vùng; doanh nghiệp tại TP.HCM nộp hồ sơ điều chỉnh chậm nhất 25/01/2027.",
+ "hero_q": "",
+ "hero_a": "",
+ "chips": [],
+ "quick_title": "",
+ "quick": [],
+ "image_alt": "Lương đóng BHXH tối thiểu 2027 theo 4 vùng",
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Lương đóng BHXH tối thiểu 2027 của từng vùng là bao nhiêu?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Quy định đọc ra lời thường: lương tối thiểu vùng là mức lương thấp nhất công ty được trả cho người làm theo hợp đồng lao động. Tiền lương dùng để tính bảo hiểm cũng không được thấp hơn mức này, nên nó chính là mức sàn đóng. Cả nước chia bốn vùng theo phường, xã. Công ty hoặc chi nhánh hoạt động ở đâu thì theo vùng ở đó; tra tên phường, xã trong Phụ lục của Nghị định. Mức mới theo Nghị định 399/2026/NĐ-CP ngày 02/11/2026, áp dụng từ 01/01/2027.</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Vùng",
+      "Mức thấp nhất năm 2026",
+      "Từ 01/01/2027",
+      "Tăng thêm"
+     ],
+     "rows": [
+      [
+       "I",
+       "5.310.000",
+       "5.700.000",
+       "390.000"
+      ],
+      [
+       "II",
+       "4.730.000",
+       "5.080.000",
+       "350.000"
+      ],
+      [
+       "III",
+       "4.140.000",
+       "4.450.000",
+       "310.000"
+      ],
+      [
+       "IV",
+       "3.700.000",
+       "4.040.000",
+       "340.000"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Đơn vị tính là đồng mỗi tháng. Mức này dùng cho bảo hiểm xã hội (BHXH), bảo hiểm y tế (BHYT) và bảo hiểm thất nghiệp (BHTN).</p>"
+    },
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/luong-dong-bhxh-toi-thieu-2027.png",
+      "alt": "Lương đóng BHXH tối thiểu 2027 theo 4 vùng: từ 4,04 đến 5,7 triệu đồng",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Mức sàn đi theo địa bàn công ty hoặc chi nhánh hoạt động."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Lương tối thiểu vùng 2027: mức mới 4 vùng và cách tra địa bàn",
+       "href": "https://dailythuehungphuc.com/luong-toi-thieu-vung-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Người nào trong bảng lương phải điều chỉnh, người nào không?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Lấy mức lương đang đăng ký đóng bảo hiểm của từng người, so với mức mới của vùng nơi công ty hoặc chi nhánh của họ hoạt động. Muốn biết có phải nâng mức đóng hay không thì so con số này; lương thực trả thì kiểm tra thêm ở phần ví dụ bên dưới.</p>"
+    },
+    {
+     "type": "svg_tree",
+     "root": "Mức lương đang đóng bảo hiểm của một người",
+     "items": [
+      {
+       "when": "Thấp hơn mức mới của vùng",
+       "then": "Nâng lên ít nhất bằng mức sàn mới, từ tháng 01/2027"
+      },
+      {
+       "when": "Bằng hoặc cao hơn mức mới",
+       "then": "Không bắt buộc tăng chỉ vì lương tối thiểu vùng tăng"
+      }
+     ],
+     "alt": "Sơ đồ: người đang đóng thấp hơn mức mới phải nâng từ tháng 01/2027; người đang đóng bằng hoặc cao hơn không bắt buộc tăng chỉ vì lương tối thiểu vùng tăng",
+     "caption": "Áp dụng cho người làm theo hợp đồng lao động, đủ thời gian làm việc bình thường trong tháng (không phải bán thời gian)."
+    },
+    {
+     "type": "text",
+     "html": "<p>Ví dụ giả định: công ty ở vùng I có chị Mai đang đóng ở mức 5.310.000 đồng và anh Phúc đang đóng ở mức 7.000.000 đồng. Hồ sơ của chị Mai phải nâng lên 5.700.000 đồng. Mức của anh Phúc đã cao hơn sàn mới nên không phải nâng vì đợt này.</p><p>Nếu lương hợp đồng của chị Mai cũng đang là 5.310.000 đồng thì công ty phải tăng cả lương lên ít nhất 5.700.000 đồng, vì đó là lương tối thiểu.</p><p>Đừng chỉ sửa phần mềm bảo hiểm. Hợp đồng lao động, thang lương, bảng lương và quy chế lương còn ghi mức cũ cũng cần sửa cho khớp.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Mỗi người đóng ở mức sàn làm phát sinh thêm bao nhiêu tiền?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Tháng 01/2027, tổng tiền bảo hiểm là 32% mức lương đóng. Công ty chịu 21,5%: 17% bảo hiểm xã hội, 3% y tế, 1% thất nghiệp và 0,5% tai nạn lao động, bệnh nghề nghiệp. Người lao động chịu 10,5%, trừ vào lương: 8% bảo hiểm xã hội, 1,5% y tế, 1% thất nghiệp. Với chị Mai, mức đóng tăng 390.000 đồng.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Công ty đóng thêm",
+       "rows": [
+        [
+         "390.000 x 21,5%",
+         "83.850đ"
+        ]
+       ],
+       "op": "+"
+      },
+      {
+       "title": "Chị Mai đóng thêm",
+       "rows": [
+        [
+         "390.000 x 10,5%",
+         "40.950đ"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Cả hai bên",
+       "accent": true,
+       "rows": [
+        [
+         "Mỗi tháng",
+         "124.800đ"
+        ]
+       ]
+      }
+     ],
+     "alt": "Ví dụ tháng 01/2027: mức đóng tăng 390.000 đồng thì công ty đóng thêm 83.850 đồng, người lao động đóng thêm 40.950 đồng, cộng 124.800 đồng mỗi tháng",
+     "caption": "Một người ở vùng I, từ 5.310.000 lên 5.700.000 đồng."
+    },
+    {
+     "type": "text",
+     "html": "<p>Lương của chị Mai tăng 390.000 đồng, bị trừ thêm 40.950 đồng tiền bảo hiểm, nên tiền thực nhận vẫn tăng 349.050 đồng (chưa tính khoản khác trên bảng lương).</p><p>Công ty có 10 người như chị Mai thì tổng tiền bảo hiểm tăng 1.248.000 đồng trong tháng 01/2027, trong đó công ty chịu 838.500 đồng.</p><p>Từ tháng 02/2027, phần quỹ tai nạn lao động, bệnh nghề nghiệp mà công ty đóng, ở mức áp dụng chung, giảm từ 0,5% còn 0,3% theo Nghị định 424/2026/NĐ-CP. Phần công ty khi đó còn 21,3%, tổng cả hai bên còn 31,8%.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Mức đóng BHXH 2027: tổng 31,8% từ 01/02/2027",
+       "href": "https://dailythuehungphuc.com/muc-dong-bhxh-2027-quy-tai-nan-lao-dong/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Người lương cao có đổi gì không?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Có hai mức trần khác nhau. Trần là mức lương cao nhất bị tính bảo hiểm, phần vượt trần không tính.</p><p>Trần BHXH và BHYT <b>giữ nguyên</b> 50.600.000 đồng, vì không tính theo lương tối thiểu vùng. Trần bảo hiểm thất nghiệp thì <b>tăng</b>, vì bằng 20 lần lương tối thiểu vùng.</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Vùng",
+      "Trần đóng BHTN năm 2026",
+      "Trần đóng BHTN từ 2027"
+     ],
+     "rows": [
+      [
+       "I",
+       "106.200.000",
+       "114.000.000"
+      ],
+      [
+       "II",
+       "94.600.000",
+       "101.600.000"
+      ],
+      [
+       "III",
+       "82.800.000",
+       "89.000.000"
+      ],
+      [
+       "IV",
+       "74.000.000",
+       "80.800.000"
+      ]
+     ]
+    },
+    {
+     "type": "svg_beforeafter",
+     "alt": "Trần lương đóng bảo hiểm thất nghiệp vùng I tăng từ 106,2 triệu đồng lên 114 triệu đồng từ 01/01/2027, tăng 7,8 triệu đồng",
+     "before": {
+      "label": "Năm 2026",
+      "value": 106.2,
+      "show": "106,2 triệu"
+     },
+     "after": {
+      "label": "Từ 2027",
+      "value": 114,
+      "show": "114 triệu"
+     },
+     "delta": "Tăng 7,8 triệu",
+     "caption": "Trần đóng bảo hiểm thất nghiệp ở vùng I, đồng mỗi tháng."
+    },
+    {
+     "type": "text",
+     "html": "<p>Ví dụ: một giám đốc làm theo hợp đồng lao động ở vùng I, lương 120.000.000 đồng. Lương của người này không đổi. Chỉ phần lương bị tính bảo hiểm thất nghiệp tăng từ 106.200.000 lên 114.000.000 đồng, tức thêm 7.800.000 đồng. Bảo hiểm thất nghiệp thu 1% mỗi bên, nên người này bị trừ thêm 78.000 đồng và công ty đóng thêm 78.000 đồng mỗi tháng. Phần bảo hiểm xã hội và y tế giữ nguyên.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Trần đóng BHXH 50,6 triệu đồng: ai đóng theo mức này",
+       "href": "https://dailythuehungphuc.com/tran-dong-bhxh-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Công ty ở TP.HCM chưa kịp nộp hồ sơ trước 25/01 thì sao?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Bảo hiểm xã hội TP.HCM có Thông báo 10865/TB-BHXH. Nếu đến ngày 25/01/2027 đơn vị chưa nộp hồ sơ điều chỉnh, cơ quan này <b>tạm nâng</b> mức đóng thấp nhất lên bằng lương tối thiểu vùng mới cho đến khi nhận được hồ sơ.</p><p>Tạm nâng không thay cho hồ sơ của công ty. Công ty vẫn phải lập danh sách điều chỉnh (mẫu D02-LT là danh sách người tham gia bảo hiểm, ghi mức lương mới của từng người) và gửi qua phần mềm bảo hiểm xã hội đang dùng.</p><p>Hạn 25/01 là của TP.HCM. Công ty đóng bảo hiểm ở tỉnh khác thì xem thông báo của bảo hiểm xã hội tỉnh đó.</p>"
+    },
+    {
+     "type": "text",
+     "html": "<p>Thứ tự nên làm trong tháng 01: lọc những người đang đóng dưới mức mới; sửa hợp đồng hoặc phụ lục và bảng lương; gửi hồ sơ điều chỉnh; đối chiếu thông báo số tiền phải đóng của tháng 01 với bảng lương.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Phạt chậm đóng và trốn đóng BHXH: mức phạt và cách tránh",
+       "href": "https://dailythuehungphuc.com/phat-cham-dong-bhxh-2026/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Lương đóng BHXH tối thiểu 2027 ở TP.HCM là bao nhiêu?",
+   "a": "Tùy phường, xã nơi công ty hoặc chi nhánh hoạt động thuộc vùng nào: vùng I 5.700.000 đồng, vùng II 5.080.000 đồng, vùng III 4.450.000 đồng, vùng IV 4.040.000 đồng. Tra địa bàn trong phụ lục Nghị định 399/2026/NĐ-CP."
+  },
+  {
+   "q": "Đang đóng cao hơn mức mới có phải tăng theo không?",
+   "a": "Không bắt buộc tăng mức đóng chỉ vì lương tối thiểu vùng tăng."
+  },
+  {
+   "q": "Trần đóng BHXH có tăng từ 01/01/2027 không?",
+   "a": "Không. Trần BHXH và BHYT vẫn là 50.600.000 đồng. Trần bảo hiểm thất nghiệp mới tăng theo lương tối thiểu vùng."
+  },
+  {
+   "q": "Hạn nộp hồ sơ điều chỉnh tại TP.HCM là ngày nào?",
+   "a": "Chậm nhất ngày 25/01/2027 theo Thông báo 10865/TB-BHXH của Bảo hiểm xã hội TP.HCM."
+  }
+ ],
+ "cta": {
+  "title": "Bảng lương đầu năm còn người đóng dưới mức mới?",
+  "text": "Hưng Phúc lo kế toán, lương và hồ sơ bảo hiểm cho công ty. Kế toán trọn gói từ 900.000 đồng mỗi quý, công ty có vốn nước ngoài từ 3.000.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "lương đóng BHXH tối thiểu 2027",
+  "secondary_keywords": [
+   "mức đóng bảo hiểm 2027 theo lương tối thiểu vùng",
+   "trần bảo hiểm thất nghiệp 2027",
+   "điều chỉnh D02-LT đầu năm",
+   "hạn 25/01/2027 BHXH TP.HCM"
+  ],
+  "title": "Lương đóng BHXH tối thiểu 2027: ai phải tăng, hạn nào?",
+  "description": "Lương đóng BHXH tối thiểu 2027 tăng theo lương tối thiểu vùng: ai phải điều chỉnh, tốn thêm bao nhiêu, hạn 25/01 ở TP.HCM. Gọi Hưng Phúc tư vấn.",
+  "slug": "luong-dong-bhxh-toi-thieu-2027"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Bảng giá dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"
+  },
+  {
+   "text": "Mức đóng khi lương tối thiểu vùng tăng (chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/tu-01-01-2027-luong-toi-thieu-vung-tang-muc-dong-bhxh-bhyt-bhtn-thay-doi-the-nao-11926122517354808.htm",
+   "ext": true
+  },
+  {
+   "text": "Thông báo của BHXH TP.HCM (luatvietnam.vn)",
+   "href": "https://luatvietnam.vn/tin-van-ban-moi/tphcm-cham-nhat-ngay-25-01-2027-doanh-nghiep-phai-nop-ho-so-dieu-chinh-muc-luong-dong-bhxh-thap-nhat-186-117267-article.html",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "tai-lieu",
+  "mau": "luc",
+  "tieu_de": "Đóng bảo hiểm 2027 theo lương tối thiểu mới",
+  "nhan": [
+   "Vùng I: 5,7 triệu",
+   "So từng người",
+   "TP.HCM: trước 25/01"
+  ],
+  "icon": [
+   "file",
+   "calendar",
+   "coin"
+  ],
+  "alt": "Lương đóng BHXH tối thiểu 2027 theo 4 vùng: từ 4,04 đến 5,7 triệu đồng",
+  "caption": "Mức sàn đi theo địa bàn công ty hoặc chi nhánh hoạt động."
+ }
+}
