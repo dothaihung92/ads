@@ -1,0 +1,317 @@
+{
+ "bo_cuc": "sach-bao",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "tinh-huong",
+ "keyword": "quyết toán thuế TNCN 2026",
+ "title": "Quyết toán thuế TNCN 2026: nhân viên nào được ủy quyền cho công ty?",
+ "kicker": "Chuẩn bị từ cuối năm cho kế toán lương",
+ "lead_kieu": "tinh-huong",
+ "lead": "Cuối năm, chị kế toán phát giấy ủy quyền cho cả công ty. Một nhân viên hỏi: \"Em có hóa đơn học phí của con, ký giấy này thì có được trừ không?\". Câu trả lời là không: giấy ủy quyền không giúp trừ được học phí. Khi quyết toán thuế TNCN 2026, ai muốn trừ tiền học, tiền khám chữa bệnh hay tiền từ thiện thì phải tự quyết toán với cơ quan thuế, không ủy quyền cho công ty được.",
+ "cap_nhat": "Cập nhật ngày 29/12/2026",
+ "summary": "Ai được ủy quyền cho công ty quyết toán thuế TNCN 2026, ai phải tự làm, và công ty cần hỏi nhân viên những gì trước hạn 31/3/2027.",
+ "hero_q": "",
+ "hero_a": "",
+ "chips": [],
+ "quick_title": "",
+ "quick": [],
+ "image_alt": "Quyết toán thuế TNCN 2026: ai được ủy quyền cho công ty, ai phải tự làm",
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Ai được ủy quyền quyết toán thuế TNCN 2026 cho công ty?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p><b>Quyết toán thuế</b> là tính lại thuế của cả năm một lần: nộp thừa thì được hoàn hoặc trừ vào kỳ sau, nộp thiếu thì nộp thêm. <b>Ủy quyền</b> là nhân viên giao cho công ty làm việc này thay mình. Quy định nằm ở Điều 51 Nghị định 253/2026/NĐ-CP. Điều kiện chính để ủy quyền: lương theo hợp đồng lao động từ 3 tháng trở lên chỉ ở một công ty và còn làm ở đó khi quyết toán. Quy định mới áp dụng cho tiền lương cả năm 2026, tính từ tháng 1, dù Nghị định có hiệu lực từ ngày 01/7/2026.</p>"
+    },
+    {
+     "type": "svg_tree",
+     "root": "Nhân viên này thuộc trường hợp nào?",
+     "items": [
+      {
+       "when": "Lương hợp đồng từ 3 tháng ở 2 công ty, hoặc đã nghỉ việc",
+       "then": "Không ủy quyền được"
+      },
+      {
+       "when": "Muốn trừ học phí, chữa bệnh, từ thiện, hoặc xin giảm thuế",
+       "then": "Tự quyết toán"
+      },
+      {
+       "when": "Lương hợp đồng chỉ 1 công ty, còn làm ở đó, không xin trừ thêm",
+       "then": "Được ủy quyền"
+      }
+     ],
+     "alt": "Sơ đồ ba trường hợp: có lương theo hợp đồng từ 3 tháng trở lên ở hai công ty, hoặc đã nghỉ việc, thì không ủy quyền được; muốn trừ học phí, tiền chữa bệnh, từ thiện hoặc xin giảm thuế thì tự quyết toán; lương hợp đồng chỉ ở một công ty, còn làm ở đó và không xin trừ thêm thì được ủy quyền",
+     "caption": "Người được ủy quyền mà có thêm khoản ngoài lương: khoản đó phải đã bị trừ 10% và bình quân không quá 15 triệu đồng một tháng."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Khai thuế thu nhập cá nhân từ lương theo quý",
+       "href": "https://dailythuehungphuc.com/khai-thue-tncn-theo-quy/"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Làm chưa đủ 12 tháng",
+     "text": "vẫn được ủy quyền nếu đạt điều kiện ở trên. Người được chuyển sang công ty mới do công ty cũ sáp nhập, chia, tách, hoặc chuyển trong cùng một hệ thống, vẫn được ủy quyền cho công ty mới. Riêng người xin giảm thuế vì thiên tai, dịch bệnh, hỏa hoạn, tai nạn hoặc bệnh hiểm nghèo (một khoản giảm thuế riêng) thì phải tự quyết toán."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Ví dụ bốn nhân viên ở công ty An Phát",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/quyet-toan-thue-tncn-2026.png",
+      "alt": "Quyết toán thuế TNCN 2026: ai được ủy quyền cho công ty, ai phải tự làm",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Hỏi nhân viên trước, lập hồ sơ sau."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nhân viên",
+      "Tình huống năm 2026",
+      "Cách làm"
+     ],
+     "rows": [
+      [
+       "Chị Lan",
+       "Chỉ có lương ở An Phát, cả năm",
+       "Ủy quyền được"
+      ],
+      [
+       "Anh Minh",
+       "Vào làm từ tháng 6, trước đó không đi làm",
+       "Ủy quyền được"
+      ],
+      [
+       "Anh Tú",
+       "Dạy thêm ở trung tâm khác, không ký hợp đồng lao động, đã bị trừ 10%",
+       "Ủy quyền được (bình quân 8 triệu đồng/tháng)"
+      ],
+      [
+       "Chị Hoa",
+       "Muốn trừ học phí của con",
+       "Tự quyết toán"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Anh Minh</b> vào làm từ tháng 6 nhưng khi quyết toán vẫn được <b>giảm trừ cho bản thân đủ 12 tháng</b>. Mức này là 15,5 triệu đồng một tháng, nên cả năm là 186 triệu đồng. Giảm trừ là số tiền được bớt ra trước khi tính thuế. Nghị định cho người chưa được trừ đủ 12 tháng được trừ đủ khi quyết toán. Nếu trước tháng 6 anh đã có lương theo hợp đồng ở công ty khác thì anh có hai nơi trả lương, không còn thuộc diện được ủy quyền.</p><p><b>Anh Tú</b> có hợp đồng lao động ở An Phát. Ngoài ra, anh dạy thêm cho một trung tâm. Trung tâm không ký hợp đồng lao động với anh, trả tiền dạy 8 triệu đồng mỗi tháng và đã trừ 10% thuế. Khoản ngoài lương này bình quân 8 triệu đồng một tháng, không quá mức 15 triệu. Vì vậy anh không phải quyết toán phần đó và vẫn ủy quyền phần lương cho An Phát. Nếu khoản ngoài lương bình quân trên 15 triệu đồng một tháng thì anh không còn thuộc diện được ủy quyền.</p><p>Vì sao trung tâm trừ 10%: ai trả tiền từ 5 triệu đồng một lần cho người không ký hợp đồng lao động, hoặc ký dưới 3 tháng, thì phải giữ lại 10% nộp thuế.</p><p><small>Công ty và bốn người trên là ví dụ giả định. Cả bốn đều ký hợp đồng lao động từ 3 tháng trở lên với An Phát và còn làm việc khi quyết toán.</small></p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Giảm trừ gia cảnh 2026: mức mới và cách tính",
+       "href": "https://dailythuehungphuc.com/giam-tru-gia-canh-2026/"
+      },
+      {
+       "text": "Đăng ký người phụ thuộc trước ngày 31/12",
+       "href": "https://dailythuehungphuc.com/dang-ky-nguoi-phu-thuoc-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Chị Hoa tự quyết toán thì bớt được bao nhiêu thuế?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Từ kỳ tính thuế 2026, người có lương được trừ thêm tiền khám chữa bệnh và tiền học của chính mình và người phụ thuộc (ví dụ con đã đăng ký). Mỗi khoản có mức tối đa trong một năm.</p>"
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "big": "23 triệu",
+       "small": "Tổng tối đa một năm cho khám chữa bệnh trong nước, thuộc danh mục bảo hiểm y tế chi trả"
+      },
+      {
+       "big": "24 triệu",
+       "small": "Tổng tối đa một năm cho học phí, đào tạo tại cơ sở giáo dục trong nước"
+      }
+     ]
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Học phí được trừ",
+       "rows": [
+        [
+         "Cả năm",
+         "24 triệu"
+        ]
+       ],
+       "op": "×"
+      },
+      {
+       "title": "Thuế suất",
+       "rows": [
+        [
+         "Giả sử",
+         "10%"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Thuế bớt đi",
+       "accent": true,
+       "rows": [
+        [
+         "Chị Hoa",
+         "2,4 triệu"
+        ]
+       ]
+      }
+     ],
+     "alt": "Ví dụ giả định: chị Hoa được trừ 24 triệu đồng học phí, phần thu nhập này đang chịu thuế suất 10%, thuế giảm 2,4 triệu đồng",
+     "caption": "Số tiền thuế bớt thay đổi theo mức thuế suất của từng người."
+    },
+    {
+     "type": "text",
+     "html": "<p>Hình trên giả sử 24 triệu đồng học phí của chị Hoa đều rơi vào mức thuế suất (tỷ lệ thuế) 10%. Khi được trừ, thuế của chị bớt 2,4 triệu đồng.</p><p>Muốn được trừ, chị cần ba điều. Một, có hóa đơn, chứng từ; riêng tiền khám chữa bệnh cần thêm bảng kê chi phí của cơ sở y tế. Hai, giấy tờ ghi thông tin của chị hoặc người phụ thuộc. Ba, chỉ tính phần tiền chị hoặc người phụ thuộc tự trả: phần bảo hiểm, công ty, quỹ hỗ trợ hay người khác đã trả thay thì không được trừ.</p><p>Tiền đóng góp từ thiện, khuyến học vào quỹ, tổ chức được Nhà nước cho phép và có chứng từ cũng được trừ, và cũng phải tự quyết toán. Tiền chi năm nào trừ vào năm đó, nên gom chứng từ năm 2026 ngay từ bây giờ.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Thưởng Tết 2027: thuế, bảo hiểm và chi phí được trừ",
+       "href": "https://dailythuehungphuc.com/thuong-tet-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Kế toán chuẩn bị gì từ nay đến ngày 31/3/2027?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Hỏi từng người",
+       "text": "Năm 2026 có lương ở nơi nào khác không; có thu nhập nào đã bị trừ 10%, tổng bao nhiêu; có muốn trừ học phí, tiền khám chữa bệnh, từ thiện không."
+      },
+      {
+       "title": "Chia hai danh sách",
+       "text": "Một danh sách ủy quyền cho công ty, một danh sách tự quyết toán. Người tự làm có hạn nộp khác hạn của công ty, nên nhắc họ hỏi cơ quan thuế sớm."
+      },
+      {
+       "title": "Nhận giấy ủy quyền",
+       "text": "Chỉ nhận của người đạt điều kiện."
+      },
+      {
+       "title": "Nộp hồ sơ",
+       "text": "Công ty nộp hồ sơ quyết toán thuế TNCN 2026 chậm nhất thứ Tư 31/3/2027."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "info",
+     "title": "Tờ khai mấy tháng đầu năm thì sao?",
+     "text": "Tờ khai thuế đã nộp trước ngày 01/7/2026 theo quy định cũ thì không phải làm lại. Khi quyết toán, thuế của cả năm 2026 được tính lại theo quy định mới, chênh lệch được điều chỉnh lúc đó. Vì vậy đừng lấy tổng thuế trên các tờ khai làm số thuế phải nộp cả năm."
+    },
+    {
+     "type": "checklist",
+     "items": [
+      "Hóa đơn, chứng từ năm 2026 của người tự quyết toán",
+      "Giấy ủy quyền của người đủ điều kiện",
+      "Số thuế đã khấu trừ của từng người trong năm"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Nghỉ việc ở công ty trước khi quyết toán thì có ủy quyền cho công ty cũ được không?",
+   "a": "Không thuộc trường hợp được ủy quyền, vì điều kiện là đang làm việc tại công ty đó vào lúc quyết toán, trừ khi được điều chuyển do sáp nhập, chia, tách hoặc trong cùng một hệ thống."
+  },
+  {
+   "q": "Đã nộp thừa thuế mà không cần lấy lại thì có phải quyết toán không?",
+   "a": "Không. Người đã nộp thừa mà không yêu cầu hoàn tiền hay trừ sang kỳ sau thì không phải quyết toán. Muốn lấy lại tiền thì phải quyết toán."
+  },
+  {
+   "q": "Có học phí 30 triệu đồng thì được trừ hết không?",
+   "a": "Không. Khoản chi giáo dục và đào tạo được trừ tối đa 24 triệu đồng một năm, và người muốn trừ phải tự quyết toán."
+  },
+  {
+   "q": "Công ty phải nộp quyết toán thuế TNCN năm 2026 chậm nhất khi nào?",
+   "a": "Chậm nhất thứ Tư, ngày 31/3/2027."
+  }
+ ],
+ "cta": {
+  "title": "Cần người làm quyết toán thuế cho cả công ty?",
+  "text": "Hưng Phúc rà bảng lương, lập danh sách ủy quyền và hồ sơ quyết toán cho công ty. Kế toán trọn gói từ 900.000 đồng mỗi quý, công ty có vốn nước ngoài từ 3.000.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "quyết toán thuế TNCN 2026",
+  "secondary_keywords": [
+   "ủy quyền quyết toán thuế TNCN",
+   "giảm trừ học phí tiền khám chữa bệnh khi tính thuế",
+   "thu nhập vãng lai 15 triệu",
+   "hạn quyết toán thuế TNCN 31/3/2027"
+  ],
+  "title": "Quyết toán thuế TNCN 2026: ai được ủy quyền công ty?",
+  "description": "Quyết toán thuế TNCN 2026: ai được ủy quyền cho công ty, ai phải tự làm để trừ học phí, tiền chữa bệnh. Hạn công ty 31/3/2027. Gọi Hưng Phúc tư vấn.",
+  "slug": "quyet-toan-thue-tncn-2026"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ quyết toán thuế",
+   "href": "https://dailythuehungphuc.com/dich-vu-quyet-toan-thue/"
+  },
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Toàn văn Nghị định 253/2026/NĐ-CP (datafiles.chinhphu.vn)",
+   "href": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/253-ndcp.signed.pdf",
+   "ext": true
+  },
+  {
+   "text": "Giới thiệu Nghị định 253/2026/NĐ-CP (xaydungchinhsach.chinhphu.vn)",
+   "href": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-253-2026-nd-cp-huong-dan-thi-hanh-luat-thue-thu-nhap-ca-nhan-119260713171348107.htm",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "tai-lieu",
+  "mau": "tim",
+  "tieu_de": "Quyết toán thuế TNCN 2026",
+  "nhan": [
+   "Một nơi trả lương",
+   "Trừ học phí: tự làm",
+   "Công ty: hạn 31/3"
+  ],
+  "icon": [
+   "file",
+   "coin",
+   "calendar"
+  ],
+  "alt": "Quyết toán thuế TNCN 2026: ai được ủy quyền cho công ty, ai phải tự làm",
+  "caption": "Hỏi nhân viên trước, lập hồ sơ sau."
+ }
+}
