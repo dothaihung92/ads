@@ -36,3 +36,5 @@ Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình
 | 2026-12-28 | https://dailythuehungphuc.com/khai-thue-gtgt-theo-quy-2027/ | ⏳ chờ gửi | | 0 | |
 | 2026-12-29 | https://dailythuehungphuc.com/luong-dong-bhxh-toi-thieu-2027/ | ⏳ chờ gửi | | 0 | |
 | 2026-12-29 | https://dailythuehungphuc.com/the-bhyt-2027-cong-ty-cham-dong/ | ⏳ chờ gửi | | 0 | |
+| 2026-12-30 | https://dailythuehungphuc.com/han-nop-thue-thang-1-2027/ | ⏳ chờ gửi | | 0 | |
+| 2026-12-30 | https://dailythuehungphuc.com/quyet-toan-thue-tncn-2026/ | ⏳ chờ gửi | | 0 | |
