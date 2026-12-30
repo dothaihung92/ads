@@ -1,0 +1,330 @@
+{
+ "bo_cuc": "doc-sach",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "quy-trinh-tung-buoc",
+ "keyword": "hạn nộp thuế tháng 1/2027",
+ "title": "Hạn nộp thuế tháng 1/2027: công ty làm việc gì trước 20/01, việc gì để đến 01/02?",
+ "kicker": "Sổ việc đầu năm của kế toán công ty",
+ "lead_kieu": "thuong",
+ "lead": "Hạn nộp thuế tháng 1/2027 có hai ngày chính. Công ty khai theo tháng nộp tờ khai và tiền thuế của tháng 12/2026 chậm nhất thứ Tư 20/01/2027. Công ty khai theo quý nộp tờ khai và tiền thuế của quý 4/2026 (tháng 10 đến 12) chậm nhất thứ Hai 01/02/2027. Ba việc khác nên xong trong thứ Sáu 29/01.",
+ "cap_nhat": "Cập nhật ngày 30/12/2026",
+ "summary": "Công ty khai tháng nộp chậm nhất 20/01/2027, khai quý nộp chậm nhất 01/02/2027; bảo hiểm tháng 12 và tạm nộp thuế thu nhập doanh nghiệp nên xong trong 29/01.",
+ "hero_q": "",
+ "hero_a": "",
+ "chips": [],
+ "quick_title": "",
+ "quick": [],
+ "image_alt": "Hạn nộp thuế tháng 1/2027: lịch ngày 20/01, 29/01 và 01/02 cho công ty",
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Một bảng cho cả tháng 01, rồi xác định công ty khai theo tháng hay quý",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/han-nop-thue-thang-1-2027-1.png",
+      "alt": "Hạn nộp thuế tháng 1/2027: lịch ngày 20/01, 29/01 và 01/02 cho công ty",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Hai hạn nộp tờ khai và một ngày nên xong việc."
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Kỳ khai</b> là khoảng thời gian mà mỗi tờ khai gom số liệu: một tháng, hoặc một quý (ba tháng). Mở cổng thuế điện tử, xem tờ khai thuế giá trị gia tăng gần nhất ghi \"tháng\" hay \"quý\" là biết.</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Mốc",
+      "Việc",
+      "Ai làm"
+     ],
+     "rows": [
+      [
+       "Thứ Tư 20/01",
+       "Nộp tờ khai và tiền thuế tháng 12/2026",
+       "Công ty khai theo tháng"
+      ],
+      [
+       "Thứ Sáu 29/01",
+       "Chuyển tiền bảo hiểm tháng 12, tạm nộp thuế thu nhập doanh nghiệp quý 4, gửi đề nghị đổi kỳ khai nếu cần",
+       "Công ty có đóng bảo hiểm, có lãi phải tạm nộp, hoặc muốn đổi kỳ khai"
+      ],
+      [
+       "Thứ Hai 01/02",
+       "Nộp tờ khai và tiền thuế quý 4/2026",
+       "Công ty khai theo quý"
+      ]
+     ]
+    },
+    {
+     "type": "svg_tree",
+     "root": "Tờ khai thuế của công ty ghi kỳ nào?",
+     "items": [
+      {
+       "when": "Ghi theo tháng",
+       "then": "Kỳ tháng 12: hạn thứ Tư 20/01/2027"
+      },
+      {
+       "when": "Ghi theo quý",
+       "then": "Kỳ quý 4: hạn thứ Hai 01/02/2027"
+      }
+     ],
+     "alt": "Sơ đồ: khai theo tháng thì tờ khai tháng 12/2026 có hạn 20/01/2027; khai theo quý thì tờ khai quý 4/2026 có hạn 01/02/2027",
+     "caption": "Tiền thuế giá trị gia tăng và thuế thu nhập cá nhân nộp cùng ngày với tờ khai."
+    },
+    {
+     "type": "text",
+     "html": "<p>Theo Nghị định 252/2026/NĐ-CP, tờ khai tháng nộp chậm nhất ngày 20 của tháng sau. Tờ khai quý nộp chậm nhất ngày cuối cùng của tháng đầu quý sau. Ngày cuối đó là 31/01/2027, rơi vào Chủ nhật. Hạn tờ khai rơi vào ngày nghỉ thì chuyển sang ngày làm việc kế tiếp, tức 01/02.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Khai thuế GTGT theo tháng hay theo quý năm 2027: công ty nên chọn cách nào?",
+       "href": "https://dailythuehungphuc.com/khai-thue-gtgt-theo-quy-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Đến thứ Tư 20/01: tờ khai tháng 12 gồm những việc gì?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Gom đủ hóa đơn tháng 12",
+       "text": "Hóa đơn bán ra và hóa đơn mua vào của tháng 12."
+      },
+      {
+       "title": "Rà hóa đơn thuế suất 8%",
+       "text": "Một số loại hàng, dịch vụ (không phải tất cả) được giảm thuế giá trị gia tăng còn 8% nếu giao đến hết 31/12/2026. Hàng giao từ 01/01/2027 tăng trở lại 10%. Vì vậy tờ khai tháng 12 (hoặc quý 4) là tờ khai cuối còn hàng 8%: công ty có bán hàng 8% thì nộp kèm bảng kê giảm thuế (mẫu số 01 của Nghị định 174/2025/NĐ-CP)."
+      },
+      {
+       "title": "Nộp tờ khai thuế giá trị gia tăng",
+       "text": "Công ty tính thuế theo cách khấu trừ (lấy thuế của hàng bán ra trừ thuế của hàng mua vào) dùng mẫu 01/GTGT. Công ty đang hoạt động mà tháng đó không bán, không mua gì vẫn phải nộp, ghi số 0."
+      },
+      {
+       "title": "Nộp tờ khai thuế thu nhập cá nhân",
+       "text": "Áp dụng khi công ty có giữ lại (khấu trừ) thuế trên lương của nhân viên trong kỳ. Khai theo tháng thì hạn cũng là 20/01, khai theo quý thì hạn là 01/02."
+      },
+      {
+       "title": "Nộp tiền thuế",
+       "text": "Hạn nộp tiền cùng ngày với hạn nộp tờ khai. Công ty khai theo quý làm các bước trên cho cả ba tháng 10, 11, 12."
+      }
+     ]
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Thuế GTGT 2027 trở lại 10% từ 01/01: công ty cần làm gì?",
+       "href": "https://dailythuehungphuc.com/thue-gtgt-2027/"
+      },
+      {
+       "text": "Công ty sửa tờ khai GTGT trên HTKK 5.8.8",
+       "href": "https://dailythuehungphuc.com/nang-cap-htkk-5-8-8/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Ba việc nên xong trong thứ Sáu 29/01, đừng để qua cuối tuần",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Việc",
+      "Giấy tờ, thao tác",
+      "Mốc"
+     ],
+     "rows": [
+      [
+       "Đóng bảo hiểm xã hội, y tế, thất nghiệp tháng 12/2026",
+       "Đối chiếu thông báo số tiền phải đóng rồi chuyển khoản",
+       "Hạn là ngày cuối tháng 01; ngày đó là Chủ nhật, nên chuyển trong 29/01"
+      ],
+      [
+       "Tạm nộp thuế thu nhập doanh nghiệp quý 4/2026",
+       "Ước tính lãi cả năm, nộp tiền vào ngân sách, không có tờ khai quý",
+       "Hạn vào cuối tháng 01; nên nộp trong 29/01"
+      ],
+      [
+       "Đổi từ khai tháng sang khai quý cho năm 2027, nếu doanh thu năm 2026 từ 50 tỷ đồng trở xuống",
+       "Gửi văn bản đề nghị mẫu 01/ĐK-TĐKTT cho cơ quan thuế",
+       "Hạn 31/01 (Chủ nhật); nên gửi trong 29/01"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Tạm nộp</b> là đóng trước một phần thuế thu nhập doanh nghiệp (thuế tính trên lãi) của cả năm, rồi đến khi quyết toán mới chốt số chính thức. Tổng tiền tạm nộp của bốn quý phải đạt ít nhất 80% số thuế quyết toán cả năm.</p><p>Ví dụ giả định: thuế cả năm 2026 của công ty là 100.000.000 đồng, ba quý đầu đã nộp 55.000.000 đồng.</p><p>Nếu tổng tạm nộp thấp hơn mức 80% đó, phần thiếu bị tính <b>tiền chậm nộp</b> 0,03% cho mỗi ngày, đếm từ sau ngày hết hạn đến ngày nộp. Ví dụ thiếu 25.000.000 đồng trong 10 ngày: 25.000.000 x 0,03% x 10 = 75.000 đồng.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Mức tối thiểu",
+       "rows": [
+        [
+         "80% của 100 triệu",
+         "80.000.000đ"
+        ]
+       ],
+       "op": "-"
+      },
+      {
+       "title": "Đã nộp",
+       "rows": [
+        [
+         "Ba quý đầu",
+         "55.000.000đ"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Quý 4 nộp ít nhất",
+       "accent": true,
+       "rows": [
+        [
+         "Trước 29/01",
+         "25.000.000đ"
+        ]
+       ]
+      }
+     ],
+     "alt": "Ví dụ giả định: 80% của 100.000.000 đồng là 80.000.000 đồng, trừ 55.000.000 đồng đã nộp, quý 4 nộp ít nhất 25.000.000 đồng",
+     "caption": "Nộp nhiều hơn mức tối thiểu vẫn được."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Quyết toán thuế TNDN năm 2026: hạn 31/3/2027 và tạm nộp 80%",
+       "href": "https://dailythuehungphuc.com/quyet-toan-thue-tndn-2026/"
+      },
+      {
+       "text": "Công ty chậm đóng bảo hiểm đến 31/12, thẻ BHYT 2027 ra sao?",
+       "href": "https://dailythuehungphuc.com/the-bhyt-2027-cong-ty-cham-dong/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Sau đợt hạn nộp thuế tháng 1/2027: 01/02 và các mốc ghi tiếp vào lịch",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Công ty khai theo quý nộp tờ khai quý 4/2026 (tháng 10, 11, 12) và tiền thuế đi kèm chậm nhất 01/02/2027: thuế giá trị gia tăng, và thuế thu nhập cá nhân nếu có khấu trừ trong quý.</p>"
+    },
+    {
+     "type": "callout",
+     "title": "Lệ phí môn bài:",
+     "text": "khoản công ty từng đóng đầu mỗi năm đã bỏ từ 01/01/2026 theo Nghị quyết 198/2025/QH15, nên đầu năm 2027 không phải khai, không phải đóng. Nợ môn bài của các năm trước là chuyện khác, cần rà riêng."
+    },
+    {
+     "type": "text",
+     "html": "<p>Xong đợt này, hãy ghi tiếp vào lịch: công ty khai theo tháng nộp tờ khai tháng 01/2027 chậm nhất thứ Hai 22/02/2027, vì ngày 20/02 là thứ Bảy. Hồ sơ quyết toán thuế năm 2026 nộp chậm nhất 31/3/2027.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Khai thuế TNCN từ tiền lương theo quý: hạn quý 4/2026",
+       "href": "https://dailythuehungphuc.com/khai-thue-tncn-theo-quy/"
+      },
+      {
+       "text": "Công ty được xóa nợ lệ phí môn bài trong trường hợp nào?",
+       "href": "https://dailythuehungphuc.com/nghi-quyet-63-xoa-no-mon-bai/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Hạn nộp thuế tháng 1/2027 của công ty khai theo tháng là ngày nào?",
+   "a": "Chậm nhất thứ Tư 20/01/2027, cho cả tờ khai và tiền thuế của tháng 12/2026."
+  },
+  {
+   "q": "Vì sao tờ khai quý 4/2026 được nộp đến ngày 01/02?",
+   "a": "Hạn theo quy định là 31/01/2027, ngày này là Chủ nhật nên chuyển sang ngày làm việc kế tiếp, thứ Hai 01/02/2027."
+  },
+  {
+   "q": "Trong tháng công ty không bán, không mua gì thì có phải nộp tờ khai GTGT không?",
+   "a": "Công ty đang hoạt động vẫn phải nộp tờ khai thuế giá trị gia tăng của kỳ đó, ghi số 0."
+  },
+  {
+   "q": "Đầu năm 2027 có phải đóng lệ phí môn bài không?",
+   "a": "Không. Lệ phí môn bài đã bỏ từ 01/01/2026 theo Nghị quyết 198/2025/QH15."
+  }
+ ],
+ "cta": {
+  "title": "Muốn có người giữ lịch nộp thuế giúp công ty?",
+  "text": "Hưng Phúc làm kế toán trọn gói từ 900.000 đồng mỗi quý, công ty có vốn nước ngoài từ 3.000.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "hạn nộp thuế tháng 1/2027",
+  "secondary_keywords": [
+   "lịch nộp thuế tháng 1/2027",
+   "hạn nộp tờ khai quý 4/2026",
+   "hạn nộp tờ khai tháng 12/2026",
+   "tạm nộp thuế TNDN quý 4/2026"
+  ],
+  "title": "Hạn nộp thuế tháng 1/2027: 20/01 và 01/02 nộp gì?",
+  "description": "Hạn nộp thuế tháng 1/2027: khai tháng nộp trước 20/01, khai quý trước 01/02. Xem việc nên xong trong 29/01 và ví dụ tạm nộp. Gọi Hưng Phúc tư vấn.",
+  "slug": "han-nop-thue-thang-1-2027"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Bảng giá dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"
+  },
+  {
+   "text": "Thời hạn nộp hồ sơ khai thuế từ 01/7/2026 (VOV)",
+   "href": "http://vov.vn/kinh-te/10-moc-thoi-han-nop-ho-so-khai-thue-nguoi-nop-thue-can-luu-y-tu-172026-post1315704.vov",
+   "ext": true
+  },
+  {
+   "text": "Nghị định 252/2026/NĐ-CP (Cổng Pháp luật quốc gia)",
+   "href": "https://phapluat.gov.vn/legal-documents/707293a0-7e95-11f1-92ba-458411ee268a",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "truc",
+  "mau": "tim",
+  "tieu_de": "Hạn nộp thuế tháng 1/2027",
+  "nhan": [
+   "20/01: khai tháng",
+   "29/01: việc nên xong",
+   "01/02: khai quý"
+  ],
+  "icon": [
+   "calendar",
+   "coin",
+   "file"
+  ],
+  "alt": "Hạn nộp thuế tháng 1/2027: lịch ngày 20/01, 29/01 và 01/02 cho công ty",
+  "caption": "Hai hạn nộp tờ khai và một ngày nên xong việc."
+ }
+}
