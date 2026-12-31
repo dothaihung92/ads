@@ -1,0 +1,364 @@
+{
+ "bo_cuc": "cam-nang",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "hoi-dap-thang",
+ "keyword": "miễn lập hồ sơ giao dịch liên kết",
+ "title": "Miễn lập hồ sơ giao dịch liên kết: công ty FDI của bạn có được không?",
+ "kicker": "Trước khi quyết toán thuế năm 2026",
+ "lead_kieu": "thuong",
+ "lead": "Công ty có vốn nước ngoài mua bán, vay mượn với công ty mẹ vẫn có thể được miễn lập hồ sơ giao dịch liên kết, nhưng phải đạt đúng điều kiện và vẫn phải nộp bảng kê khai cùng tờ quyết toán thuế. Một trường hợp miễn dựa trên tỷ lệ lợi nhuận nay dành cho công ty doanh thu dưới 500 tỷ đồng; theo quy định cũ, mức này chỉ là dưới 200 tỷ đồng. Quy định nằm ở Nghị định 255/2026/NĐ-CP, áp dụng từ năm tính thuế 2026.",
+ "cap_nhat": "Cập nhật ngày 31/12/2026",
+ "summary": "Ai là bên liên kết, ba cách được miễn hồ sơ, tỷ lệ lợi nhuận, trần chi phí lãi vay và việc phải làm trước khi quyết toán.",
+ "hero_q": "",
+ "hero_a": "",
+ "chips": [],
+ "quick_title": "",
+ "quick": [],
+ "image_alt": "Miễn lập hồ sơ giao dịch liên kết: ba mức doanh thu và lợi nhuận theo Nghị định 255",
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Công ty tôi có “giao dịch liên kết” không?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2026/12/mien-lap-ho-so-giao-dich-lien-ket.png",
+      "alt": "Miễn lập hồ sơ giao dịch liên kết: ba mức doanh thu và lợi nhuận theo Nghị định 255",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Ba hướng hay gặp; bảng bên dưới có thêm trường hợp đã thỏa thuận trước với cơ quan thuế."
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Bên liên kết</b> là hai bên có quan hệ về vốn, điều hành hoặc kiểm soát nhau. <b>Giao dịch liên kết</b> là việc mua bán, vay mượn, thuê, trả phí dịch vụ giữa các bên đó. Cơ quan thuế xem giá giữa các bên này có giống giá giữa hai bên không liên quan gì đến nhau hay không. Quy định áp dụng cho mọi công ty có quan hệ liên kết, vốn trong nước hay nước ngoài.</p><p>Vài dấu hiệu hay gặp nhất (nghị định còn nhiều trường hợp khác):</p><ul><li>Công ty mẹ hoặc công ty khác nắm từ 25% vốn của bạn, trực tiếp hoặc gián tiếp.</li><li>Hai công ty cùng bị một bên thứ ba nắm từ 25% vốn.</li><li>Bạn vay một công ty, hoặc được công ty đó bảo lãnh, và số tiền còn nợ bên đó đạt cả hai mức: bằng ít nhất 25% vốn góp của bạn, và trên 50% tổng các khoản nợ từ một năm trở lên (nợ trung và dài hạn). Ngân hàng cho vay mà không góp vốn, không điều hành công ty bạn thì thường không bị coi là bên liên kết chỉ vì khoản vay.</li><li>Trong năm, công ty vay, cho vay, mượn hoặc cho mượn từ 10% vốn góp trở lên với người điều hành, kiểm soát công ty hoặc người thân của họ (như vợ, chồng, cha mẹ, con, anh chị em). Mức 10% so với vốn chủ sở hữu đã góp, xét tại thời điểm phát sinh giao dịch.</li></ul>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Vốn góp công ty",
+       "rows": [
+        [
+         "Ví dụ giả định",
+         "10 tỷ đồng"
+        ]
+       ],
+       "op": "→"
+      },
+      {
+       "title": "Giám đốc cho mượn",
+       "rows": [
+        [
+         "Một lần trong năm",
+         "1 tỷ đồng"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Bằng 10% vốn góp",
+       "accent": true,
+       "rows": [
+        [
+         "Kết quả",
+         "Có quan hệ liên kết"
+        ]
+       ]
+      }
+     ],
+     "alt": "Ví dụ giả định: vốn góp 10 tỷ đồng, giám đốc điều hành cho công ty mượn 1 tỷ đồng, bằng 10% vốn góp, nên thuộc diện có quan hệ liên kết",
+     "caption": "Khoản mượn của sếp cũng có thể làm công ty thành đối tượng phải kê khai."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Có cách nào được miễn lập hồ sơ giao dịch liên kết?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p><b>Hồ sơ xác định giá giao dịch liên kết</b> là bộ tài liệu giải thích vì sao giá mua bán với bên liên kết là hợp lý. Được miễn khi rơi vào một trong các trường hợp ở bảng dưới.</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Trường hợp",
+      "Điều kiện phải đủ",
+      "Còn phải làm"
+     ],
+     "rows": [
+      [
+       "Quy mô nhỏ",
+       "Doanh thu trong năm dưới 50 tỷ đồng <b>và</b> tổng giao dịch liên kết dưới 30 tỷ đồng",
+       "Vẫn kê khai Phụ lục I"
+      ],
+      [
+       "Lợi nhuận đủ mức",
+       "Doanh thu dưới 500 tỷ đồng; không có doanh thu, chi phí từ khai thác, dùng tài sản vô hình (như bản quyền, nhãn hiệu); tỷ lệ lợi nhuận đạt mức ở mục sau",
+       "Vẫn kê khai Phụ lục I"
+      ],
+      [
+       "Chỉ giao dịch trong nước",
+       "Bên liên kết đều nộp thuế thu nhập doanh nghiệp tại Việt Nam, cùng thuế suất, không bên nào được ưu đãi",
+       "Chỉ kê khai thông tin bên liên kết và lý do miễn; không phải kê phần xác định giá"
+      ],
+      [
+       "Đã thỏa thuận trước với cơ quan thuế",
+       "Đã ký thỏa thuận trước về cách tính giá và nộp báo cáo hằng năm",
+       "Giao dịch ngoài thỏa thuận vẫn phải kê khai"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Công ty có công ty mẹ ở nước ngoài và có mua bán với mẹ thì không dùng được dòng “chỉ giao dịch trong nước”.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Hồ sơ chi phí được trừ thuế thu nhập doanh nghiệp",
+       "href": "https://dailythuehungphuc.com/ho-so-chi-phi-duoc-tru/"
+      },
+      {
+       "text": "Kế toán FDI khác gì kế toán doanh nghiệp trong nước",
+       "href": "https://dailythuehungphuc.com/ke-toan-fdi-khac-gi-ke-toan-doanh-nghiep-trong-nuoc/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Lợi nhuận bao nhiêu phần trăm thì đủ?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Tỷ lệ này là lợi nhuận kinh doanh <b>chưa trừ chi phí lãi vay và thuế thu nhập doanh nghiệp</b>, chia cho doanh thu thuần (doanh thu sau khi trừ các khoản giảm trừ như chiết khấu, hàng trả lại). Không tính lãi, lỗ từ hoạt động tài chính.</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Công ty làm gì",
+      "Tỷ lệ tối thiểu"
+     ],
+     "rows": [
+      [
+       "Phân phối (mua về bán lại)",
+       "5%"
+      ],
+      [
+       "Sản xuất",
+       "10%"
+      ],
+      [
+       "Gia công",
+       "15%"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Làm nhiều ngành mà không tách được cả doanh thu và chi phí từng ngành thì phải dùng tỷ lệ của ngành cao nhất. Ví dụ giả định: công ty phân phối có doanh thu thuần 100 tỷ đồng và đáp ứng các điều kiện còn lại.</p>"
+    },
+    {
+     "type": "svg_tree",
+     "root": "Phân phối, doanh thu 100 tỷ: lợi nhuận bao nhiêu?",
+     "items": [
+      {
+       "when": "Lợi nhuận trước lãi vay và thuế 6 tỷ, tức 6%",
+       "then": "Đạt mức 5%: được miễn hồ sơ"
+      },
+      {
+       "when": "Lợi nhuận trước lãi vay và thuế 4 tỷ, tức 4%",
+       "then": "Dưới 5%: phải lập hồ sơ"
+      }
+     ],
+     "alt": "Ví dụ giả định công ty phân phối doanh thu 100 tỷ đồng: lãi 6 tỷ bằng 6% đạt mức 5% nên được miễn hồ sơ; lãi 4 tỷ bằng 4% thì phải lập hồ sơ",
+     "caption": "Chỉ đúng khi công ty không có doanh thu, chi phí từ tài sản vô hình."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Công ty trả phí bản quyền, nhãn hiệu cho mẹ thì sao?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Bản quyền, nhãn hiệu là tài sản vô hình, tức tài sản không cầm nắm được. Điều kiện “lợi nhuận đủ mức” đòi công ty <b>không phát sinh</b> doanh thu, chi phí từ khai thác, sử dụng tài sản vô hình. </p>"
+    },
+    {
+     "type": "callout",
+     "title": "Công ty đang trả phí này:",
+     "text": "Đừng tự đánh dấu miễn theo dòng đó; hãy rà hợp đồng trước. Công ty vẫn có thể được miễn theo dòng quy mô nhỏ nếu đủ hai mức 50 tỷ và 30 tỷ đồng."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Được miễn hồ sơ rồi, chi phí lãi vay có bị giới hạn không?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Có. Công ty có giao dịch liên kết chỉ được tính lãi vay vào chi phí đến một mức tối đa, kể cả khi được miễn hồ sơ. Mức này tính trên toàn bộ lãi vay của công ty, không chỉ lãi vay từ bên liên kết. Mức chặn là 30% của tổng ba số: lợi nhuận thuần từ kinh doanh, chi phí lãi vay (đã trừ lãi tiền gửi, lãi cho vay) và khấu hao. Vài loại vay đặc biệt không áp mức này, ví dụ vay vốn hỗ trợ phát triển của nước ngoài (ODA); ngân hàng, công ty bảo hiểm đi vay cũng không áp.</p><p>Ví dụ giả định: lợi nhuận thuần 2 tỷ, lãi vay (đã trừ lãi thu được) 3 tỷ, khấu hao 1 tỷ đồng. Tổng là 6 tỷ, mức được trừ tối đa là 1,8 tỷ.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Lãi vay đã trả",
+       "rows": [
+        [
+         "Đã trừ lãi thu được",
+         "3 tỷ đồng"
+        ]
+       ],
+       "op": "-"
+      },
+      {
+       "title": "Được trừ tối đa",
+       "rows": [
+        [
+         "30% × 6 tỷ",
+         "1,8 tỷ đồng"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Chưa được trừ năm nay",
+       "accent": true,
+       "rows": [
+        [
+         "Chuyển sang năm sau",
+         "1,2 tỷ đồng"
+        ]
+       ]
+      }
+     ],
+     "alt": "Ví dụ giả định: lãi vay 3 tỷ đồng, mức trừ tối đa 1,8 tỷ đồng, còn 1,2 tỷ đồng chưa được trừ và chuyển sang năm sau",
+     "caption": "Phần bị loại được chuyển tiếp không quá 5 năm, khi năm sau còn chỗ dưới mức 30%."
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Quyết toán thuế thu nhập doanh nghiệp năm 2026: hạn và mức tạm nộp",
+       "href": "https://dailythuehungphuc.com/quyet-toan-thue-tndn-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Không được miễn thì phải chuẩn bị gì, khi nào?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "svg_steps",
+     "items": [
+      {
+       "title": "Lập danh sách bên liên kết"
+      },
+      {
+       "title": "Cộng giao dịch liên kết cả năm"
+      },
+      {
+       "title": "Đối chiếu ba điều kiện miễn"
+      },
+      {
+       "title": "Lập hồ sơ nếu không đạt"
+      },
+      {
+       "title": "Nộp phụ lục cùng quyết toán"
+      }
+     ],
+     "alt": "Năm việc: lập danh sách bên liên kết, cộng giao dịch liên kết cả năm, đối chiếu điều kiện miễn, lập hồ sơ nếu không đạt, nộp phụ lục cùng tờ quyết toán",
+     "caption": "Làm ngay sau khi khóa sổ tháng 12 để còn thời gian xin tài liệu từ công ty mẹ."
+    },
+    {
+     "type": "text",
+     "html": "<p>Công ty kê khai các phụ lục của Nghị định (Phụ lục I là bảng kê giao dịch; II và III theo hồ sơ quốc gia, hồ sơ toàn cầu) và nộp <b>cùng tờ quyết toán thuế thu nhập doanh nghiệp</b>. Hồ sơ phải lập <b>trước</b> lúc kê khai quyết toán, gồm hồ sơ quốc gia (giao dịch của công ty tại Việt Nam) và hồ sơ toàn cầu (hoạt động của cả tập đoàn). Với công ty lấy năm tài chính trùng năm dương lịch, hạn quyết toán năm 2026 là 31/03/2027.</p>"
+    },
+    {
+     "type": "text",
+     "html": "<p>Khi cơ quan thuế có văn bản yêu cầu hồ sơ, công ty có tối đa 30 ngày làm việc để nộp; có lý do chính đáng thì được gia hạn một lần, không quá 15 ngày làm việc. Nghị định mới có hiệu lực từ ngày 01/07/2026, thay Nghị định 132/2020 và 20/2025, nhưng áp dụng cho cả năm tính thuế 2026, gồm cả sáu tháng đầu năm.</p><p><small>Người, công ty và số tiền trong bài là ví dụ giả định. Căn cứ Điều 5, 16, 18, 20, 23 Nghị định 255/2026/NĐ-CP ngày 30/06/2026; xem văn bản chính thức ở cuối bài khi áp dụng.</small></p>"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Được miễn lập hồ sơ giao dịch liên kết thì có khỏi kê khai luôn không?",
+   "a": "Không. Vẫn phải nộp Phụ lục I cùng tờ quyết toán để nêu bên liên kết và lý do được miễn. Riêng trường hợp chỉ giao dịch trong nước đủ điều kiện thì không phải kê phần xác định giá."
+  },
+  {
+   "q": "Doanh thu 40 tỷ nhưng giao dịch liên kết 35 tỷ thì có được miễn theo quy mô nhỏ không?",
+   "a": "Không. Phải đủ cả hai: doanh thu dưới 50 tỷ đồng và giao dịch liên kết dưới 30 tỷ đồng. Công ty có thể xem tiếp các trường hợp miễn khác."
+  },
+  {
+   "q": "Đã đạt tỷ lệ lợi nhuận nhưng doanh thu từ 500 tỷ trở lên thì sao?",
+   "a": "Không dùng được trường hợp này, vì điều kiện là doanh thu dưới 500 tỷ đồng."
+  },
+  {
+   "q": "Công ty tư vấn, đại lý thuế lập hồ sơ thay được không?",
+   "a": "Được. Nghị định cho phép công ty tư vấn, kiểm toán độc lập hoặc đại lý thuế đại diện lập hồ sơ; công ty vẫn phải cung cấp thông tin đầy đủ, chính xác."
+  }
+ ],
+ "cta": {
+  "title": "Chưa rõ công ty mình thuộc dòng nào?",
+  "text": "Hưng Phúc nhận kế toán trọn gói cho công ty có vốn nước ngoài từ 3.000.000 đồng mỗi quý, công ty trong nước từ 900.000 đồng mỗi quý. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "miễn lập hồ sơ giao dịch liên kết",
+  "secondary_keywords": [
+   "giao dịch liên kết 2026",
+   "Nghị định 255/2026",
+   "công ty FDI giao dịch liên kết",
+   "chi phí lãi vay 30%"
+  ],
+  "title": "Miễn lập hồ sơ giao dịch liên kết: điều kiện năm 2026",
+  "description": "Miễn lập hồ sơ giao dịch liên kết theo Nghị định 255: mức doanh thu, tỷ lệ lợi nhuận, trần lãi vay và việc công ty FDI cần làm. Gọi Hưng Phúc.",
+  "slug": "mien-lap-ho-so-giao-dich-lien-ket"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán cho công ty có vốn nước ngoài",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan-fdi/"
+  },
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Nghị định 255/2026/NĐ-CP (Cổng Chính phủ, bản ký)",
+   "href": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/255-ndcp.signed.pdf",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "truc",
+  "mau": "luc",
+  "tieu_de": "Ba hướng miễn hồ sơ thường gặp",
+  "nhan": [
+   "Dưới 50 tỷ, giao dịch dưới 30 tỷ",
+   "Dưới 500 tỷ, lợi nhuận đủ mức",
+   "Chỉ giao dịch trong nước đủ điều kiện"
+  ],
+  "icon": [
+   "coin",
+   "check",
+   "file"
+  ],
+  "alt": "Miễn lập hồ sơ giao dịch liên kết: ba mức doanh thu và lợi nhuận theo Nghị định 255",
+  "caption": "Ba hướng hay gặp; bảng bên dưới có thêm trường hợp đã thỏa thuận trước với cơ quan thuế."
+ }
+}
