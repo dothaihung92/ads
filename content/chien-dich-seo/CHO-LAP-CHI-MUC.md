@@ -38,3 +38,8 @@ Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình
 | 2026-12-29 | https://dailythuehungphuc.com/the-bhyt-2027-cong-ty-cham-dong/ | ⏳ chờ gửi | | 0 | |
 | 2026-12-30 | https://dailythuehungphuc.com/han-nop-thue-thang-1-2027/ | ⏳ chờ gửi | | 0 | |
 | 2026-12-30 | https://dailythuehungphuc.com/quyet-toan-thue-tncn-2026/ | ⏳ chờ gửi | | 0 | |
+| 2027-01-01 | https://dailythuehungphuc.com/trich-lap-du-phong-2026/ | ⏳ chờ gửi | | 0 | |
+| 2027-01-01 | https://dailythuehungphuc.com/hoa-don-cuoi-nam-ra-soat/ | ⏳ chờ gửi | | 0 | |
+| 2027-01-01 | https://dailythuehungphuc.com/thue-gtgt-xang-dau-2027/ | ⏳ chờ gửi | | 0 | |
+| 2027-01-01 | https://dailythuehungphuc.com/mien-lap-ho-so-giao-dich-lien-ket/ | ⏳ chờ gửi | | 0 | |
+| 2027-01-01 | https://dailythuehungphuc.com/khau-tru-thue-cong-tac-vien/ | ⏳ chờ gửi | | 0 | |
