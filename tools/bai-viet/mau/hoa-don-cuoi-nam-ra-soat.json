@@ -1,0 +1,344 @@
+{
+ "bo_cuc": "doc-sach",
+ "thu_tu": "hsfcl",
+ "kieu_bai": "doc-dieu-luat",
+ "keyword": "hóa đơn cuối năm",
+ "title": "Hóa đơn cuối năm tăng đột biến bị rà soát: công ty cần kiểm tra gì trong ngày làm việc đầu năm 2027?",
+ "kicker": "Tin thuế ngày 01/01/2027",
+ "lead_kieu": "thuong",
+ "lead": "Ngày 31/12/2026, Cục Thuế yêu cầu cơ quan thuế các nơi theo dõi chặt hóa đơn cuối năm, vì số hóa đơn tăng đột biến ngay trước khi mức thuế giá trị gia tăng (GTGT) 8% kết thúc. Mức 8% là mức giảm tạm cho nhiều hàng hóa, dịch vụ; từ 01/01/2027 nhóm này trở lại 10%. Cách xác định ngày lập hóa đơn vẫn như cũ, nhưng khả năng bị hỏi tới cao hơn: công ty nào dồn nhiều hóa đơn vào mấy ngày cuối tháng 12 nên soát lại ngay, trước khi cơ quan thuế hỏi.",
+ "cap_nhat": "Cập nhật ngày 01/01/2027",
+ "summary": "Cục Thuế yêu cầu giám sát hóa đơn lúc chuyển từ thuế 8% sang 10%. Công ty cần soát ngày lập, thuế suất, ngày ký số và giấy tờ giao hàng.",
+ "hero_q": "",
+ "hero_a": "",
+ "chips": [],
+ "quick_title": "",
+ "quick": [],
+ "image_alt": "Hóa đơn cuối năm bị rà soát: ngày giao hàng, ngày lập và ngày ký số",
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Cơ quan thuế đang nhìn vào những hóa đơn cuối năm nào?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "photo",
+     "photo": {
+      "src": "https://dailythuehungphuc.com/wp-content/uploads/2027/01/hoa-don-cuoi-nam-ra-soat.png",
+      "alt": "Hóa đơn cuối năm bị rà soát: ngày giao hàng, ngày lập và ngày ký số",
+      "w": 1200,
+      "h": 630
+     },
+     "caption": "Cơ quan thuế nhìn vào hàng giao thật, ngày lập và ngày ký."
+    },
+    {
+     "type": "text",
+     "html": "<p>Theo tin báo chí đăng tối 31/12/2026, Cục Thuế yêu cầu Thuế các tỉnh, thành phố cùng các đơn vị quản lý doanh nghiệp lớn và thương mại điện tử làm ba việc:</p><ul><li>Theo dõi việc lập và sử dụng hóa đơn điện tử trong lúc chuyển mức thuế.</li><li>Đối chiếu dữ liệu để tìm sớm công ty có dấu hiệu rủi ro, nhất là nơi số lượng hoặc giá trị hóa đơn tăng vọt trước ngày hết giảm thuế.</li><li>Xử lý nghiêm nơi đã được cảnh báo mà vẫn ghi sai thuế suất, hoặc lập hóa đơn cho giao dịch không có thật.</li></ul><p>Hóa đơn nhiều hơn ngày thường chưa phải là vi phạm. Cuối năm giao hàng dồn là chuyện bình thường. Cái công ty cần có là giấy tờ chứng minh hàng đã giao, việc đã làm đúng vào ngày ghi trên hóa đơn.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Thuế GTGT 2027: từ 01/01 trở lại 10%",
+       "href": "https://dailythuehungphuc.com/thue-gtgt-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Hóa đơn cuối năm phải khớp với việc gì ngoài đời?",
+   "intro": "Điều 9 Nghị định 254/2026/NĐ-CP quy định ngày lập hóa đơn theo từng loại giao dịch. Công ty không được tự chọn, kể cả khi muốn giữ mức thuế cũ cho khách.",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p><b>Ví dụ giả định.</b> Công ty Bình Minh bán bàn ghế, mặt hàng đang được giảm thuế. Ngày 31/12/2026 công ty lập hóa đơn 40 bộ ghi thuế 8%, nhưng kho chỉ giao 25 bộ, 15 bộ còn lại giao ngày 05/01/2027. Theo quy tắc trên, hóa đơn của ngày 31/12 chỉ được gồm 25 bộ. 15 bộ sau phải lập hóa đơn ngày 05/01/2027 với thuế 10%. Hóa đơn đã lỡ lập 40 bộ cần được xử lý trước khi khai thuế, không để nguyên.</p>"
+    },
+    {
+     "type": "svg_equation",
+     "items": [
+      {
+       "title": "Hóa đơn 31/12",
+       "rows": [
+        [
+         "Thuế 8%",
+         "40 bộ"
+        ]
+       ],
+       "op": "-"
+      },
+      {
+       "title": "Kho đã giao 31/12",
+       "rows": [
+        [
+         "Có biên bản",
+         "25 bộ"
+        ]
+       ],
+       "op": "="
+      },
+      {
+       "title": "Lập sớm",
+       "accent": true,
+       "rows": [
+        [
+         "Chưa giao",
+         "15 bộ"
+        ]
+       ]
+      }
+     ],
+     "alt": "Ví dụ giả định: hóa đơn ngày 31/12 ghi 40 bộ, kho mới giao 25 bộ, còn 15 bộ bị lập hóa đơn sớm",
+     "caption": "15 bộ này phải lập hóa đơn vào ngày giao, 05/01/2027."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Công ty bán gì",
+      "Ngày phải lập hóa đơn",
+      "Giấy tờ nên có để đối chiếu"
+     ],
+     "rows": [
+      [
+       "Hàng hóa",
+       "Ngày giao quyền sở hữu hoặc quyền dùng hàng cho người mua, đã thu tiền hay chưa cũng vậy",
+       "Phiếu xuất kho, biên bản giao nhận"
+      ],
+      [
+       "Dịch vụ, chưa thu tiền trước",
+       "Ngày làm xong việc",
+       "Biên bản nghiệm thu"
+      ],
+      [
+       "Dịch vụ, thu tiền trước hoặc trong khi làm",
+       "Ngày thu tiền (tiền đặt cọc để bảo đảm thực hiện hợp đồng theo Bộ luật Dân sự thì không tính)",
+       "Sao kê ngân hàng, hợp đồng"
+      ],
+      [
+       "Xây dựng, lắp đặt",
+       "Ngày nghiệm thu, bàn giao phần đã làm xong",
+       "Biên bản bàn giao khối lượng"
+      ]
+     ]
+    },
+    {
+     "type": "svg_tree",
+     "root": "Hóa đơn 31/12 ghi thuế 8%",
+     "items": [
+      {
+       "when": "Hàng đã giao trong năm 2026, có giấy tờ",
+       "then": "Giữ hóa đơn, xếp kèm chứng từ giao hàng"
+      },
+      {
+       "when": "Hàng chưa giao, khách chỉ muốn giữ thuế 8%",
+       "then": "Lập sớm là sai thời điểm, cần xử lý"
+      },
+      {
+       "when": "Không có việc mua bán thật",
+       "then": "Bị coi là hóa đơn khống, rủi ro nặng nhất"
+      }
+     ],
+     "alt": "Sơ đồ soát hóa đơn ghi ngày 31/12/2026: hàng đã giao trong năm 2026 thì giữ hóa đơn kèm chứng từ; hàng chưa giao mà lập để giữ thuế 8% là sai thời điểm; không có mua bán thật là hóa đơn khống",
+     "caption": "Lấy ngày giao hàng làm mốc, không lấy theo yêu cầu của khách."
+    },
+    {
+     "type": "text",
+     "html": "<p><b>Hóa đơn khống</b> là hóa đơn ghi việc mua bán không có thật, dù chỉ một phần. Dùng hóa đơn này là dùng hóa đơn không hợp pháp (Điều 3 Nghị định 254). Vì vậy bên mua cũng nên soát: chỉ nhận hóa đơn cho hàng mình thật sự đã nhận.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Hóa đơn từ 5 triệu trả tiền mặt: mất khấu trừ GTGT",
+       "href": "https://dailythuehungphuc.com/hoa-don-tu-5-trieu-chuyen-khoan/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Lập ngày 31/12 mà chưa ký số thì còn kịp không?",
+   "intro": "Ký số là bước công ty dùng chữ ký điện tử để ký lên hóa đơn. Ngày ký được phép khác ngày lập, nhưng chỉ trong giới hạn dưới đây.",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Phụ lục của Nghị định 254 quy định: hóa đơn có ngày ký số khác ngày lập thì việc ký và gửi dữ liệu lên cơ quan thuế phải xong <b>chậm nhất ngày làm việc tiếp theo</b> sau ngày lập. Với công ty nghỉ ngày 01/01 và hai ngày cuối tuần, hóa đơn lập ngày 31/12/2026 cần ký và gửi trong thứ Hai, ngày 04/01/2027. Công ty vẫn làm việc thứ Bảy thì ngày đó đến sớm hơn.</p>"
+    },
+    {
+     "type": "text",
+     "html": "<p>Người bán khai thuế theo <b>ngày lập</b>, nên hóa đơn đó thuộc kỳ khai tháng 12 hoặc quý IV/2026, dù chữ ký mang ngày đầu năm. Người mua khai theo thời điểm nhận được hóa đơn đúng và đủ nội dung.</p>"
+    },
+    {
+     "type": "text",
+     "html": "<p>Một việc nhỏ đầu năm: theo Phụ lục Nghị định 254, số hóa đơn bắt đầu từ số 1 vào ngày 01/01 và kết thúc vào ngày 31/12.</p>"
+    },
+    {
+     "type": "svg_steps",
+     "alt": "Ba mốc: lập hóa đơn ngày 31/12/2026, ký số và gửi chậm nhất ngày làm việc tiếp theo, người bán khai thuế theo ngày lập",
+     "items": [
+      {
+       "title": "31/12: lập hóa đơn"
+      },
+      {
+       "title": "Ngày làm việc kế tiếp: ký số và gửi xong"
+      },
+      {
+       "title": "Khai thuế theo ngày lập"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "title": "Bán hàng ca đêm thì khác",
+     "text": "Nếu người bán vừa không có phần mềm lập hóa đơn tự động, vừa bán hàng trong giờ làm đêm (theo Bộ luật Lao động là từ 22 giờ đến 6 giờ sáng) thì được lập hóa đơn chậm nhất ngày làm việc tiếp theo (Điều 9 khoản 5). Bán hàng ban ngày, hoặc đã có phần mềm tự động, thì không được áp dụng."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Soát hóa đơn cuối năm ra chỗ sai thì sửa và bị phạt thế nào?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Số hóa đơn lập sai thời điểm",
+      "Mức phạt đối với công ty"
+     ],
+     "rows": [
+      [
+       "1 hóa đơn",
+       "500.000 đến 1.500.000 đồng"
+      ],
+      [
+       "2 đến dưới 10",
+       "2 đến 5 triệu đồng"
+      ],
+      [
+       "10 đến dưới 20",
+       "5 đến 15 triệu đồng"
+      ],
+      [
+       "20 đến dưới 50",
+       "15 đến 30 triệu đồng"
+      ],
+      [
+       "50 đến dưới 100",
+       "30 đến 50 triệu đồng"
+      ],
+      [
+       "Từ 100 trở lên",
+       "50 đến 70 triệu đồng"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>Bảng trên áp dụng cho việc lập hóa đơn sai thời điểm khi bán hàng, cung cấp dịch vụ, tính theo tổng số hóa đơn sai trong một lần xử lý (Nghị định 310/2025/NĐ-CP). Hóa đơn khống thuộc loại vi phạm khác, nặng hơn, không tính theo bảng này.</p><p>Còn nếu sai thuế suất hoặc tiền thuế thì người bán lập hóa đơn điều chỉnh hoặc hóa đơn thay thế, không tự sửa số trên sổ kế toán. Hóa đơn điều chỉnh chỉ ghi phần chênh lệch; hóa đơn thay thế là hóa đơn mới thay cả hóa đơn cũ. Hóa đơn in từ máy tính tiền bị sai thì lập hóa đơn thay thế.</p>"
+    },
+    {
+     "type": "xemthem",
+     "items": [
+      {
+       "text": "Hóa đơn điều chỉnh: khi nào lập và lập thế nào",
+       "href": "https://dailythuehungphuc.com/hoa-don-dieu-chinh-gtgt/"
+      },
+      {
+       "text": "Khai thuế GTGT theo quý hay theo tháng năm 2027",
+       "href": "https://dailythuehungphuc.com/khai-thue-gtgt-theo-quy-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Sáng thứ Hai 04/01, kế toán mở những gì trước?",
+   "intro": "",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      "Lọc hóa đơn bán ra ngày 25 đến 31/12, so số lượng và giá trị với một tuần bình thường.",
+      "Ghép từng hóa đơn lớn với phiếu giao hàng, biên bản nghiệm thu hoặc chứng từ thu tiền.",
+      "Tìm hóa đơn ngày 31/12 chưa ký số hoặc chưa gửi, ký và gửi ngay, không để qua ngày 04/01.",
+      "Xem có hóa đơn ngày 01/01 trở đi còn ghi 8% không.",
+      "Có thông báo cảnh báo của cơ quan thuế thì trả lời và sửa ngay, đừng để đó."
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p><small>Yêu cầu rà soát ngày 31/12/2026 được tổng hợp từ báo chí. Quy định về hóa đơn lấy từ Nghị định 254/2026/NĐ-CP (Điều 3, 9 và Phụ lục), Thông tư 91/2026/TT-BTC và Nghị định 310/2025/NĐ-CP. Xem văn bản chính thức khi áp dụng.</small></p>"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Hóa đơn cuối năm nhiều hơn ngày thường có bị phạt không?",
+   "a": "Số lượng nhiều không phải là vi phạm. Bị phạt khi hóa đơn sai ngày lập, sai nội dung hoặc không có giao dịch thật."
+  },
+  {
+   "q": "Giao hàng ngày 31/12/2026, khách trả tiền sang tháng 01/2027 thì lập hóa đơn ngày nào?",
+   "a": "Ngày giao hàng, tức 31/12/2026. Với hàng hóa, ngày thu tiền không làm đổi ngày lập."
+  },
+  {
+   "q": "Lập hóa đơn ngày 31/12, ký số ngày 04/01 có được không?",
+   "a": "Được nếu 04/01 là ngày làm việc tiếp theo của công ty sau ngày lập và dữ liệu được gửi cơ quan thuế đúng hạn đó. Người bán vẫn khai thuế theo ngày 31/12."
+  },
+  {
+   "q": "Bên mua cần làm gì với hóa đơn cuối năm?",
+   "a": "Kiểm tra hàng đã thật sự nhận chưa, thuế suất có đúng không, rồi lưu hóa đơn cuối năm kèm phiếu nhập kho và chứng từ trả tiền."
+  }
+ ],
+ "cta": {
+  "title": "Cần người soát lại hóa đơn tuần cuối năm?",
+  "text": "Hưng Phúc nhận soát hóa đơn và khai thuế trong gói kế toán từ 900.000 đồng mỗi quý, công ty có vốn nước ngoài từ 3.000.000 đồng mỗi quý. Mỗi hồ sơ có 1 kế toán phụ trách và 1 quản lý kiểm tra. Gọi hoặc nhắn Zalo 098.688.3137 để được tư vấn miễn phí, báo giá trong ngày."
+ },
+ "seo": {
+  "focus_keyword": "hóa đơn cuối năm",
+  "secondary_keywords": [
+   "rà soát hóa đơn",
+   "hóa đơn tăng đột biến",
+   "ký số hóa đơn",
+   "thời điểm lập hóa đơn"
+  ],
+  "title": "Hóa đơn cuối năm bị rà soát: công ty kiểm tra gì?",
+  "description": "Hóa đơn cuối năm tăng đột biến đang bị Cục Thuế yêu cầu rà soát. Xem cách soát ngày lập, ngày ký số, thuế suất. Gọi Hưng Phúc để được tư vấn.",
+  "slug": "hoa-don-cuoi-nam-ra-soat"
+ },
+ "links": [
+  {
+   "text": "Dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/dich-vu-ke-toan/"
+  },
+  {
+   "text": "Bảng giá dịch vụ kế toán trọn gói",
+   "href": "https://dailythuehungphuc.com/bang-gia-dich-vu-ke-toan-tron-goi/"
+  },
+  {
+   "text": "Nghị định 254/2026/NĐ-CP (Cổng Chính phủ, bản ký)",
+   "href": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/254-ndcp.signed.pdf",
+   "ext": true
+  }
+ ],
+ "ve": {
+  "kieu": "truc",
+  "mau": "tim",
+  "tieu_de": "Soát hóa đơn cuối năm 2026",
+  "nhan": [
+   "Giao hàng thật",
+   "Đúng ngày lập",
+   "Ký số kịp hạn"
+  ],
+  "icon": [
+   "file",
+   "calendar",
+   "shield"
+  ],
+  "alt": "Hóa đơn cuối năm bị rà soát: ngày giao hàng, ngày lập và ngày ký số",
+  "caption": "Cơ quan thuế nhìn vào hàng giao thật, ngày lập và ngày ký."
+ }
+}
