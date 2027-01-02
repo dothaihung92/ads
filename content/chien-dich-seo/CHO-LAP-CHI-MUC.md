@@ -43,3 +43,4 @@ Chủ dán lệnh trong LENH-AGENT-TRINH-DUYET-LAP-CHI-MUC.md để agent trình
 | 2027-01-01 | https://dailythuehungphuc.com/thue-gtgt-xang-dau-2027/ | ⏳ chờ gửi | | 0 | |
 | 2027-01-01 | https://dailythuehungphuc.com/mien-lap-ho-so-giao-dich-lien-ket/ | ⏳ chờ gửi | | 0 | |
 | 2027-01-01 | https://dailythuehungphuc.com/khau-tru-thue-cong-tac-vien/ | ⏳ chờ gửi | | 0 | |
+| 2027-01-02 | https://dailythuehungphuc.com/bo-phan-bo-thue-gtgt-2027/ | ⏳ chờ gửi | | 0 | |
