@@ -52,6 +52,13 @@ Các bài trước đều mở bằng một đoạn dẫn cùng khuôn ("Từ ng
 3. Ảnh minh họa chọn mỗi bài một chú thích riêng, không lặp "Kế toán Hưng Phúc ...".
 4. CHẠY `python3 tools/bai-viet/kiem_tra_khac_biet.py mau/<spec>.json` trước khi dựng: phải đạt 11/11 (so với 6 bài gần nhất: kiểu dẫn bài, 4 chữ đầu, thứ tự khối, tên mục, nhãn, kiểu mục cuối, chú thích ảnh, câu kết). Không đạt thì viết lại khung, không "chữa cháy" bằng đổi một vài chữ. Ghi kết quả và khung đã chọn vào NHAT-KY.md.
 
+## 0N. DÀN Ý SINH TỪ CÂU HỎI CỦA NGƯỜI ĐỌC (chủ chốt 02/01/2027; GHI ĐÈ mọi mục khác về độ dài tối thiểu, số mục, số hình, thành phần bắt buộc)
+1. Trước khi viết, ghi vào spec `cau_hoi_nguoi_doc`: người tìm bài này đang vướng gì, nói bằng lời của họ. Dàn ý chỉ gồm những gì trả lời câu đó. Chọn `kieu_bai` (mục 0M) theo câu hỏi, không chọn kiểu trước rồi ép nội dung vào.
+2. GIỮ phần Hỏi đáp (`faq`, tin ≥ 3 câu, hướng dẫn ≥ 4): câu hỏi thật, không lặp lại thân bài. Ngoài Hỏi đáp, KHÔNG phần nào bắt buộc: hộp trả lời nhanh, ví dụ giả định, bảng, các bước, mục "việc cần làm" chỉ dùng khi bài cần. Lời mời dịch vụ tối đa 2 câu kèm hotline.
+3. Độ dài theo nội dung (sàn 400 chữ), không kéo dài cho đủ. Bài tối thiểu 1 hình vẽ riêng (0M điểm 8) và 1 liên kết "Xem thêm" trong thân bài nhưng vẫn đủ 3 liên kết nội bộ; bỏ yêu cầu 4 hình ở 0J và số mục tối thiểu.
+4. Chạy `kiem_tra_khac_biet.py`: kiểu bài, số mục và bộ thành phần phải khác các bài gần nhất. Trượt thì viết lại dàn ý, không thêm khối thừa để lách.
+5. Chất liệu thật: đọc content/chien-dich-seo/TINH-HUONG-THUC-TE.md. Có tình huống hợp chủ đề thì dựng bài quanh nó (không nêu tên, địa chỉ, số tiền nhận ra được khách), rồi ghi "đã dùng ngày ...". Không có thì viết bình thường. CẤM bịa tình huống rồi nói là khách của Hưng Phúc.
+
 ## 0M. KIỂU BÀI: MỖI BÀI MỘT DÀN Ý KHÁC NHAU (chủ chốt 17/12/2026; bắt buộc; bổ sung mục 0K, KHÔNG thay thế)
 Lý do: chủ nhiều lần thấy bài nào cũng cùng cấu trúc nội dung (mở đầu, giải thích khái niệm, bảng hạn, các bước, hỏi đáp, kêu gọi) dù đổi màu. Đổi giao diện không đủ; phải đổi DÀN Ý.
 1. TRƯỚC KHI VIẾT, chọn 1 trong 8 kiểu bài dưới đây và ghi vào spec (`kieu_bai`) cùng NHAT-KY. KHÔNG dùng kiểu đã dùng trong 5 bài gần nhất (xem cột ghi chú TRANG-THAI-BAI.csv).

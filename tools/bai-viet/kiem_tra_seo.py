@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Kiểm tra chuẩn SEO của một bài mới TRƯỚC khi đăng.
 Dùng: python3 kiem_tra_seo.py mau/ten-bai.json ../../content/.../ten-bai.html [tin|huong-dan]
-Loại 'tin' (bài tin chính sách): từ ≥ 800, FAQ ≥ 3. Mặc định 'huong-dan': từ ≥ 1.200, FAQ ≥ 4.
+Độ dài theo nội dung (sàn 400 từ, mục 0N). Loại 'tin': FAQ ≥ 3. Mặc định 'huong-dan': FAQ ≥ 4.
 Trả về mã thoát 1 nếu có mục KHÔNG ĐẠT. Chuẩn lấy từ Lệnh 110 (bản 3)."""
 import json, re, sys, html, unicodedata
 
@@ -10,7 +10,7 @@ def khong_dau(s):
     return "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
 
 def main(spec_path, html_path, loai="huong-dan"):
-    tin = loai == "tin"; min_words = 800 if tin else 1200; min_faq = 3 if tin else 4
+    tin = loai == "tin"; min_words = 400; min_faq = 3 if tin else 4
     sp = json.load(open(spec_path, encoding="utf-8")); seo = sp["seo"]
     page = open(html_path, encoding="utf-8").read()
     body = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", "", page)

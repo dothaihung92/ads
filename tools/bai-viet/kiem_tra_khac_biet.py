@@ -2,7 +2,12 @@
 """Kiểm tra bài mới có KHÁC các bài gần nhất về cách dẫn bài, tên mục, thứ tự khối và nhãn lặp không (chủ yêu cầu 15/12/2026).
 Dùng: python3 kiem_tra_khac_biet.py mau/ten-bai.json [--so-voi 6]
 So với N spec gần nhất (theo thời gian sửa) trong mau/ (không tính chính nó). Mã thoát 1 nếu có mục KHÔNG ĐẠT; agent phải viết lại khung bài đến khi đạt."""
-import json, sys, os, re, glob, difflib, argparse
+import json, sys, os, re, glob, difflib, argparse, subprocess
+def ngay_tao(f):
+    """Thời điểm spec được commit lần đầu (giờ sửa file không tin được sau khi clone). Chưa commit: coi là mới nhất."""
+    r = subprocess.run(["git", "log", "--diff-filter=A", "--format=%ct", "--", os.path.basename(f)], cwd=os.path.dirname(f), capture_output=True, text=True).stdout.split()
+    return int(r[-1]) if r else 10**12
+def kieu_khoi(d): return {b["type"] for s in d["sections"] for b in s["blocks"]} | ({"quick"} if d.get("quick") else set())
 def words(t): return re.findall(r"\w+", t.lower())
 def sig(d): return [[b["type"] for b in s["blocks"]] for s in d["sections"]]
 def flat(d): return [t for s in sig(d) for t in s]
@@ -20,7 +25,7 @@ BAN_LEAD = ["bài này", "cập nhật ngày", "bài viết này giải thích",
 BAN_NHAN = {"nói ngắn gọn", "hiểu nhanh", "hiểu nhanh trong 30 giây", "lưu ý quan trọng", "dễ sai ở đâu", "hiểu đúng", "lưu ý", "ba chỗ dễ sai"}
 def main(path, n=6):
     d = json.load(open(path, encoding="utf-8")); me = os.path.abspath(path)
-    others = sorted([f for f in glob.glob(os.path.join(os.path.dirname(me), "*.json")) if os.path.abspath(f) != me and "mau" in f], key=os.path.getmtime, reverse=True)
+    others = sorted([f for f in glob.glob(os.path.join(os.path.dirname(me), "*.json")) if os.path.abspath(f) != me and "mau" in f], key=ngay_tao, reverse=True)
     prev = []
     for f in others:
         try:
@@ -49,7 +54,14 @@ def main(path, n=6):
     kt(not any(c in capp for c in cap), "Chú thích ảnh không lặp bài khác")
     c = (d.get("conclusion") or "").lower()
     kt(not c.startswith("nhớ ba ý") and not any(c[:20] == (x.get("conclusion") or "").lower()[:20] and c for _, x in prev), "Câu kết không mở đầu giống bài khác ('Nhớ ba ý...')")
-    kt(len(titles(d)) >= 3, "Có ít nhất 3 mục")
+    kt(len(titles(d)) >= 1, "Có ít nhất 1 mục")
+    kb = d.get("kieu_bai", ""); kbp = [x.get("kieu_bai") for _, x in prev[:5]]
+    kt(bool(kb) and kb not in kbp, "Có kieu_bai, khác 5 bài gần nhất", f"{kb or 'thiếu'} / gần nhất: {kbp}")
+    kt(len(d.get("cau_hoi_nguoi_doc", "")) >= 20, "Có ghi câu hỏi của người đọc (cau_hoi_nguoi_doc) quyết định dàn ý")
+    kt(bool(d.get("faq")), "Có phần Hỏi đáp (chủ yêu cầu giữ)")
+    me = (len(titles(d)), frozenset(kieu_khoi(d)))
+    trung = [nm for nm, x in prev if (len(titles(x)), frozenset(kieu_khoi(x))) == me]
+    kt(not trung, "Số mục + bộ thành phần không trùng bài nào trong 6 bài", ", ".join(trung))
     bad = 0
     for ok, ten, ct in R:
         print(("ĐẠT   " if ok else "KHÔNG  "), ten, ("(" + ct + ")") if ct else ""); bad += (not ok)
