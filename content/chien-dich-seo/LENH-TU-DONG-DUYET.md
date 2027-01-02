@@ -4,7 +4,7 @@ Chủ nhắn trong phiên ngày 02/01/2027: "Hãy tự động lên bài viết 
 
 ## 1. Cổng tự duyệt bài (PHẢI đạt đủ, thiếu một cái thì giữ NHÁP và báo lý do)
 1. Không còn điểm pháp lý nào chưa xác nhận (ngày, số tiền, tỷ lệ, đối tượng, ngoại lệ). Mỗi điểm cốt lõi có ít nhất 2 nguồn, ghi trong kiem-chung/. Mục 0H (viết nháp khi chưa chắc) vẫn áp dụng, nhưng bài như vậy KHÔNG được tự đăng.
-2. kiem_tra_seo.py đạt toàn bộ; kiem_tra_khac_biet.py đạt (lỗi kiểu dẫn bài không tránh được thì chấp nhận 10/11); người đọc thử (0D) đạt.
+2. kiem_tra_seo.py đạt toàn bộ; kiem_tra_khac_biet.py đạt toàn bộ (mục 0N); người đọc thử (0D) đạt.
 3. Không trùng chủ đề bài đã có. Không viết điều quảng cáo ngoài content/THONG-TIN-DA-XAC-NHAN.md.
 4. Không có hạn đóng BHXH hàng tháng theo kiểu "cuối tháng kế tiếp" khi chủ chưa cấp nguồn.
 Đạt thì: dang_wordpress.py duyet --id, kiem-tra --id (HTTP 200, 1 H1, schema FAQ, không cảnh báo), thêm link vào CHO-LAP-CHI-MUC.md.

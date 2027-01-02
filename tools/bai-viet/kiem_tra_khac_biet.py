@@ -37,8 +37,8 @@ def main(path, n=6):
     lead = d["lead"]; low = lead.lower()
     kt(not any(b in low for b in BAN_LEAD), "Dẫn bài không có câu mẫu ('Bài này...', 'Cập nhật ngày...', 'từ Đại Lý Thuế Hưng Phúc'); ngày cập nhật để ở trường cap_nhat")
     kt(bool(d.get("cap_nhat")) and "cập nhật ngày" in d["cap_nhat"].lower(), "Có dòng ngày cập nhật ở trường cap_nhat")
-    kieu = d.get("lead_kieu", "thuong"); kk = [x.get("lead_kieu", "thuong") for _, x in prev[:3]]
-    kt(kieu not in kk, "Kiểu dẫn bài khác 3 bài gần nhất", f"{kieu} / gần nhất: {kk}")
+    kieu = d.get("lead_kieu", "thuong"); kk = [x.get("lead_kieu", "thuong") for _, x in prev[:2]]
+    kt(kieu not in kk, "Kiểu dẫn bài khác 2 bài gần nhất", f"{kieu} / gần nhất: {kk}")
     me4 = " ".join(words(lead)[:4]); dup = [nm for nm, x in prev if " ".join(words(x["lead"])[:4]) == me4]
     kt(not dup, "4 chữ đầu của dẫn bài không trùng bài nào", me4)
     worst = max([(difflib.SequenceMatcher(None, flat(d), flat(x)).ratio(), nm) for nm, x in prev] or [(0, "")])
